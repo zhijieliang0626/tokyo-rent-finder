@@ -168,7 +168,7 @@ td.r{text-align:right}
       <label>车站徒步 ≤（分）<input type="number" id="f-walk" value="10"></label>
       <label>全程通勤 ≥（分）<input type="number" id="f-cmin" value="0"></label>
       <label>全程通勤 ≤（分）<input type="number" id="f-commute" value="40"></label>
-      <label>换乘 ≤<select id="f-tr"><option value="0">直达</option><option value="1">1 次</option><option value="2" selected>2 次</option></select></label>
+      <label>换乘 ≤<select id="f-tr"><option value="0">直达</option><option value="1" selected>1 次</option><option value="2">2 次</option></select></label>
       <label>麦当劳步行 ≤（分，空=不限）<input type="number" id="f-mcd" placeholder="不限"></label>
       <label>搜索<input type="text" id="f-q" placeholder="车站 / 地址 / 名字"></label>
       <label class="chk"><input type="checkbox" id="f-fee"> 上限含管理费</label>
@@ -201,7 +201,7 @@ td.r{text-align:right}
 </div>
 
 <section id="tab-stations" hidden>
-  <p class="note">40 分钟 / 换乘 ≤2 次可到驹场东大前的车站。表里的「通勤」只算电车＋换乘；房源卡片上的「全程」再加上从家走到车站和出站到校门。点表头排序。</p>
+  <p class="note">40 分钟 / 换乘 ≤1 次可到驹场东大前的车站。表里的「通勤」只算电车＋换乘；房源卡片上的「全程」再加上从家走到车站和出站到校门。点表头排序。</p>
   <table id="st-table"><thead><tr>
     <th data-k="station">车站</th><th data-k="minutes">通勤</th><th data-k="transfers">换乘</th><th data-k="hits">房源</th><th>路线</th>
   </tr></thead><tbody></tbody></table>
@@ -265,7 +265,7 @@ async function load(){
     $('#layouts').appendChild(s);
   });
   FIELDS.forEach(f => { const el = $('#f-' + f); DEF[f] = el.type === 'checkbox' ? el.checked : el.value; });
-  const o = store.get('filters2', null);
+  const o = store.get('filters3', null);
   if (o) FIELDS.forEach(f => { if (o[f] === undefined) return; const el = $('#f-' + f); el.type === 'checkbox' ? el.checked = o[f] : el.value = o[f]; });
   // 已下架的房源：从收藏/隐藏里清掉
   if (DATA.listings.length) {
@@ -375,7 +375,7 @@ function card(x){
 }
 
 function render(){
-  const o = {}; FIELDS.forEach(f => o[f] = v(f)); store.set('filters2', o);
+  const o = {}; FIELDS.forEach(f => o[f] = v(f)); store.set('filters3', o);
   const xs = filtered();
   $('#count').textContent = `${xs.length} 套`;
   $('#fsum').textContent = `≤${man(+v('rent') || 0)}万 · ≥${v('area')}㎡ · 築≤${v('age')} · 徒歩≤${v('walk')} · 全程${+v('cmin') ? v('cmin') + '–' : '≤'}${v('commute')}分`;

@@ -6,7 +6,7 @@
     "max_walk_min": 10,
     "max_age_years": 30,
     "max_commute_min": 40,
-    "max_transfers": 2
+    "max_transfers": 1
   },
   "request_delay_sec": 1.5
 }
