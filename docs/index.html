@@ -158,6 +158,7 @@ main{max-width:560px;margin:0 auto;padding:14px 14px calc(30px + var(--safe-b))}
 .li .k{color:var(--sub)}
 .li .v{text-align:right;font-weight:600}
 .li .v.good{color:var(--yes)}
+.li .go{color:var(--navy);font-weight:700;white-space:nowrap}
 .shop{font-size:13.5px;color:var(--sub);line-height:1.6}
 .shop b{color:var(--ink);font-size:15px;display:block}
 .dock{display:flex;gap:10px;padding:12px 16px calc(12px + var(--safe-b));border-top:1px solid var(--line);background:var(--paper)}
@@ -324,6 +325,11 @@ function dirUrl(x){
   const d = x.detail || {};
   const o = d.lat ? `${d.lat},${d.lng}` : encodeURIComponent(x.address + ' ' + x.name);
   return `https://www.google.com/maps/dir/?api=1&origin=${o}&destination=${encodeURIComponent('駒場東大前駅')}&travelmode=transit`;
+}
+function mcdUrl(x){
+  const d = x.detail || {};
+  const o = d.lat ? `${d.lat},${d.lng}` : encodeURIComponent(x.address + ' ' + x.name);
+  return `https://www.google.com/maps/dir/?api=1&origin=${o}&destination=${encodeURIComponent('マクドナルド')}&travelmode=walking`;
 }
 function flags(x){
   const d = x.detail || {};
@@ -530,7 +536,7 @@ function openDetail(x){
   tl += `<div class="stp"><span class="d goal"></span><span class="nm">駒場東大前　东大驹场校区</span></div>`;
   const moveIn = (d.move_in || '').replace('空予定', '预计 ').replace('即入居可', '随时可以').replace('即時', '随时').replace(/[()（）]/g, '');
   const items = [
-    ['🍔', '最近的麦当劳', x.mcd ? `走 ${x.mcd.walk} 分（${x.mcd.m >= 1000 ? (x.mcd.m / 1000).toFixed(1) + ' km' : x.mcd.m + ' m'}）` : (DATA.mcd_ready ? '2 km 内没有' : '数据更新中'), x.mcd && x.mcd.walk <= 10],
+    ['🍔', '最近的麦当劳', (x.mcd ? `约走 ${x.mcd.walk} 分 ` : '') + '<span class="go">Google 地图 ›</span>', x.mcd && x.mcd.walk <= 10, mcdUrl(x)],
     ['📅', '可以入住', esc(moveIn) || '问中介', /随时|2027年0[12]/.test(moveIn)],
     ['🌏', '外国人', d.foreigner === 'ok' ? '可以' : d.foreigner === 'no' ? '不可以' : '未写明，问中介', d.foreigner === 'ok'],
     ['💴', '敷金 / 礼金', `${esc(x.deposit)} / ${esc(x.key_money)}`],
@@ -563,7 +569,9 @@ function openDetail(x){
       <div class="tl">${tl}</div>
     </div>
     <div class="blk"><h3>其他信息</h3><div class="list">
-      ${items.map(([i, k, val, good]) => `<div class="li"><span class="ic">${i}</span><span class="k">${k}</span><span class="v ${good ? 'good' : ''}">${val}</span></div>`).join('')}
+      ${items.map(([i, k, val, good, href]) => href
+        ? `<a class="li" href="${href}" target="_blank" rel="noopener"><span class="ic">${i}</span><span class="k">${k}</span><span class="v ${good ? 'good' : ''}">${val}</span></a>`
+        : `<div class="li"><span class="ic">${i}</span><span class="k">${k}</span><span class="v ${good ? 'good' : ''}">${val}</span></div>`).join('')}
     </div></div>
     <div class="blk"><h3>中介<a href="${esc(x.url)}" target="_blank" rel="noopener">CHINTAI 原页面</a></h3>
       <div class="shop"><b>${esc(d.shop_name || x.shop || '—')}</b>
