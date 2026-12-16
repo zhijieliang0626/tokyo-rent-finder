@@ -370,8 +370,8 @@ def compute(max_transfers=2, max_minutes=60):
             else:
                 lines[-1][2] = st
         # lines: [line, from(Komaba side), to(home side)]; flip for reading
-        legs = [f"{l}（{b}→{a}）" for l, a, b in reversed(lines)]
-        return " ⇒ ".join(legs)
+        legs = [{"line": l, "from": b, "to": a} for l, a, b in reversed(lines) if a != b]
+        return legs
 
     result = {}
     for (line, st, k), t in best.items():
@@ -379,8 +379,9 @@ def compute(max_transfers=2, max_minutes=60):
             continue
         cur = result.get(st)
         if cur is None or (t, k) < (cur["minutes"], cur["transfers"]):
-            result[st] = {"station": st, "minutes": t, "transfers": k,
-                          "route": route((line, st, k))}
+            legs = route((line, st, k))
+            result[st] = {"station": st, "minutes": t, "transfers": k, "legs": legs,
+                          "route": " ⇒ ".join(f"{g['line']}（{g['from']}→{g['to']}）" for g in legs)}
     return result
 
 

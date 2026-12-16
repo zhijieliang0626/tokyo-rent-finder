@@ -20,6 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import rail_graph  # noqa: E402
+import details  # noqa: E402
+import mcdonalds  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 BASE = "https://www.chintai.net"
@@ -90,6 +92,17 @@ def parse_page(html, station):
             floor = room_spans[-1] if room_spans else ""
             tags = [text(t).lstrip("#") for t in a.select(".c-cassette-list__tag")]
             img = a.select_one(".c-cassette-list__image img")
+            photos = []
+            btn = a.select_one(".c-cassette-list__image")
+            if btn and btn.get("data-images"):
+                try:
+                    urls = json.loads(btn["data-images"])
+                    caps = json.loads(btn.get("data-captions") or "[]")
+                    for j, u in enumerate(urls[:8]):
+                        cap = caps[j]["name"] if j < len(caps) and isinstance(caps[j], dict) else ""
+                        photos.append({"src": u, "cap": cap or ""})
+                except ValueError:
+                    pass
             shop = text(a.select_one(".c-cassette-list__store-link"))
             items.append({
                 "id": key,
@@ -110,6 +123,7 @@ def parse_page(html, station):
                 "first_walk": first_walk,
                 "tags": tags[:6],
                 "img": (img.get("src") if img else None) or (bimg.get("src") if bimg else None),
+                "photos": photos,
                 "shop": shop,
                 "building_rooms": int(cnt_input["value"]) if cnt_input and cnt_input.get("value", "").isdigit() else None,
             })
@@ -188,7 +202,7 @@ def main():
                 got += 1
                 walk = it["first_walk"] if it["first_station"].endswith(f"/{s['name']}駅") else None
                 cand = {"station": s["name"], "minutes": s["minutes"], "transfers": s["transfers"],
-                        "route": s["route"], "walk": walk}
+                        "route": s["route"], "legs": s["legs"], "walk": walk}
                 prev = found.get(it["id"])
                 if prev is None:
                     it["via"] = [cand]
@@ -205,12 +219,23 @@ def main():
                               "code": s["code"], "pref": s["pref"], "hits": total})
         print(f"[{i+1}/{len(stations)}] {s['name']} ({s['minutes']}分/{s['transfers']}回) -> {total}件", flush=True)
 
+    # 详情页（朝向、联系方式、坐标…），只抓新物件
+    details.enrich(list(found.values()), fetch, session, delay=delay)
+    shops = mcdonalds.load()
+
     # 选出每个物件最优的车站（通勤时间最短）
     for it in found.values():
+        det = it.get("detail") or {}
+        walks = {x["station"]: x["walk"] for x in det.get("stations", [])}
+        for v in it["via"]:
+            if v["station"] in walks:
+                v["walk"] = walks[v["station"]]
+        it["mcd"] = mcdonalds.nearest(shops, det.get("lat"), det.get("lng"))
         it["via"].sort(key=lambda v: (v["minutes"] + (v["walk"] or 10), v["transfers"]))
         best = it["via"][0]
         it.update({"station": best["station"], "commute": best["minutes"],
-                   "transfers": best["transfers"], "route": best["route"], "walk": best["walk"]})
+                   "transfers": best["transfers"], "route": best["route"],
+                   "legs": best["legs"], "walk": best["walk"]})
 
     # 记录首次发现时间
     now = datetime.now(JST).isoformat(timespec="minutes")
@@ -232,7 +257,7 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": now, "source": "CHINTAI (chintai.net)",
-                   "conditions": c, "count": len(listings),
+                   "conditions": c, "count": len(listings), "mcd_ready": bool(shops),
                    "listings": listings}, f, ensure_ascii=False, indent=1)
     with open(STATIONS_OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": now, "stations": station_stats}, f, ensure_ascii=False, indent=1)
