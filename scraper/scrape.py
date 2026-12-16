@@ -98,7 +98,7 @@ def parse_page(html, station):
                 try:
                     urls = json.loads(btn["data-images"])
                     caps = json.loads(btn.get("data-captions") or "[]")
-                    for j, u in enumerate(urls[:20]):
+                    for j, u in enumerate(urls[:1]):
                         cap = caps[j]["name"] if j < len(caps) and isinstance(caps[j], dict) else ""
                         photos.append({"src": u, "cap": cap or ""})
                 except ValueError:
