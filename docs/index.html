@@ -166,7 +166,8 @@ td.r{text-align:right}
       <label>面积 ≥（㎡）<input type="number" id="f-area" value="35"></label>
       <label>築年数 ≤<input type="number" id="f-age" value="30"></label>
       <label>车站徒步 ≤（分）<input type="number" id="f-walk" value="10"></label>
-      <label>通勤 ≤（分）<input type="number" id="f-commute" value="40"></label>
+      <label>全程通勤 ≥（分）<input type="number" id="f-cmin" value="0"></label>
+      <label>全程通勤 ≤（分）<input type="number" id="f-commute" value="40"></label>
       <label>换乘 ≤<select id="f-tr"><option value="0">直达</option><option value="1">1 次</option><option value="2" selected>2 次</option></select></label>
       <label>麦当劳步行 ≤（分，空=不限）<input type="number" id="f-mcd" placeholder="不限"></label>
       <label>搜索<input type="text" id="f-q" placeholder="车站 / 地址 / 名字"></label>
@@ -200,7 +201,7 @@ td.r{text-align:right}
 </div>
 
 <section id="tab-stations" hidden>
-  <p class="note">40 分钟 / 换乘 ≤2 次可到驹场东大前的车站。通勤 = 乘车＋换乘（估算，±3 分）。点表头排序。</p>
+  <p class="note">40 分钟 / 换乘 ≤2 次可到驹场东大前的车站。表里的「通勤」只算电车＋换乘；房源卡片上的「全程」再加上从家走到车站和出站到校门。点表头排序。</p>
   <table id="st-table"><thead><tr>
     <th data-k="station">车站</th><th data-k="minutes">通勤</th><th data-k="transfers">换乘</th><th data-k="hits">房源</th><th>路线</th>
   </tr></thead><tbody></tbody></table>
@@ -219,7 +220,7 @@ const store = {
 let DATA = {listings: []}, STATIONS = [];
 let favs = new Set(store.get('favs', [])), hidden = new Set(store.get('hidden', []));
 let layoutOn = new Set();
-const FIELDS = ['rent','area','age','walk','commute','tr','mcd','q','fee','fgn','new','hidden','sort'];
+const FIELDS = ['cmin','rent','area','age','walk','commute','tr','mcd','q','fee','fgn','new','hidden','sort'];
 const DEF = {};
 
 const LINE_COLOR = {
@@ -237,6 +238,7 @@ const DIR = {'南':'朝南','南東':'东南','南西':'西南','東':'朝东','
 function yen(n){ return n == null ? '-' : Math.round(n).toLocaleString('ja-JP'); }
 function man(n){ return +(n/10000).toFixed(2) + ''; }
 function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function door(x){ return x.commute + (x.walk ?? 10) + 1; }  // 家→车站 + 电车/换乘 + 駒場東大前站→校门约1分
 function isNew(x){ return x.first_seen && (Date.now() - new Date(x.first_seen).getTime()) < 48*3600e3; }
 function repoInfo(){
   const h = location.hostname, p = location.pathname.split('/').filter(Boolean);
@@ -279,7 +281,7 @@ function v(id){ const el = $('#f-' + id); return el.type === 'checkbox' ? el.che
 
 function filtered(){
   const rent = +v('rent') || 1e9, area = +v('area') || 0, age = v('age') === '' ? 999 : +v('age');
-  const walk = v('walk') === '' ? 99 : +v('walk'), cm = +v('commute') || 999, tr = +v('tr');
+  const walk = v('walk') === '' ? 99 : +v('walk'), cm = +v('commute') || 999, cmin = +v('cmin') || 0, tr = +v('tr');
   const mcd = v('mcd') === '' ? null : +v('mcd'), q = v('q').trim();
   let xs = DATA.listings.filter(x => {
     const d = x.detail || {};
@@ -287,7 +289,7 @@ function filtered(){
     if ((x.area || 0) < area) return false;
     if (x.age != null && x.age > age) return false;
     if (x.walk != null && x.walk > walk) return false;
-    if (x.commute > cm || x.transfers > tr) return false;
+    if (door(x) > cm || door(x) < cmin || x.transfers > tr) return false;
     if (mcd != null && (!x.mcd || x.mcd.walk > mcd)) return false;
     if (v('fgn') && d.foreigner !== 'ok') return false;
     if (layoutOn.size && !layoutOn.has(x.layout)) return false;
@@ -304,7 +306,7 @@ function filtered(){
   });
   xs = [...m.values()];
   const key = {
-    total: x => x.total, commute: x => x.commute * 100 + (x.walk ?? 10), area: x => -x.area,
+    total: x => x.total, commute: x => door(x) * 10 + x.transfers, area: x => -x.area,
     unit: x => x.total / x.area, age: x => x.age ?? 99, mcd: x => x.mcd ? x.mcd.m : 1e9,
     new: x => -new Date(x.first_seen).getTime()
   }[v('sort')];
@@ -360,7 +362,7 @@ function card(x){
       <span class="sp">${esc(x.floor)}${x.floors ? '/' + x.floors + 'F' : ''}</span>
       ${d.position ? `<span class="sp">${esc(d.position)}</span>` : ''}
     </div>
-    <div class="sec"><div class="lab">去学校<b>🚃 ${x.commute} 分 · ${x.transfers ? '换乘 ' + x.transfers + ' 次' : '直达'}</b></div>${route(x)}</div>
+    <div class="sec"><div class="lab">去学校<b>🚪 全程 ${door(x)} 分 · ${x.transfers ? '换乘 ' + x.transfers + ' 次' : '直达'}</b></div><div class="upd" style="margin:-2px 0 6px">走路 ${x.walk ?? '≤10'} 分 + 电车/换乘 ${x.commute} 分 + 出站到校门 1 分</div>${route(x)}</div>
     <div class="sec facts">${mcd}${mv || init}${mv ? init : ''}</div>
     <div class="sec">
       <div class="lab">联系<b></b></div>
@@ -376,7 +378,7 @@ function render(){
   const o = {}; FIELDS.forEach(f => o[f] = v(f)); store.set('filters2', o);
   const xs = filtered();
   $('#count').textContent = `${xs.length} 套`;
-  $('#fsum').textContent = `≤${man(+v('rent') || 0)}万 · ≥${v('area')}㎡ · 築≤${v('age')} · 徒歩≤${v('walk')} · 通勤≤${v('commute')}分`;
+  $('#fsum').textContent = `≤${man(+v('rent') || 0)}万 · ≥${v('area')}㎡ · 築≤${v('age')} · 徒歩≤${v('walk')} · 全程${+v('cmin') ? v('cmin') + '–' : '≤'}${v('commute')}分`;
   $('#grid').innerHTML = xs.length ? xs.map(card).join('') : '<div class="empty">没有符合条件的房源，放宽一点条件试试。</div>';
   renderFav(); buildDeck(); photoIdx = 0; renderDeck();
 }
@@ -403,7 +405,7 @@ function swipeCard(x, back){
     <div class="sinfo">
       <div class="row2"><span><b>${esc(x.layout)}</b></span><span><b>${x.area}</b>㎡</span>
         ${d.direction ? `<span>☀︎ ${esc(DIR[d.direction] || d.direction)}</span>` : ''}<span>築${x.age ?? '?'}年</span><span>${esc(x.floor)}</span></div>
-      <div class="mini">🚃 <b>${x.commute}分</b>${x.transfers ? '·换' + x.transfers : '·直达'}　🏠${x.walk != null ? x.walk : '≤10'}分→ ${miniRoute(x)}</div>
+      <div class="mini">🚪 全程 <b>${door(x)}分</b>${x.transfers ? '·换乘' + x.transfers : '·直达'}　🏠走${x.walk != null ? x.walk : '≤10'}分→ ${miniRoute(x)}</div>
       <div class="row2">
         ${x.mcd ? `<span class="${x.mcd.walk <= 10 ? 'g' : ''}">🍔 ${x.mcd.walk}分</span>` : ''}
         ${d.move_in ? `<span>📅 ${esc(d.move_in.replace('空予定', '').replace('即入居可', '随时').replace(/[()（）]/g, ''))}</span>` : ''}
