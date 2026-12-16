@@ -238,6 +238,11 @@ const DIR = {'南':'朝南','南東':'东南','南西':'西南','東':'朝东','
 function yen(n){ return n == null ? '-' : Math.round(n).toLocaleString('ja-JP'); }
 function man(n){ return +(n/10000).toFixed(2) + ''; }
 function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function dirUrl(x){
+  const d = x.detail || {};
+  const o = d.lat ? `${d.lat},${d.lng}` : encodeURIComponent(x.address + ' ' + x.name);
+  return `https://www.google.com/maps/dir/?api=1&origin=${o}&destination=${encodeURIComponent('駒場東大前駅')}&travelmode=transit`;
+}
 function door(x){ return x.commute + (x.walk ?? 10) + 1; }  // 家→车站 + 电车/换乘 + 駒場東大前站→校门约1分
 function isNew(x){ return x.first_seen && (Date.now() - new Date(x.first_seen).getTime()) < 48*3600e3; }
 function repoInfo(){
@@ -333,7 +338,7 @@ function route(x){
 function card(x){
   const d = x.detail || {}, fav = favs.has(x.id), hid = hidden.has(x.id);
   const photos = (x.photos && x.photos.length ? x.photos : [{src: x.img, cap: ''}]).filter(p => p.src).slice(0, 8);
-  const maps = d.lat ? `https://www.google.com/maps/search/?api=1&query=${d.lat},${d.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.address + ' ' + x.name)}`;
+  const maps = dirUrl(x);
   const fg = d.foreigner === 'ok' ? '<span class="tag ok">外国人可</span>' : d.foreigner === 'no' ? '<span class="tag ng">外国人不可</span>' : '';
   const mcd = x.mcd
     ? `<div class="fact ${x.mcd.walk <= 10 ? 'good' : ''}"><small>🍔 最近的麦当劳</small><b>步行约 ${x.mcd.walk} 分</b> · ${x.mcd.m >= 1000 ? (x.mcd.m/1000).toFixed(1) + 'km' : x.mcd.m + 'm'}</div>`
@@ -354,7 +359,7 @@ function card(x){
     <div class="pr"><div class="price">${man(x.rent)}<span>万円</span></div>
       <div class="fee">${x.fee ? '管理费 ' + yen(x.fee) : '无管理费'}<br>月付 <b>${yen(x.total)}</b> 円</div></div>
     <div class="nm">${esc(x.name)}</div>
-    <div class="loc">📍 ${esc(x.address)} <a href="${maps}" target="_blank" rel="noopener">地图 ↗</a></div>
+    <div class="loc">📍 ${esc(x.address)} <a href="${maps}" target="_blank" rel="noopener">🗺 去学校路线 ↗</a></div>
     <div class="specs">
       <span class="sp"><b>${esc(x.layout)}</b></span><span class="sp"><b>${x.area}</b>㎡</span>
       ${d.direction ? `<span class="sp">☀︎ ${esc(DIR[d.direction] || d.direction)}</span>` : ''}
@@ -409,7 +414,7 @@ function swipeCard(x, back){
       <div class="row2">
         ${x.mcd ? `<span class="${x.mcd.walk <= 10 ? 'g' : ''}">🍔 ${x.mcd.walk}分</span>` : ''}
         ${d.move_in ? `<span>📅 ${esc(d.move_in.replace('空予定', '').replace('即入居可', '随时').replace(/[()（）]/g, ''))}</span>` : ''}
-        <span>📍 ${esc(x.address.replace(/^(東京都|神奈川県)/, ''))}</span>
+        <a href="${dirUrl(x)}" target="_blank" rel="noopener" onpointerdown="event.stopPropagation()" style="text-decoration:none"><span>🗺 ${esc(x.address.replace(/^(東京都|神奈川県)/, ''))} · 路线 ↗</span></a>
       </div>
     </div></div>`;
 }
