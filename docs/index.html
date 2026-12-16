@@ -94,6 +94,40 @@ th{background:#faf9f6;font-weight:600;cursor:pointer;white-space:nowrap}
 td.r{text-align:right}
 .note{font-size:12px;color:var(--muted);margin:16px 2px}
 .note a{color:var(--accent)}
+/* swipe */
+.deck-meta{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin:0 4px 8px}
+.deck{position:relative;height:calc(100vh - 370px);height:calc(100dvh - 370px);min-height:430px;max-width:440px;margin:0 auto}
+.sc{position:absolute;inset:0;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);display:flex;flex-direction:column;touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform}
+.sc.back{transform:scale(.95) translateY(12px);filter:brightness(.97)}
+.sc .sph{position:relative;flex:1 1 58%;min-height:0;background:#e9e7e0 center/cover no-repeat}
+.sc .sph.plan{background-size:contain;background-color:#fff}
+.sc .bars{position:absolute;top:8px;left:10px;right:10px;display:flex;gap:4px}
+.sc .bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.45)}
+.sc .bars i.on{background:#fff}
+.sc .bd{position:absolute;left:12px;top:18px;display:flex;gap:5px}
+.sc .grad{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.sc .grad .price{color:#fff}
+.sc .grad .fee{color:rgba(255,255,255,.85);text-align:left}
+.sc .sinfo{flex:0 0 auto;padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.sc .stamp{position:absolute;top:40px;font-size:30px;font-weight:900;padding:4px 14px;border:4px solid;border-radius:10px;opacity:0;transform:rotate(-14deg)}
+.sc .stamp.like{left:20px;color:#2fbf71;border-color:#2fbf71}
+.sc .stamp.nope{right:20px;color:var(--red);border-color:var(--red);transform:rotate(14deg)}
+.mini{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:13px}
+.mini .ln{font-size:11px;color:#fff;border-radius:999px;padding:1px 7px}
+.mini b{font-weight:700}
+.row2{display:flex;gap:6px;flex-wrap:wrap;font-size:12.5px}
+.row2 span{background:#f3f2ed;border-radius:8px;padding:3px 8px}
+.row2 span.g{background:var(--soft)}
+.deck-btns{display:flex;justify-content:center;gap:18px;margin-top:14px;padding-bottom:env(safe-area-inset-bottom)}
+.rb{width:58px;height:58px;border-radius:50%;border:none;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.1);font-size:24px;cursor:pointer}
+.rb.no{color:var(--red)} .rb.yes{color:#2fbf71;font-size:26px}
+.rb.undo,.rb.info{width:44px;height:44px;font-size:18px;align-self:center;color:var(--muted)}
+.rb.info{font-family:Georgia,serif;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:none;align-items:flex-end;justify-content:center}
+.modal.on{display:flex}
+.modal-in{background:var(--bg);width:100%;max-width:480px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;position:relative;padding:10px}
+.mclose{position:sticky;top:0;float:right;z-index:3;border:none;background:#fff;border-radius:50%;width:34px;height:34px;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.fav-actions{display:flex;gap:8px;margin-top:4px}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
@@ -101,15 +135,31 @@ td.r{text-align:right}
 <div class="top"><div class="top-in">
   <div class="title"><h1>驹场找房</h1><span class="upd" id="upd"></span></div>
   <div class="tabs" id="tabs">
-    <button class="chip on" data-tab="list">房源</button>
-    <button class="chip" data-tab="fav">★ 收藏 <span id="favn"></span></button>
+    <button class="chip on" data-tab="swipe">🔥 刷房</button>
+    <button class="chip" data-tab="fav">❤️ 收藏 <span id="favn"></span></button>
+    <button class="chip" data-tab="list">全部</button>
     <button class="chip" data-tab="stations">车站一览</button>
   </div>
 </div></div>
 
 <div class="wrap">
-<section id="tab-list">
-  <details class="filters">
+<section id="tab-list" hidden>
+  <div class="bar">
+    <span class="count" id="count"></span>
+    <select class="sort" id="f-sort">
+      <option value="total">💴 总额低→高</option>
+      <option value="commute">🚃 通勤短→长</option>
+      <option value="area">📐 面积大→小</option>
+      <option value="unit">每㎡最便宜</option>
+      <option value="age">🏗 最新建</option>
+      <option value="mcd">🍔 离麦当劳近</option>
+      <option value="new">🆕 最新上架</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+  <details class="filters" id="filters">
     <summary><span>⚙︎ 条件 <span class="upd" id="fsum"></span></span><span class="upd">展开</span></summary>
     <div class="fgrid">
       <label>家賃上限（円）<input type="number" id="f-rent" step="5000" value="130000"></label>
@@ -129,22 +179,25 @@ td.r{text-align:right}
         <a class="chip" id="update-link" target="_blank" rel="noopener" style="text-decoration:none">⟳ 立即抓取最新数据</a></div>
     </div>
   </details>
-  <div class="bar">
-    <span class="count" id="count"></span>
-    <select class="sort" id="f-sort">
-      <option value="total">💴 总额低→高</option>
-      <option value="commute">🚃 通勤短→长</option>
-      <option value="area">📐 面积大→小</option>
-      <option value="unit">每㎡最便宜</option>
-      <option value="age">🏗 最新建</option>
-      <option value="mcd">🍔 离麦当劳近</option>
-      <option value="new">🆕 最新上架</option>
-    </select>
+<section id="tab-swipe">
+  <div class="deck-meta"><span id="deck-left"></span><span class="upd">← 不要　·　需要 →</span></div>
+  <div class="deck" id="deck"></div>
+  <div class="deck-btns">
+    <button class="rb no" onclick="decide(-1)" aria-label="不要">✕</button>
+    <button class="rb undo" onclick="undo()" aria-label="撤销">↺</button>
+    <button class="rb info" onclick="openDetail()" aria-label="详情">i</button>
+    <button class="rb yes" onclick="decide(1)" aria-label="需要">♥</button>
   </div>
-  <div class="grid" id="grid"></div>
 </section>
 
-<section id="tab-fav" hidden><div class="grid" id="fav-grid"></div></section>
+<section id="tab-fav" hidden>
+  <p class="note" id="fav-note"></p>
+  <div class="grid" id="fav-grid"></div>
+</section>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeDetail()">
+  <div class="modal-in"><button class="mclose" onclick="closeDetail()">✕</button><div id="modal-body"></div></div>
+</div>
 
 <section id="tab-stations" hidden>
   <p class="note">40 分钟 / 换乘 ≤2 次可到驹场东大前的车站。通勤 = 乘车＋换乘（估算，±3 分）。点表头排序。</p>
@@ -212,6 +265,14 @@ async function load(){
   FIELDS.forEach(f => { const el = $('#f-' + f); DEF[f] = el.type === 'checkbox' ? el.checked : el.value; });
   const o = store.get('filters2', null);
   if (o) FIELDS.forEach(f => { if (o[f] === undefined) return; const el = $('#f-' + f); el.type === 'checkbox' ? el.checked = o[f] : el.value = o[f]; });
+  // 已下架的房源：从收藏/隐藏里清掉
+  if (DATA.listings.length) {
+    const ids = new Set(DATA.listings.map(x => x.id));
+    const gone = [...favs].filter(id => !ids.has(id));
+    favs = new Set([...favs].filter(id => ids.has(id))); hidden = new Set([...hidden].filter(id => ids.has(id)));
+    store.set('favs', [...favs]); store.set('hidden', [...hidden]);
+    if (gone.length) $('#fav-note').textContent = `有 ${gone.length} 套收藏已下架，已自动删除。`;
+  }
   render(); renderStations();
 }
 function v(id){ const el = $('#f-' + id); return el.type === 'checkbox' ? el.checked : el.value; }
@@ -285,7 +346,7 @@ function card(x){
       ${photos.map((p, i) => `<img src="${esc(p.src)}" class="${/間取/.test(p.cap) ? 'plan' : ''}" ${i ? 'loading="lazy"' : ''} alt="${esc(p.cap)}">`).join('')}
     </div><span class="pc">1 / ${photos.length}</span>
     <div class="bd">${isNew(x) ? '<span class="tag new">NEW</span>' : ''}${fg}</div>
-    <div class="acts"><button onclick="toggleFav('${x.id}')" aria-label="收藏">${fav ? '★' : '☆'}</button><button onclick="toggleHide('${x.id}')" aria-label="隐藏">${hid ? '↺' : '✕'}</button></div>
+    <div class="acts"><button onclick="toggleFav('${x.id}')" aria-label="收藏">${fav ? '❤️' : '♡'}</button><button onclick="toggleHide('${x.id}')" aria-label="隐藏">${hid ? '↺' : '✕'}</button></div>
   </div>
   <div class="bd2">
     <div class="pr"><div class="price">${man(x.rent)}<span>万円</span></div>
@@ -317,9 +378,99 @@ function render(){
   $('#count').textContent = `${xs.length} 套`;
   $('#fsum').textContent = `≤${man(+v('rent') || 0)}万 · ≥${v('area')}㎡ · 築≤${v('age')} · 徒歩≤${v('walk')} · 通勤≤${v('commute')}分`;
   $('#grid').innerHTML = xs.length ? xs.map(card).join('') : '<div class="empty">没有符合条件的房源，放宽一点条件试试。</div>';
+  renderFav(); buildDeck(); photoIdx = 0; renderDeck();
+}
+// ---------- 刷房（Tinder 式） ----------
+let deck = [], hist = [], photoIdx = 0;
+function buildDeck(){ deck = filtered().filter(x => !favs.has(x.id) && !hidden.has(x.id)); }
+function pics(x){ return (x.photos && x.photos.length ? x.photos : [{src: x.img, cap: ''}]).filter(p => p.src).slice(0, 8); }
+function miniRoute(x){
+  const legs = x.legs || [];
+  if (!legs.length) return `<b>${esc(x.station)}</b>`;
+  return `<b>${esc(legs[0].from)}</b>` + legs.map(g => ` <span class="ln" style="background:${LINE_COLOR[g.line] || '#999'}">${esc(SHORT(g.line))}</span> <b>${esc(g.to)}</b>`).join('');
+}
+function swipeCard(x, back){
+  const d = x.detail || {}, ps = pics(x), p = ps[photoIdx] || ps[0] || {src: ''};
+  const fg = d.foreigner === 'ok' ? '<span class="tag ok">外国人可</span>' : d.foreigner === 'no' ? '<span class="tag ng">外国人不可</span>' : '';
+  return `<div class="sc ${back ? 'back' : ''}" ${back ? '' : 'id="top"'}>
+    <div class="sph ${/間取/.test(p.cap) ? 'plan' : ''}" style="background-image:url('${esc(p.src)}')">
+      <div class="bars">${ps.map((_, i) => `<i class="${i === photoIdx ? 'on' : ''}"></i>`).join('')}</div>
+      <div class="bd">${isNew(x) ? '<span class="tag new">NEW</span>' : ''}${fg}</div>
+      <div class="stamp like">需要</div><div class="stamp nope">不要</div>
+      <div class="grad"><div class="price">${man(x.rent)}<span>万円</span></div>
+        <div class="fee">${x.fee ? '+管理费 ' + yen(x.fee) : '无管理费'} · ${esc(x.name)}</div></div>
+    </div>
+    <div class="sinfo">
+      <div class="row2"><span><b>${esc(x.layout)}</b></span><span><b>${x.area}</b>㎡</span>
+        ${d.direction ? `<span>☀︎ ${esc(DIR[d.direction] || d.direction)}</span>` : ''}<span>築${x.age ?? '?'}年</span><span>${esc(x.floor)}</span></div>
+      <div class="mini">🚃 <b>${x.commute}分</b>${x.transfers ? '·换' + x.transfers : '·直达'}　🏠${x.walk != null ? x.walk : '≤10'}分→ ${miniRoute(x)}</div>
+      <div class="row2">
+        ${x.mcd ? `<span class="${x.mcd.walk <= 10 ? 'g' : ''}">🍔 ${x.mcd.walk}分</span>` : ''}
+        ${d.move_in ? `<span>📅 ${esc(d.move_in.replace('空予定', '').replace('即入居可', '随时').replace(/[()（）]/g, ''))}</span>` : ''}
+        <span>📍 ${esc(x.address.replace(/^(東京都|神奈川県)/, ''))}</span>
+      </div>
+    </div></div>`;
+}
+function renderDeck(){
+  $('#deck-left').textContent = deck.length ? `还剩 ${deck.length} 套` : '';
+  if (!deck.length) { $('#deck').innerHTML = `<div class="empty">全部看完了 🎉<br><br>新房源每 3 小时更新一次，<br>也可以去「条件」放宽一下。</div>`; return; }
+  $('#deck').innerHTML = (deck[1] ? swipeCard(deck[1], true) : '') + swipeCard(deck[0], false);
+  bindDrag($('#top'));
+}
+function bindDrag(el){
+  let sx = 0, sy = 0, dx = 0, drag = false, moved = false;
+  const like = el.querySelector('.like'), nope = el.querySelector('.nope');
+  el.addEventListener('pointerdown', e => { drag = true; moved = false; sx = e.clientX; sy = e.clientY; dx = 0; el.style.transition = 'none'; });
+  el.addEventListener('pointermove', e => {
+    if (!drag) return;
+    dx = e.clientX - sx; const dy = e.clientY - sy;
+    if (!moved && Math.abs(dx) < 8) return;
+    if (!moved && Math.abs(dy) > Math.abs(dx)) { drag = false; return; }
+    moved = true; el.setPointerCapture(e.pointerId);
+    el.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+    like.style.opacity = Math.max(0, Math.min(1, dx / 90)); nope.style.opacity = Math.max(0, Math.min(1, -dx / 90));
+  });
+  const end = e => {
+    if (!drag) return; drag = false;
+    if (!moved) { // 点击：左右三分之一切换照片，中间看详情
+      const r = el.getBoundingClientRect(), xr = (e.clientX - r.left) / r.width, ph = el.querySelector('.sph').getBoundingClientRect();
+      if (e.clientY > ph.bottom) { openDetail(); return; }
+      const n = pics(deck[0]).length;
+      if (xr < .33) photoIdx = Math.max(0, photoIdx - 1); else if (xr > .67) photoIdx = Math.min(n - 1, photoIdx + 1); else { openDetail(); return; }
+      renderDeck(); return;
+    }
+    if (Math.abs(dx) > 100) fly(el, dx > 0 ? 1 : -1);
+    else { el.style.transition = 'transform .25s'; el.style.transform = ''; like.style.opacity = 0; nope.style.opacity = 0; }
+  };
+  el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+}
+function fly(el, dir){
+  el.style.transition = 'transform .3s ease-in';
+  el.style.transform = `translateX(${dir * 600}px) rotate(${dir * 30}deg)`;
+  setTimeout(() => commit(dir), 220);
+}
+function decide(dir){ const el = $('#top'); if (!el) return; el.querySelector(dir > 0 ? '.like' : '.nope').style.opacity = 1; fly(el, dir); }
+function commit(dir){
+  const x = deck.shift(); if (!x) return;
+  hist.push({id: x.id, dir, x});
+  if (dir > 0) favs.add(x.id); else hidden.add(x.id);
+  store.set('favs', [...favs]); store.set('hidden', [...hidden]);
+  photoIdx = 0; renderDeck(); renderFav();
+}
+function undo(){
+  const h = hist.pop(); if (!h) return;
+  favs.delete(h.id); hidden.delete(h.id); store.set('favs', [...favs]); store.set('hidden', [...hidden]);
+  deck.unshift(h.x); photoIdx = 0; renderDeck(); renderFav();
+}
+function openDetail(x){
+  x = x || deck[0]; if (!x) return;
+  $('#modal-body').innerHTML = card(x); $('#modal').classList.add('on'); document.body.style.overflow = 'hidden';
+}
+function closeDetail(){ $('#modal').classList.remove('on'); document.body.style.overflow = ''; }
+function renderFav(){
   const fx = DATA.listings.filter(x => favs.has(x.id));
   $('#favn').textContent = favs.size ? favs.size : '';
-  $('#fav-grid').innerHTML = fx.length ? fx.map(card).join('') : '<div class="empty">点照片右上角 ☆ 收藏。</div>';
+  $('#fav-grid').innerHTML = fx.length ? fx.map(card).join('') : '<div class="empty">在「刷房」里右划，喜欢的房子会出现在这里。</div>';
 }
 function toggleFav(id){ favs.has(id) ? favs.delete(id) : favs.add(id); store.set('favs', [...favs]); render(); }
 function toggleHide(id){ hidden.has(id) ? hidden.delete(id) : hidden.add(id); store.set('hidden', [...hidden]); render(); }
@@ -343,8 +494,10 @@ $('#reset').onclick = () => {
 };
 document.querySelectorAll('#tabs .chip').forEach(b => b.onclick = () => {
   document.querySelectorAll('#tabs .chip').forEach(x => x.classList.toggle('on', x === b));
-  ['list', 'fav', 'stations'].forEach(t => $('#tab-' + t).hidden = (t !== b.dataset.tab));
+  ['swipe', 'list', 'fav', 'stations'].forEach(t => $('#tab-' + t).hidden = (t !== b.dataset.tab));
   window.scrollTo(0, 0);
+  $('#filters').hidden = !['swipe', 'list'].includes(b.dataset.tab);
+  if (b.dataset.tab === 'swipe') { buildDeck(); renderDeck(); }
 });
 load();
 </script>
