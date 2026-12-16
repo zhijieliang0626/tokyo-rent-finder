@@ -153,7 +153,8 @@ def main():
     commute = rail_graph.compute(max_transfers=c["max_transfers"], max_minutes=c["max_commute_min"] + 5)
     stations = []
     for st, r in commute.items():
-        if r["minutes"] > c["max_commute_min"]:
+        # 全程 = 走路(≥1分) + 电车 + 到校门(1分)，所以电车最多 max-2 分
+        if r["minutes"] + 2 > c["max_commute_min"]:
             continue
         info = codes.get(st)
         if not info:
