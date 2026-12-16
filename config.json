@@ -1,0 +1,12 @@
+{
+  "conditions": {
+    "max_rent_yen": 130000,
+    "rent_includes_fee": false,
+    "min_area_m2": 35,
+    "max_walk_min": 10,
+    "max_age_years": 30,
+    "max_commute_min": 40,
+    "max_transfers": 2
+  },
+  "request_delay_sec": 1.5
+}
