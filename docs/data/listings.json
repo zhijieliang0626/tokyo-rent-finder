@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:05+09:00",
+ "updated": "2026-12-17T07:46+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -6744,8 +6744,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089700000012142703460001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142703460001/",
+   "id": "C010088760000010830603690001",
+   "url": "https://www.chintai.net/detail/bk/C010088760000010830603690001/",
    "name": "グレースカメリア市が尾",
    "address": "神奈川県横浜市青葉区荏田西１丁目",
    "rent": 107000,
@@ -6762,17 +6762,17 @@
    "first_walk": 7.0,
    "tags": [
     "都市ガス",
-    "独立洗面台",
-    "バス･トイレ別"
+    "自転車置き場あり",
+    "独立洗面台"
    ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142703460001.jpg",
+   "img": "https://thumbnail.chintai.net/C010088760000010830603690001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1214/32/37902506/1125956256.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_1083/32/25658116/745073829.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
+   "shop": "株式会社タウンハウジング神奈川 青葉台店",
    "building_rooms": null,
    "via": [
     {
@@ -6823,12 +6823,12 @@
       "walk": 14
      }
     ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
+    "shop_name": "株式会社タウンハウジング神奈川 青葉台店",
+    "shop_tel": "045-983-2260",
+    "shop_address": "神奈川県横浜市青葉区青葉台２丁目6-13青葉台Ｔ・Ｋビル２階",
     "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/15"
+    "updated": "2026/12/17"
    },
    "mcd": null,
    "station": "市が尾",
@@ -6848,7 +6848,7 @@
     }
    ],
    "walk": 7,
-   "first_seen": "2026-12-16T22:57+09:00"
+   "first_seen": "2026-12-17T07:46+09:00"
   },
   {
    "id": "C010088820000010861517780001",
@@ -22790,113 +22790,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010091320000010771280640001",
-   "url": "https://www.chintai.net/detail/bk/C010091320000010771280640001/",
-   "name": "オーキッドテラス宮崎台",
-   "address": "神奈川県川崎市宮前区宮崎",
-   "rent": 124000,
-   "fee": 7000,
-   "total": 131000,
-   "deposit": "12.4万円",
-   "key_money": "12.4万円",
-   "layout": "1LDK",
-   "area": 49.02,
-   "age": 17.0,
-   "floors": 4,
-   "floor": "1階",
-   "first_station": "東急田園都市線/宮崎台駅",
-   "first_walk": 6.0,
-   "tags": [
-    "カウンターキッチン",
-    "防犯キー",
-    "エレベーター"
-   ],
-   "img": "https://thumbnail.chintai.net/C010091320000010771280640001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_1077/32/37897831/1125777594.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 鷺沼店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "宮崎台",
-     "minutes": 30,
-     "transfers": 1,
-     "route": "東急田園都市線（宮崎台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "宮崎台",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "鉄筋コンクリート造",
-    "built": "2009年07月",
-    "move_in": "空予定(2027年02月中旬)",
-    "foreigner": "?",
-    "conditions": "保証人不要",
-    "position": "角部屋",
-    "renewal": "124,000円",
-    "lat": 35.588705,
-    "lng": 139.595842,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "宮崎台",
-      "walk": 6
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "梶が谷",
-      "walk": 17
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "宮前平",
-      "walk": 19
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 鷺沼店",
-    "shop_tel": "044-870-6656",
-    "shop_address": "神奈川県川崎市宮前区土橋３丁目2-6 鷺沼プールサイドマンション104号",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/13"
-   },
-   "mcd": null,
-   "station": "宮崎台",
-   "commute": 30,
-   "transfers": 1,
-   "route": "東急田園都市線（宮崎台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "宮崎台",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "0000005220000000002113750002",
    "url": "https://www.chintai.net/detail/bk/0000005220000000002113750002/",
    "name": "プラザディア",
@@ -24546,8 +24439,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010088880000010940442740001",
-   "url": "https://www.chintai.net/detail/bk/C010088880000010940442740001/",
+   "id": "C010090870000004532111410001",
+   "url": "https://www.chintai.net/detail/bk/C010090870000004532111410001/",
    "name": "ＲＫＭ　ＨＯＵＳＥ",
    "address": "東京都世田谷区砧５丁目",
    "rent": 130000,
@@ -24567,14 +24460,14 @@
     "追い焚き",
     "インターネット月額利用料無料"
    ],
-   "img": "https://thumbnail.chintai.net/C010088880000010940442740001.jpg",
+   "img": "https://thumbnail.chintai.net/C010090870000004532111410001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1094/32/19513714/566632015.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_453/32/37741311/1120484112.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 経堂店",
+   "shop": "株式会社タウンハウジング東京 渋谷道玄坂店",
    "building_rooms": null,
    "via": [
     {
@@ -24625,12 +24518,12 @@
       "walk": 23
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 経堂店",
-    "shop_tel": "03-3425-4888",
-    "shop_address": "東京都世田谷区経堂1-24-16",
-    "shop_closed": "",
+    "shop_name": "株式会社タウンハウジング東京 渋谷道玄坂店",
+    "shop_tel": "03-5456-9988",
+    "shop_address": "東京都渋谷区道玄坂２丁目 6-14 ホマレヤビル8階",
+    "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/11"
+    "updated": "2026/12/17"
    },
    "mcd": null,
    "station": "祖師ヶ谷大蔵",
@@ -24650,7 +24543,7 @@
     }
    ],
    "walk": 10,
-   "first_seen": "2026-12-16T22:57+09:00"
+   "first_seen": "2026-12-17T07:46+09:00"
   },
   {
    "id": "0000005080000000008158740005",
@@ -27452,7 +27345,7 @@
    "img": "https://thumbnail.chintai.net/C010103340452730006309510001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01010334/09/51/045273000630951/011/0452730006309510001_20261211002930942.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01010334/09/51/045273000630951/011/0452730006309510001_20261217001521834.JPG",
      "cap": "間取り"
     }
    ],
@@ -28468,7 +28361,7 @@
    "img": "https://thumbnail.chintai.net/C010103350703870004640960001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01010335/40/96/070387000464096/011/0703870004640960001_20261211000854856.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01010335/40/96/070387000464096/011/0703870004640960001_20261217000520768.JPG",
      "cap": "間取り"
     }
    ],
@@ -29238,6 +29131,132 @@
    ],
    "walk": 7,
    "first_seen": "2026-12-16T22:57+09:00"
+  },
+  {
+   "id": "C010088870000010931015420001",
+   "url": "https://www.chintai.net/detail/bk/C010088870000010931015420001/",
+   "name": "メゾンドエクセランス",
+   "address": "東京都府中市白糸台４丁目",
+   "rent": 130000,
+   "fee": 6000,
+   "total": 136000,
+   "deposit": "なし",
+   "key_money": "1ヶ月",
+   "layout": "2LDK+S",
+   "area": 66.05,
+   "age": 15.0,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "京王線・京王新線/武蔵野台駅",
+   "first_walk": 5.0,
+   "tags": [
+    "カウンターキッチン",
+    "防犯キー",
+    "追い焚き"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088870000010931015420001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1093/32/38052060/1130678945.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 分倍河原店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "武蔵野台",
+     "minutes": 26,
+     "transfers": 1,
+     "route": "京王線（武蔵野台→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "武蔵野台",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 5
+    },
+    {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "軽量鉄骨造",
+    "built": "2011年12月",
+    "move_in": "空予定(2027年02月下旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "角部屋 / 最上階 / 1フロア1住居 / 上階無し / 南向き / 全室南向き / 2面採光 / 南面リビング",
+    "renewal": "1ヶ月",
+    "lat": 35.664169,
+    "lng": 139.507394,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "武蔵野台",
+      "walk": 5
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "白糸台",
+      "walk": 6
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 9
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 分倍河原店",
+    "shop_tel": "042-360-6371",
+    "shop_address": "東京都府中市片町２－２０－６",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/17"
+   },
+   "mcd": null,
+   "station": "武蔵野台",
+   "commute": 26,
+   "transfers": 1,
+   "route": "京王線（武蔵野台→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "武蔵野台",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 5,
+   "first_seen": "2026-12-17T07:46+09:00"
   },
   {
    "id": "C010089050000010971312580001",
