@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:46+09:00",
+ "updated": "2026-12-17T15:04+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 289,
+ "count": 286,
  "mcd_ready": false,
  "listings": [
   {
@@ -3405,7 +3405,7 @@
    "img": "https://thumbnail.chintai.net/0000006640000000002963610001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/63/61/000000000296361/011/0000000002963610001_20261211120538940.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/63/61/000000000296361/011/0000000002963610001_20261217104819273.JPG",
      "cap": ""
     }
    ],
@@ -5334,7 +5334,7 @@
    "img": "https://thumbnail.chintai.net/0000000420000000007513850002.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/13/85/000000000751385/011/0000000007513850002_20261211131556652.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/13/85/000000000751385/011/0000000007513850002_20261217112846906.JPG",
      "cap": ""
     }
    ],
@@ -13809,7 +13809,7 @@
    "img": "https://thumbnail.chintai.net/0000006600000000008174920009.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/74/92/000000000817492/011/0000000008174920009_20261212103535717.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/74/92/000000000817492/011/0000000008174920009_20261217112322989.JPG",
      "cap": ""
     }
    ],
@@ -18810,6 +18810,25 @@
    "building_rooms": null,
    "via": [
     {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 6
+    },
+    {
      "station": "東府中",
      "minutes": 27,
      "transfers": 1,
@@ -18865,14 +18884,14 @@
     "updated": "2026/12/13"
    },
    "mcd": null,
-   "station": "東府中",
-   "commute": 27,
+   "station": "多磨霊園",
+   "commute": 28,
    "transfers": 1,
-   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
    "legs": [
     {
      "line": "京王線",
-     "from": "東府中",
+     "from": "多磨霊園",
      "to": "明大前"
     },
     {
@@ -18881,7 +18900,7 @@
      "to": "駒場東大前"
     }
    ],
-   "walk": 10,
+   "walk": 6,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -18893,14 +18912,14 @@
    "fee": 6500,
    "total": 126500,
    "deposit": "なし",
-   "key_money": "12万",
+   "key_money": "6万",
    "layout": "1LDK",
    "area": 42.23,
    "age": 9.0,
    "floors": 2,
    "floor": "1階",
-   "first_station": "京王線・京王新線/多磨霊園駅",
-   "first_walk": 4.0,
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 10.0,
    "tags": [
     "防犯キー",
     "追い焚き",
@@ -18909,7 +18928,7 @@
    "img": "https://thumbnail.chintai.net/0000000310000000007413180003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/13/18/000000000741318/011/0000000007413180003_20261211134341338.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/13/18/000000000741318/011/0000000007413180003_20261217111002962.JPG",
      "cap": ""
     }
    ],
@@ -23125,113 +23144,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "0000000470000000008924460003",
-   "url": "https://www.chintai.net/detail/bk/0000000470000000008924460003/",
-   "name": "エクセリア北烏山",
-   "address": "東京都世田谷区北烏山１丁目",
-   "rent": 127000,
-   "fee": 5000,
-   "total": 132000,
-   "deposit": "なし",
-   "key_money": "25.4万",
-   "layout": "1LDK",
-   "area": 35.23,
-   "age": 4.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "京王線・京王新線/芦花公園駅",
-   "first_walk": 10.0,
-   "tags": [
-    "バイク置き場あり",
-    "ペット相談可",
-    "追い焚き"
-   ],
-   "img": "https://thumbnail.chintai.net/0000000470000000008924460003.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/24/46/000000000892446/011/0000000008924460003_20261211100514057.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 千歳烏山店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "芦花公園",
-     "minutes": 19,
-     "transfers": 1,
-     "route": "京王線（芦花公園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "芦花公園",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南西",
-    "structure": "軽量鉄骨造",
-    "built": "2022年08月",
-    "move_in": "空予定(2027年01月下旬)",
-    "foreigner": "?",
-    "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増）",
-    "position": "",
-    "renewal": "1ヶ月",
-    "lat": 35.676155,
-    "lng": 139.6057,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "芦花公園",
-      "walk": 9
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "千歳烏山",
-      "walk": 16
-     },
-     {
-      "line": "京王井の頭線",
-      "station": "富士見ヶ丘",
-      "walk": 14
-     }
-    ],
-    "shop_name": "株式会社エイブル 千歳烏山店",
-    "shop_tel": "03-5313-1121",
-    "shop_address": "東京都世田谷区南烏山6-4-3 タカラビル2F",
-    "shop_closed": "年末年始",
-    "shop_hours": "",
-    "updated": "2026/12/11"
-   },
-   "mcd": null,
-   "station": "芦花公園",
-   "commute": 19,
-   "transfers": 1,
-   "route": "京王線（芦花公園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "芦花公園",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010088820000010861516070001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861516070001/",
    "name": "エクセリア北烏山",
@@ -23669,8 +23581,8 @@
    "age": 22.0,
    "floors": 15,
    "floor": "3階",
-   "first_station": "横浜線/町田駅",
-   "first_walk": 4.0,
+   "first_station": "小田急小田原線/町田駅",
+   "first_walk": 5.0,
    "tags": [
     "ペット相談可",
     "エレベーター",
@@ -23759,113 +23671,6 @@
     }
    ],
    "walk": 5,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000006600000000002794490041",
-   "url": "https://www.chintai.net/detail/bk/0000006600000000002794490041/",
-   "name": "アーバンフラッツ町田",
-   "address": "東京都町田市原町田２丁目",
-   "rent": 122000,
-   "fee": 10000,
-   "total": 132000,
-   "deposit": "12.2万",
-   "key_money": "なし",
-   "layout": "1LDK",
-   "area": 38.05,
-   "age": 22.0,
-   "floors": 15,
-   "floor": "3階",
-   "first_station": "横浜線/町田駅",
-   "first_walk": 4.0,
-   "tags": [
-    "ペット相談可",
-    "エレベーター",
-    "防犯カメラ"
-   ],
-   "img": "https://thumbnail.chintai.net/0000006600000000002794490041.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/94/49/000000000279449/011/0000000002794490041_20261211114946805.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 町田駅前通店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "町田",
-     "minutes": 32,
-     "transfers": 1,
-     "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "町田",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 4
-    }
-   ],
-   "detail": {
-    "direction": "北東",
-    "structure": "鉄骨鉄筋コンクリート造",
-    "built": "2004年02月",
-    "move_in": "リフォーム中(2026年12月下旬)",
-    "foreigner": "ok",
-    "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 家賃保証会社利用必須 / 外国人可 / 留学生可 / 独身可",
-    "position": "",
-    "renewal": "1ヶ月",
-    "lat": 35.539792,
-    "lng": 139.451084,
-    "stations": [
-     {
-      "line": "横浜線",
-      "station": "町田",
-      "walk": 4
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "相模大野",
-      "walk": 21
-     },
-     {
-      "line": "横浜線",
-      "station": "成瀬",
-      "walk": 30
-     }
-    ],
-    "shop_name": "株式会社エイブル 町田駅前通店",
-    "shop_tel": "042-727-8124",
-    "shop_address": "東京都町田市原町田4-1-9 永井ビル１F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/11"
-   },
-   "mcd": null,
-   "station": "町田",
-   "commute": 32,
-   "transfers": 1,
-   "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "町田",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 4,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -26679,113 +26484,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "0000000260000000001943430008",
-   "url": "https://www.chintai.net/detail/bk/0000000260000000001943430008/",
-   "name": "スタ－ヴァレイ・Ⅲ",
-   "address": "東京都世田谷区瀬田４丁目",
-   "rent": 125000,
-   "fee": 10000,
-   "total": 135000,
-   "deposit": "18.75万",
-   "key_money": "12.5万",
-   "layout": "1LDK",
-   "area": 41.8,
-   "age": 27.0,
-   "floors": 3,
-   "floor": "3階",
-   "first_station": "東急田園都市線/用賀駅",
-   "first_walk": 9.0,
-   "tags": [
-    "家賃保証会社利用必須",
-    "インターネット月額利用料無料",
-    "都市ガス"
-   ],
-   "img": "https://thumbnail.chintai.net/0000000260000000001943430008.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/43/43/000000000194343/011/0000000001943430008_20261211100525595.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 用賀店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "用賀",
-     "minutes": 24,
-     "transfers": 1,
-     "route": "東急田園都市線（用賀→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "用賀",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "鉄筋コンクリート造",
-    "built": "1999年11月",
-    "move_in": "リフォーム中(2026年12月下旬)",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須 / 独身可",
-    "position": "",
-    "renewal": "1ヶ月",
-    "lat": 35.620407,
-    "lng": 139.629673,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "用賀",
-      "walk": 9
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "二子玉川",
-      "walk": 12
-     },
-     {
-      "line": "東急大井町線",
-      "station": "上野毛",
-      "walk": 18
-     }
-    ],
-    "shop_name": "株式会社エイブル 用賀店",
-    "shop_tel": "03-3708-4581",
-    "shop_address": "東京都世田谷区用賀4-9-28 セイジョー用賀ビル2F",
-    "shop_closed": "年末年始",
-    "shop_hours": "",
-    "updated": "2026/12/11"
-   },
-   "mcd": null,
-   "station": "用賀",
-   "commute": 24,
-   "transfers": 1,
-   "route": "東急田園都市線（用賀→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "用賀",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010088820000010861519060001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861519060001/",
    "name": "ファンファーレ",
@@ -27597,8 +27295,8 @@
    "age": 22.0,
    "floors": 15,
    "floor": "6階",
-   "first_station": "横浜線/町田駅",
-   "first_walk": 4.0,
+   "first_station": "小田急小田原線/町田駅",
+   "first_walk": 5.0,
    "tags": [
     "カウンターキッチン",
     "ペット相談可",
