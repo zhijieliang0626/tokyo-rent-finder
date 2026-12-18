@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:55+09:00",
+ "updated": "2026-12-19T02:51+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -11,7 +11,7 @@
   "max_transfers": 1
  },
  "count": 280,
- "mcd_ready": false,
+ "mcd_ready": true,
  "listings": [
   {
    "id": "C010088770000010841712260001",
@@ -119,7 +119,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 向ヶ丘遊園駅前店",
+    "m": 477,
+    "walk": 7,
+    "lat": 35.6164825,
+    "lng": 139.5640698
+   },
    "station": "登戸",
    "commute": 19,
    "transfers": 1,
@@ -226,7 +232,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 309,
+    "walk": 5,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -333,7 +345,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 309,
+    "walk": 5,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -440,7 +458,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246梶ヶ谷店",
+    "m": 1113,
+    "walk": 17,
+    "lat": 35.5965327,
+    "lng": 139.6030807
+   },
    "station": "梶が谷",
    "commute": 28,
    "transfers": 1,
@@ -552,7 +576,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 1214,
+    "walk": 19,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "中河原",
    "commute": 29,
    "transfers": 1,
@@ -659,7 +689,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 451,
+    "walk": 7,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -785,7 +821,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 向ヶ丘遊園駅前店",
+    "m": 477,
+    "walk": 7,
+    "lat": 35.6164825,
+    "lng": 139.5640698
+   },
    "station": "登戸",
    "commute": 19,
    "transfers": 1,
@@ -892,7 +934,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1691,
+    "walk": 26,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -999,7 +1047,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1934,
+    "walk": 30,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -1320,7 +1374,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 422,
+    "walk": 7,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -1427,7 +1487,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 611,
+    "walk": 10,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -1534,7 +1600,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 611,
+    "walk": 10,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -1631,7 +1703,13 @@
     "shop_hours": "",
     "updated": "2026/12/17"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1757,
+    "walk": 27,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -1738,7 +1816,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 708,
+    "walk": 11,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -1869,7 +1953,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 117,
+    "walk": 2,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "桜上水",
    "commute": 14,
    "transfers": 1,
@@ -2000,7 +2090,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 132,
+    "walk": 2,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "桜上水",
    "commute": 14,
    "transfers": 1,
@@ -2107,7 +2203,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1203,
+    "walk": 19,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -2214,7 +2316,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 542,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -2340,7 +2448,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 930,
+    "walk": 15,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -2447,7 +2561,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 1150,
+    "walk": 18,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -2554,7 +2674,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 422,
+    "walk": 7,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -2666,7 +2792,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1576,
+    "walk": 25,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "千歳烏山",
    "commute": 17,
    "transfers": 1,
@@ -2797,7 +2929,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 117,
+    "walk": 2,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "桜上水",
    "commute": 14,
    "transfers": 1,
@@ -2904,7 +3042,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 綱島駅前店",
+    "m": 651,
+    "walk": 10,
+    "lat": 35.5366919,
+    "lng": 139.6342524
+   },
    "station": "綱島",
    "commute": 35,
    "transfers": 1,
@@ -3006,7 +3150,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 下麻生店",
+    "m": 1761,
+    "walk": 28,
+    "lat": 35.5759121,
+    "lng": 139.5092184
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -3132,7 +3282,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 環八八幡山店",
+    "m": 658,
+    "walk": 10,
+    "lat": 35.6691904,
+    "lng": 139.6135926
+   },
    "station": "千歳烏山",
    "commute": 17,
    "transfers": 1,
@@ -3258,7 +3414,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 427,
+    "walk": 7,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "仙川",
    "commute": 20,
    "transfers": 1,
@@ -3384,7 +3546,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 432,
+    "walk": 7,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "仙川",
    "commute": 20,
    "transfers": 1,
@@ -3598,7 +3766,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 168,
+    "walk": 3,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -3724,7 +3898,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1048,
+    "walk": 16,
+    "lat": 35.6470681,
+    "lng": 139.5640151
+   },
    "station": "柴崎",
    "commute": 24,
    "transfers": 1,
@@ -3831,7 +4011,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 1018,
+    "walk": 16,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "武蔵野台",
    "commute": 26,
    "transfers": 1,
@@ -3938,7 +4124,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 456,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -4050,7 +4242,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 596,
+    "walk": 9,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -4157,7 +4355,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 542,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -4264,7 +4468,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 環八八幡山店",
+    "m": 1067,
+    "walk": 17,
+    "lat": 35.6691904,
+    "lng": 139.6135926
+   },
    "station": "千歳烏山",
    "commute": 17,
    "transfers": 1,
@@ -4371,7 +4581,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 859,
+    "walk": 13,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -4497,7 +4713,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1003,
+    "walk": 16,
+    "lat": 35.6470681,
+    "lng": 139.5640151
+   },
    "station": "柴崎",
    "commute": 24,
    "transfers": 1,
@@ -4623,7 +4845,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1007,
+    "walk": 16,
+    "lat": 35.6470681,
+    "lng": 139.5640151
+   },
    "station": "柴崎",
    "commute": 24,
    "transfers": 1,
@@ -4735,7 +4963,13 @@
     "shop_hours": "",
     "updated": "2026/12/17"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 503,
+    "walk": 8,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "分倍河原",
    "commute": 27,
    "transfers": 1,
@@ -4847,7 +5081,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 503,
+    "walk": 8,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "分倍河原",
    "commute": 27,
    "transfers": 1,
@@ -4954,7 +5194,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1597,
+    "walk": 25,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -5080,7 +5326,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1326,
+    "walk": 21,
+    "lat": 35.7483501,
+    "lng": 139.7020469
+   },
    "station": "千川",
    "commute": 32,
    "transfers": 1,
@@ -5187,7 +5439,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 成育医療センター前店",
+    "m": 688,
+    "walk": 11,
+    "lat": 35.6348306,
+    "lng": 139.6113021
+   },
    "station": "祖師ヶ谷大蔵",
    "commute": 16,
    "transfers": 1,
@@ -5299,7 +5557,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 1393,
+    "walk": 22,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -5430,7 +5694,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 815,
+    "walk": 13,
+    "lat": 35.676944,
+    "lng": 139.676598
+   },
    "station": "東北沢",
    "commute": 10,
    "transfers": 1,
@@ -5556,7 +5826,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 千歳船橋駅前店",
+    "m": 757,
+    "walk": 12,
+    "lat": 35.6475312,
+    "lng": 139.6233384
+   },
    "station": "千歳船橋",
    "commute": 14,
    "transfers": 1,
@@ -5663,7 +5939,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 環八八幡山店",
+    "m": 681,
+    "walk": 11,
+    "lat": 35.6691904,
+    "lng": 139.6135926
+   },
    "station": "八幡山",
    "commute": 17,
    "transfers": 1,
@@ -5770,7 +6052,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 908,
+    "walk": 14,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -5872,7 +6160,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 340,
+    "walk": 5,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -5979,7 +6273,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド nonowa東小金井店",
+    "m": 584,
+    "walk": 9,
+    "lat": 35.7014886,
+    "lng": 139.5235838
+   },
    "station": "東小金井",
    "commute": 38,
    "transfers": 1,
@@ -6086,7 +6386,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1406,
+    "walk": 22,
+    "lat": 35.8165486,
+    "lng": 139.6785771
+   },
    "station": "戸田公園",
    "commute": 38,
    "transfers": 1,
@@ -6193,7 +6499,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1432,
+    "walk": 22,
+    "lat": 35.8165486,
+    "lng": 139.6785771
+   },
    "station": "戸田公園",
    "commute": 38,
    "transfers": 1,
@@ -6300,7 +6612,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 馬場インター店",
+    "m": 480,
+    "walk": 8,
+    "lat": 35.5071429,
+    "lng": 139.640062
+   },
    "station": "菊名",
    "commute": 38,
    "transfers": 1,
@@ -6407,7 +6725,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 870,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -6514,7 +6838,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 869,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -6621,7 +6951,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 869,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -6747,7 +7083,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 469,
+    "walk": 7,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -6887,7 +7229,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 明大前店",
+    "m": 760,
+    "walk": 12,
+    "lat": 35.6690389,
+    "lng": 139.6497669
+   },
    "station": "新代田",
    "commute": 5,
    "transfers": 0,
@@ -7008,7 +7356,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 143,
+    "walk": 2,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -7115,7 +7469,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 535,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -7227,7 +7587,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1780,
+    "walk": 28,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -7334,7 +7700,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1778,
+    "walk": 28,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -7441,7 +7813,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 江古田店",
+    "m": 862,
+    "walk": 13,
+    "lat": 35.7371371,
+    "lng": 139.6727049
+   },
    "station": "小竹向原",
    "commute": 34,
    "transfers": 1,
@@ -7548,7 +7926,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 488,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -7655,7 +8039,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 登戸店",
+    "m": 842,
+    "walk": 13,
+    "lat": 35.6216091,
+    "lng": 139.5690022
+   },
    "station": "登戸",
    "commute": 19,
    "transfers": 1,
@@ -7762,7 +8152,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 桜新町店",
+    "m": 510,
+    "walk": 8,
+    "lat": 35.6317422,
+    "lng": 139.6441054
+   },
    "station": "桜新町",
    "commute": 22,
    "transfers": 1,
@@ -7869,7 +8265,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 桜新町店",
+    "m": 430,
+    "walk": 7,
+    "lat": 35.6317422,
+    "lng": 139.6441054
+   },
    "station": "桜新町",
    "commute": 22,
    "transfers": 1,
@@ -7981,7 +8383,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 440,
+    "walk": 7,
+    "lat": 35.7456363,
+    "lng": 139.7205432
+   },
    "station": "板橋",
    "commute": 24,
    "transfers": 1,
@@ -8107,7 +8515,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 575,
+    "walk": 9,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "生田",
    "commute": 24,
    "transfers": 1,
@@ -8214,7 +8628,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 940,
+    "walk": 15,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "鷺沼",
    "commute": 30,
    "transfers": 1,
@@ -8321,7 +8741,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 941,
+    "walk": 15,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "鷺沼",
    "commute": 30,
    "transfers": 1,
@@ -8447,7 +8873,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 東名川崎インター店",
+    "m": 157,
+    "walk": 2,
+    "lat": 35.5865497,
+    "lng": 139.5745172
+   },
    "station": "鷺沼",
    "commute": 30,
    "transfers": 1,
@@ -8554,7 +8986,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 383,
+    "walk": 6,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -8661,7 +9099,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 717,
+    "walk": 11,
+    "lat": 35.7583843,
+    "lng": 139.6527637
+   },
    "station": "平和台",
    "commute": 38,
    "transfers": 1,
@@ -8768,7 +9212,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 896,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -8875,7 +9325,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 896,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -8987,7 +9443,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 443,
+    "walk": 7,
+    "lat": 35.7583843,
+    "lng": 139.6527637
+   },
    "station": "平和台",
    "commute": 38,
    "transfers": 1,
@@ -9099,7 +9561,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 464,
+    "walk": 7,
+    "lat": 35.7583843,
+    "lng": 139.6527637
+   },
    "station": "平和台",
    "commute": 38,
    "transfers": 1,
@@ -9206,7 +9674,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 443,
+    "walk": 7,
+    "lat": 35.7583843,
+    "lng": 139.6527637
+   },
    "station": "平和台",
    "commute": 38,
    "transfers": 1,
@@ -9337,7 +9811,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 216,
+    "walk": 3,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "国領",
    "commute": 24,
    "transfers": 1,
@@ -9463,7 +9943,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 218,
+    "walk": 3,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "国領",
    "commute": 24,
    "transfers": 1,
@@ -9589,7 +10075,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 218,
+    "walk": 3,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "国領",
    "commute": 24,
    "transfers": 1,
@@ -9720,7 +10212,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 300,
+    "walk": 5,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -9827,7 +10325,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 849,
+    "walk": 13,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -9958,7 +10462,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 錦糸町駅前プラザビル店",
+    "m": 734,
+    "walk": 11,
+    "lat": 35.6953578,
+    "lng": 139.8144537
+   },
    "station": "住吉",
    "commute": 37,
    "transfers": 1,
@@ -10065,7 +10575,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1092,
+    "walk": 17,
+    "lat": 35.5282815,
+    "lng": 139.6113949
+   },
    "station": "大倉山",
    "commute": 37,
    "transfers": 1,
@@ -10196,7 +10712,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 301,
+    "walk": 5,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -10303,7 +10825,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246梶ヶ谷店",
+    "m": 993,
+    "walk": 16,
+    "lat": 35.5965327,
+    "lng": 139.6030807
+   },
    "station": "宮崎台",
    "commute": 30,
    "transfers": 1,
@@ -10517,7 +11045,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246梶ヶ谷店",
+    "m": 993,
+    "walk": 16,
+    "lat": 35.5965327,
+    "lng": 139.6030807
+   },
    "station": "宮崎台",
    "commute": 30,
    "transfers": 1,
@@ -10624,7 +11158,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 315,
+    "walk": 5,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -10731,7 +11271,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 315,
+    "walk": 5,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -10843,7 +11389,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 361,
+    "walk": 6,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -10969,7 +11521,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 469,
+    "walk": 7,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -11100,7 +11658,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 300,
+    "walk": 5,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -11226,7 +11790,13 @@
     "shop_hours": "",
     "updated": "2026/12/07"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 663,
+    "walk": 10,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "新百合ヶ丘",
    "commute": 25,
    "transfers": 1,
@@ -11338,7 +11908,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 日吉駅前店",
+    "m": 499,
+    "walk": 8,
+    "lat": 35.5531986,
+    "lng": 139.6464228
+   },
    "station": "日吉",
    "commute": 32,
    "transfers": 1,
@@ -11469,7 +12045,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 錦糸町駅前プラザビル店",
+    "m": 734,
+    "walk": 11,
+    "lat": 35.6953578,
+    "lng": 139.8144537
+   },
    "station": "住吉",
    "commute": 37,
    "transfers": 1,
@@ -11576,7 +12158,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 660,
+    "walk": 10,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "武蔵野台",
    "commute": 26,
    "transfers": 1,
@@ -11683,7 +12271,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 明大前店",
+    "m": 817,
+    "walk": 13,
+    "lat": 35.6690389,
+    "lng": 139.6497669
+   },
    "station": "代田橋",
    "commute": 13,
    "transfers": 1,
@@ -11902,7 +12496,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 545,
+    "walk": 9,
+    "lat": 35.735905,
+    "lng": 139.7476544
+   },
    "station": "駒込",
    "commute": 32,
    "transfers": 1,
@@ -12009,7 +12609,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 東名川崎インター店",
+    "m": 25,
+    "walk": 1,
+    "lat": 35.5865497,
+    "lng": 139.5745172
+   },
    "station": "宮前平",
    "commute": 32,
    "transfers": 1,
@@ -12116,7 +12722,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 159,
+    "walk": 2,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -12223,7 +12835,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 154,
+    "walk": 2,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -12330,7 +12948,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 516,
+    "walk": 8,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
    "station": "喜多見",
    "commute": 17,
    "transfers": 1,
@@ -12437,7 +13061,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 516,
+    "walk": 8,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
    "station": "狛江",
    "commute": 19,
    "transfers": 1,
@@ -12544,7 +13174,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 523,
+    "walk": 8,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
    "station": "狛江",
    "commute": 19,
    "transfers": 1,
@@ -12675,7 +13311,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 登戸店",
+    "m": 205,
+    "walk": 3,
+    "lat": 35.6216091,
+    "lng": 139.5690022
+   },
    "station": "登戸",
    "commute": 19,
    "transfers": 1,
@@ -12801,7 +13443,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド セブンイレブン",
+    "m": 604,
+    "walk": 9,
+    "lat": 35.7306098,
+    "lng": 139.7077166
+   },
    "station": "池袋",
    "commute": 21,
    "transfers": 1,
@@ -12913,7 +13561,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 701,
+    "walk": 11,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "西調布",
    "commute": 22,
    "transfers": 1,
@@ -13020,7 +13674,13 @@
     "shop_hours": "",
     "updated": "2026/12/07"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 408,
+    "walk": 6,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -13122,7 +13782,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 420,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -13234,7 +13900,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 827,
+    "walk": 13,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -13341,7 +14013,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 新百合ヶ丘駅北口店",
+    "m": 1095,
+    "walk": 17,
+    "lat": 35.6044315,
+    "lng": 139.5074587
+   },
    "station": "百合ケ丘",
    "commute": 27,
    "transfers": 1,
@@ -13448,7 +14126,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 新百合ヶ丘駅北口店",
+    "m": 1093,
+    "walk": 17,
+    "lat": 35.6044315,
+    "lng": 139.5074587
+   },
    "station": "百合ケ丘",
    "commute": 27,
    "transfers": 1,
@@ -13555,7 +14239,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 787,
+    "walk": 12,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -13662,7 +14352,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 588,
+    "walk": 9,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -13769,7 +14465,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 日吉駅前店",
+    "m": 539,
+    "walk": 8,
+    "lat": 35.5531986,
+    "lng": 139.6464228
+   },
    "station": "日吉",
    "commute": 32,
    "transfers": 1,
@@ -13983,7 +14685,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 98,
+    "walk": 2,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -14090,7 +14798,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 98,
+    "walk": 2,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -14202,7 +14916,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 483,
+    "walk": 8,
+    "lat": 35.6013781,
+    "lng": 139.7221518
+   },
    "station": "西大井",
    "commute": 23,
    "transfers": 1,
@@ -14314,7 +15034,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 482,
+    "walk": 8,
+    "lat": 35.6013781,
+    "lng": 139.7221518
+   },
    "station": "西大井",
    "commute": 23,
    "transfers": 1,
@@ -14421,7 +15147,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 454,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -14528,7 +15260,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 454,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -14635,7 +15373,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 453,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -14742,7 +15486,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 明大前店",
+    "m": 817,
+    "walk": 13,
+    "lat": 35.6690389,
+    "lng": 139.6497669
+   },
    "station": "代田橋",
    "commute": 13,
    "transfers": 1,
@@ -14849,7 +15599,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 562,
+    "walk": 9,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
    "station": "狛江",
    "commute": 19,
    "transfers": 1,
@@ -14956,7 +15712,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1203,
+    "walk": 19,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -15063,7 +15825,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1207,
+    "walk": 19,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -15170,7 +15938,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 赤羽公園店",
+    "m": 535,
+    "walk": 8,
+    "lat": 35.778972,
+    "lng": 139.723947
+   },
    "station": "赤羽",
    "commute": 29,
    "transfers": 1,
@@ -15277,7 +16051,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド あざみ野駅前店",
+    "m": 540,
+    "walk": 8,
+    "lat": 35.5679557,
+    "lng": 139.5524693
+   },
    "station": "あざみ野",
    "commute": 34,
    "transfers": 1,
@@ -15389,7 +16169,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 492,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -15520,7 +16306,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 301,
+    "walk": 5,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -15627,7 +16419,13 @@
     "shop_hours": "",
     "updated": "2026/12/09"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 851,
+    "walk": 13,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "つつじヶ丘",
    "commute": 22,
    "transfers": 1,
@@ -15734,7 +16532,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田西店",
+    "m": 1233,
+    "walk": 19,
+    "lat": 35.542659,
+    "lng": 139.5517879
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -15841,7 +16645,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田西店",
+    "m": 1205,
+    "walk": 19,
+    "lat": 35.542659,
+    "lng": 139.5517879
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -15972,7 +16782,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 300,
+    "walk": 5,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -16079,7 +16895,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 454,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -16186,7 +17008,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 454,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -16293,7 +17121,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急読売ランド駅前店",
+    "m": 453,
+    "walk": 7,
+    "lat": 35.6143869,
+    "lng": 139.5285601
+   },
    "station": "読売ランド前",
    "commute": 26,
    "transfers": 1,
@@ -16400,7 +17234,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 東名川崎インター店",
+    "m": 428,
+    "walk": 7,
+    "lat": 35.5865497,
+    "lng": 139.5745172
+   },
    "station": "鷺沼",
    "commute": 30,
    "transfers": 1,
@@ -16507,7 +17347,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 新百合ヶ丘駅北口店",
+    "m": 559,
+    "walk": 9,
+    "lat": 35.6044315,
+    "lng": 139.5074587
+   },
    "station": "新百合ヶ丘",
    "commute": 25,
    "transfers": 1,
@@ -16614,7 +17460,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 新百合ヶ丘駅北口店",
+    "m": 561,
+    "walk": 9,
+    "lat": 35.6044315,
+    "lng": 139.5074587
+   },
    "station": "新百合ヶ丘",
    "commute": 25,
    "transfers": 1,
@@ -16721,7 +17573,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 766,
+    "walk": 12,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "聖蹟桜ヶ丘",
    "commute": 31,
    "transfers": 1,
@@ -16828,7 +17686,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1172,
+    "walk": 18,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -16954,7 +17818,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 向ヶ丘遊園駅前店",
+    "m": 689,
+    "walk": 11,
+    "lat": 35.6164825,
+    "lng": 139.5640698
+   },
    "station": "登戸",
    "commute": 19,
    "transfers": 1,
@@ -17080,7 +17950,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 調布北口店",
+    "m": 776,
+    "walk": 12,
+    "lat": 35.6532501,
+    "lng": 139.5442528
+   },
    "station": "調布",
    "commute": 20,
    "transfers": 1,
@@ -17206,7 +18082,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 505,
+    "walk": 8,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -17313,7 +18195,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 府中街道生田店",
+    "m": 1013,
+    "walk": 16,
+    "lat": 35.6220692,
+    "lng": 139.5505647
+   },
    "station": "生田",
    "commute": 24,
    "transfers": 1,
@@ -17420,7 +18308,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 府中街道生田店",
+    "m": 956,
+    "walk": 15,
+    "lat": 35.6220692,
+    "lng": 139.5505647
+   },
    "station": "生田",
    "commute": 24,
    "transfers": 1,
@@ -17556,7 +18450,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 高津駅前店",
+    "m": 521,
+    "walk": 8,
+    "lat": 35.6031764,
+    "lng": 139.6164015
+   },
    "station": "二子新地",
    "commute": 25,
    "transfers": 1,
@@ -17682,7 +18582,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 高津駅前店",
+    "m": 519,
+    "walk": 8,
+    "lat": 35.6031764,
+    "lng": 139.6164015
+   },
    "station": "二子新地",
    "commute": 25,
    "transfers": 1,
@@ -17915,7 +18821,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 新百合ヶ丘駅北口店",
+    "m": 722,
+    "walk": 11,
+    "lat": 35.6044315,
+    "lng": 139.5074587
+   },
    "station": "百合ケ丘",
    "commute": 27,
    "transfers": 1,
@@ -18022,7 +18934,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 651,
+    "walk": 10,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
    "station": "氷川台",
    "commute": 36,
    "transfers": 1,
@@ -18129,7 +19047,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 651,
+    "walk": 10,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
    "station": "氷川台",
    "commute": 36,
    "transfers": 1,
@@ -18236,7 +19160,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 188,
+    "walk": 3,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "仙川",
    "commute": 20,
    "transfers": 1,
@@ -18343,7 +19273,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 188,
+    "walk": 3,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "仙川",
    "commute": 20,
    "transfers": 1,
@@ -18460,7 +19396,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 高津駅前店",
+    "m": 742,
+    "walk": 12,
+    "lat": 35.6031764,
+    "lng": 139.6164015
+   },
    "station": "二子新地",
    "commute": 25,
    "transfers": 1,
@@ -18567,7 +19509,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 浮間舟渡駅前店",
+    "m": 523,
+    "walk": 8,
+    "lat": 35.7916272,
+    "lng": 139.6915925
+   },
    "station": "浮間舟渡",
    "commute": 35,
    "transfers": 1,
@@ -18674,7 +19622,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 494,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -18800,7 +19754,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 494,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -18907,7 +19867,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 493,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -19014,7 +19980,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 1028,
+    "walk": 16,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "上北沢",
    "commute": 16,
    "transfers": 1,
@@ -19121,7 +20093,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 1035,
+    "walk": 16,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "上北沢",
    "commute": 16,
    "transfers": 1,
@@ -19228,7 +20206,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 887,
+    "walk": 14,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "西調布",
    "commute": 22,
    "transfers": 1,
@@ -19335,7 +20319,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 302,
+    "walk": 5,
+    "lat": 35.6470681,
+    "lng": 139.5640151
+   },
    "station": "国領",
    "commute": 24,
    "transfers": 1,
@@ -19447,7 +20437,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 浮間舟渡駅前店",
+    "m": 281,
+    "walk": 4,
+    "lat": 35.7916272,
+    "lng": 139.6915925
+   },
    "station": "浮間舟渡",
    "commute": 35,
    "transfers": 1,
@@ -19554,7 +20550,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 浮間舟渡駅前店",
+    "m": 281,
+    "walk": 4,
+    "lat": 35.7916272,
+    "lng": 139.6915925
+   },
    "station": "浮間舟渡",
    "commute": 35,
    "transfers": 1,
@@ -19661,7 +20663,13 @@
     "shop_hours": "",
     "updated": "2026/12/05"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 601,
+    "walk": 9,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -19768,7 +20776,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 604,
+    "walk": 9,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -19880,7 +20894,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1046,
+    "walk": 16,
+    "lat": 35.7483501,
+    "lng": 139.7020469
+   },
    "station": "要町",
    "commute": 30,
    "transfers": 1,
@@ -19987,7 +21007,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1082,
+    "walk": 17,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "つつじヶ丘",
    "commute": 22,
    "transfers": 1,
@@ -20094,7 +21120,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1262,
+    "walk": 20,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
    "station": "小竹向原",
    "commute": 34,
    "transfers": 1,
@@ -20201,7 +21233,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 浮間舟渡駅前店",
+    "m": 162,
+    "walk": 3,
+    "lat": 35.7916272,
+    "lng": 139.6915925
+   },
    "station": "浮間舟渡",
    "commute": 35,
    "transfers": 1,
@@ -20308,7 +21346,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 64,
+    "walk": 1,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -20415,7 +21459,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 千歳船橋駅前店",
+    "m": 546,
+    "walk": 9,
+    "lat": 35.6475312,
+    "lng": 139.6233384
+   },
    "station": "千歳船橋",
    "commute": 14,
    "transfers": 1,
@@ -20522,7 +21572,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 337,
+    "walk": 5,
+    "lat": 35.6714837,
+    "lng": 139.4793965
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -20629,7 +21685,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 274,
+    "walk": 4,
+    "lat": 35.6714837,
+    "lng": 139.4793965
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -20741,7 +21803,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 81,
+    "walk": 1,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "分倍河原",
    "commute": 27,
    "transfers": 1,
@@ -20848,7 +21916,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 分倍河原駅前店",
+    "m": 458,
+    "walk": 7,
+    "lat": 35.6686252,
+    "lng": 139.4689491
+   },
    "station": "分倍河原",
    "commute": 27,
    "transfers": 1,
@@ -20955,7 +22029,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 799,
+    "walk": 12,
+    "lat": 35.5750908,
+    "lng": 139.6592729
+   },
    "station": "新丸子",
    "commute": 29,
    "transfers": 1,
@@ -21062,7 +22142,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 332,
+    "walk": 5,
+    "lat": 35.546521,
+    "lng": 139.4465771
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -21169,7 +22255,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 664,
+    "walk": 10,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -21276,7 +22368,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 300,
+    "walk": 5,
+    "lat": 35.546521,
+    "lng": 139.4465771
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -21383,7 +22481,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 日吉駅前店",
+    "m": 660,
+    "walk": 10,
+    "lat": 35.5531986,
+    "lng": 139.6464228
+   },
    "station": "日吉",
    "commute": 32,
    "transfers": 1,
@@ -21490,7 +22594,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 綱島駅前店",
+    "m": 682,
+    "walk": 11,
+    "lat": 35.5366919,
+    "lng": 139.6342524
+   },
    "station": "綱島",
    "commute": 35,
    "transfers": 1,
@@ -21597,7 +22707,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 455,
+    "walk": 7,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -21704,7 +22820,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 448,
+    "walk": 7,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -21811,7 +22933,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 454,
+    "walk": 7,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "江田",
    "commute": 36,
    "transfers": 1,
@@ -21918,7 +23046,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 604,
+    "walk": 9,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -22044,7 +23178,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 568,
+    "walk": 9,
+    "lat": 35.5750908,
+    "lng": 139.6592729
+   },
    "station": "武蔵小杉",
    "commute": 29,
    "transfers": 1,
@@ -22151,7 +23291,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 599,
+    "walk": 9,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -22258,7 +23404,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 600,
+    "walk": 9,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -22365,7 +23517,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1791,
+    "walk": 28,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
    "station": "柿生",
    "commute": 28,
    "transfers": 1,
@@ -22472,7 +23630,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1064,
+    "walk": 17,
+    "lat": 35.5838466,
+    "lng": 139.4723505
+   },
    "station": "鶴川",
    "commute": 30,
    "transfers": 1,
@@ -22579,7 +23743,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 707,
+    "walk": 11,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "宮崎台",
    "commute": 30,
    "transfers": 1,
@@ -22686,7 +23856,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 710,
+    "walk": 11,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "宮前平",
    "commute": 32,
    "transfers": 1,
@@ -22783,7 +23959,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 浮間舟渡駅前店",
+    "m": 523,
+    "walk": 8,
+    "lat": 35.7916272,
+    "lng": 139.6915925
+   },
    "station": "浮間舟渡",
    "commute": 35,
    "transfers": 1,
@@ -22914,7 +24096,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 成育医療センター前店",
+    "m": 790,
+    "walk": 12,
+    "lat": 35.6348306,
+    "lng": 139.6113021
+   },
    "station": "成城学園前",
    "commute": 15,
    "transfers": 1,
@@ -23021,7 +24209,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 環八八幡山店",
+    "m": 1049,
+    "walk": 16,
+    "lat": 35.6691904,
+    "lng": 139.6135926
+   },
    "station": "芦花公園",
    "commute": 19,
    "transfers": 1,
@@ -23128,7 +24322,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 302,
+    "walk": 5,
+    "lat": 35.6470681,
+    "lng": 139.5640151
+   },
    "station": "国領",
    "commute": 24,
    "transfers": 1,
@@ -23342,7 +24542,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 653,
+    "walk": 10,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -23449,7 +24655,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 664,
+    "walk": 10,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -23566,7 +24778,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 菊川駅前店",
+    "m": 567,
+    "walk": 9,
+    "lat": 35.6885573,
+    "lng": 139.8058299
+   },
    "station": "菊川",
    "commute": 37,
    "transfers": 1,
@@ -23688,7 +24906,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 菊川駅前店",
+    "m": 567,
+    "walk": 9,
+    "lat": 35.6885573,
+    "lng": 139.8058299
+   },
    "station": "菊川",
    "commute": 37,
    "transfers": 1,
@@ -23805,7 +25029,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 492,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -23912,7 +25142,13 @@
     "shop_hours": "",
     "updated": "2026/12/17"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 成育医療センター前店",
+    "m": 334,
+    "walk": 5,
+    "lat": 35.6348306,
+    "lng": 139.6113021
+   },
    "station": "祖師ヶ谷大蔵",
    "commute": 16,
    "transfers": 1,
@@ -24019,7 +25255,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 524,
+    "walk": 8,
+    "lat": 35.7608959,
+    "lng": 139.7216605
+   },
    "station": "十条",
    "commute": 27,
    "transfers": 1,
@@ -24252,7 +25494,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 485,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -24359,7 +25607,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 905,
+    "walk": 14,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "中河原",
    "commute": 29,
    "transfers": 1,
@@ -24466,7 +25720,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 1139,
+    "walk": 18,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
    "station": "中河原",
    "commute": 29,
    "transfers": 1,
@@ -24573,7 +25833,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1262,
+    "walk": 20,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
    "station": "小竹向原",
    "commute": 34,
    "transfers": 1,
@@ -24685,7 +25951,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 492,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "飛田給",
    "commute": 24,
    "transfers": 1,
@@ -24797,7 +26069,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 792,
+    "walk": 12,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -24909,7 +26187,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 792,
+    "walk": 12,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -25016,7 +26300,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 792,
+    "walk": 12,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -25123,7 +26413,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 802,
+    "walk": 13,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -25230,7 +26526,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 800,
+    "walk": 12,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "多磨霊園",
    "commute": 28,
    "transfers": 1,
@@ -25332,7 +26634,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 955,
+    "walk": 15,
+    "lat": 35.6869473,
+    "lng": 139.6215973
+   },
    "station": "高井戸",
    "commute": 16,
    "transfers": 0,
@@ -25434,7 +26742,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 三軒茶屋店",
+    "m": 497,
+    "walk": 8,
+    "lat": 35.6437657,
+    "lng": 139.670564
+   },
    "station": "三軒茶屋",
    "commute": 17,
    "transfers": 1,
@@ -25686,7 +27000,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 向ヶ丘遊園駅前店",
+    "m": 317,
+    "walk": 5,
+    "lat": 35.6164825,
+    "lng": 139.5640698
+   },
    "station": "向ヶ丘遊園",
    "commute": 21,
    "transfers": 1,
@@ -25793,7 +27113,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 用賀インター店",
+    "m": 805,
+    "walk": 13,
+    "lat": 35.6270693,
+    "lng": 139.6261693
+   },
    "station": "用賀",
    "commute": 24,
    "transfers": 1,
@@ -25900,7 +27226,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド20号府中店",
+    "m": 153,
+    "walk": 2,
+    "lat": 35.6726669,
+    "lng": 139.485579
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -26007,7 +27339,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1330,
+    "walk": 21,
+    "lat": 35.729521,
+    "lng": 139.712921
+   },
    "station": "雑司が谷",
    "commute": 26,
    "transfers": 1,
@@ -26114,7 +27452,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1336,
+    "walk": 21,
+    "lat": 35.729521,
+    "lng": 139.712921
+   },
    "station": "雑司が谷",
    "commute": 26,
    "transfers": 1,
@@ -26221,7 +27565,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1336,
+    "walk": 21,
+    "lat": 35.729521,
+    "lng": 139.712921
+   },
    "station": "雑司が谷",
    "commute": 26,
    "transfers": 1,
@@ -26328,7 +27678,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 406,
+    "walk": 6,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "東府中",
    "commute": 27,
    "transfers": 1,
@@ -26590,7 +27946,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 222,
+    "walk": 3,
+    "lat": 35.6819618,
+    "lng": 139.7876314
+   },
    "station": "水天宮前",
    "commute": 32,
    "transfers": 1,
@@ -26697,7 +28059,13 @@
     "shop_hours": "",
     "updated": "2026/12/17"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 町田駅前店",
+    "m": 653,
+    "walk": 10,
+    "lat": 35.5435017,
+    "lng": 139.4455383
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -26804,7 +28172,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 680,
+    "walk": 11,
+    "lat": 35.7378555,
+    "lng": 139.7601478
+   },
    "station": "田端",
    "commute": 34,
    "transfers": 1,
@@ -26911,7 +28285,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 1601,
+    "walk": 25,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -27125,7 +28505,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 青葉台駅前店",
+    "m": 663,
+    "walk": 10,
+    "lat": 35.5435612,
+    "lng": 139.5162458
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -27232,7 +28618,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 青葉台駅前店",
+    "m": 663,
+    "walk": 10,
+    "lat": 35.5435612,
+    "lng": 139.5162458
+   },
    "station": "青葉台",
    "commute": 38,
    "transfers": 1,
@@ -27451,7 +28843,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 869,
+    "walk": 14,
+    "lat": 35.8165486,
+    "lng": 139.6785771
+   },
    "station": "戸田公園",
    "commute": 38,
    "transfers": 1,
@@ -27553,7 +28951,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 明大前店",
+    "m": 851,
+    "walk": 13,
+    "lat": 35.6690389,
+    "lng": 139.6497669
+   },
    "station": "永福町",
    "commute": 10,
    "transfers": 0,
@@ -27655,7 +29059,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 明大前店",
+    "m": 888,
+    "walk": 14,
+    "lat": 35.6690389,
+    "lng": 139.6497669
+   },
    "station": "永福町",
    "commute": 10,
    "transfers": 0,
@@ -27776,7 +29186,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 582,
+    "walk": 9,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "仙川",
    "commute": 20,
    "transfers": 1,
@@ -27902,7 +29318,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 596,
+    "walk": 9,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "つつじヶ丘",
    "commute": 22,
    "transfers": 1,
@@ -28028,7 +29450,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 590,
+    "walk": 9,
+    "lat": 35.6620849,
+    "lng": 139.5848662
+   },
    "station": "つつじヶ丘",
    "commute": 22,
    "transfers": 1,
@@ -28154,7 +29582,13 @@
     "shop_hours": "",
     "updated": "2026/12/17"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1017,
+    "walk": 16,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "武蔵野台",
    "commute": 26,
    "transfers": 1,
@@ -28261,7 +29695,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1013,
+    "walk": 16,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "武蔵野台",
    "commute": 26,
    "transfers": 1,
@@ -28387,7 +29827,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1143,
+    "walk": 18,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
    "station": "武蔵野台",
    "commute": 26,
    "transfers": 1,
@@ -28489,7 +29935,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 303,
+    "walk": 5,
+    "lat": 35.546521,
+    "lng": 139.4465771
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -28596,7 +30048,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 307,
+    "walk": 5,
+    "lat": 35.546521,
+    "lng": 139.4465771
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -28703,7 +30161,13 @@
     "shop_hours": "",
     "updated": "2026/12/14"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 269,
+    "walk": 4,
+    "lat": 35.546521,
+    "lng": 139.4465771
+   },
    "station": "町田",
    "commute": 32,
    "transfers": 1,
@@ -28810,7 +30274,13 @@
     "shop_hours": "",
     "updated": "2026/12/10"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド nonowa東小金井店",
+    "m": 557,
+    "walk": 9,
+    "lat": 35.7014886,
+    "lng": 139.5235838
+   },
    "station": "東小金井",
    "commute": 38,
    "transfers": 1,
@@ -28917,7 +30387,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 1022,
+    "walk": 16,
+    "lat": 35.8165486,
+    "lng": 139.6785771
+   },
    "station": "戸田公園",
    "commute": 38,
    "transfers": 1,
@@ -29043,7 +30519,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 511,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "西調布",
    "commute": 22,
    "transfers": 1,
@@ -29169,7 +30651,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 511,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "西調布",
    "commute": 22,
    "transfers": 1,
@@ -29295,7 +30783,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 飛田給駅前店",
+    "m": 512,
+    "walk": 8,
+    "lat": 35.6603843,
+    "lng": 139.5237127
+   },
    "station": "西調布",
    "commute": 22,
    "transfers": 1,
@@ -29402,7 +30896,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 289,
+    "walk": 5,
+    "lat": 35.6714837,
+    "lng": 139.4793965
+   },
    "station": "府中",
    "commute": 25,
    "transfers": 1,
@@ -29509,7 +31009,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 708,
+    "walk": 11,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "宮崎台",
    "commute": 30,
    "transfers": 1,
@@ -29616,7 +31122,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 711,
+    "walk": 11,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "宮前平",
    "commute": 32,
    "transfers": 1,
@@ -29723,7 +31235,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246鷺沼店",
+    "m": 710,
+    "walk": 11,
+    "lat": 35.5773752,
+    "lng": 139.5837647
+   },
    "station": "宮前平",
    "commute": 32,
    "transfers": 1,
@@ -29839,7 +31357,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 20号桜上水店",
+    "m": 869,
+    "walk": 14,
+    "lat": 35.6687849,
+    "lng": 139.6353011
+   },
    "station": "永福町",
    "commute": 10,
    "transfers": 0,
@@ -29965,7 +31489,13 @@
     "shop_hours": "",
     "updated": "2026/12/11"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 571,
+    "walk": 9,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -30091,7 +31621,13 @@
     "shop_hours": "",
     "updated": "2026/12/06"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 577,
+    "walk": 9,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -30203,7 +31739,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 622,
+    "walk": 10,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
    "station": "氷川台",
    "commute": 36,
    "transfers": 1,
@@ -30310,7 +31852,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 桜台駅前店",
+    "m": 623,
+    "walk": 10,
+    "lat": 35.7388247,
+    "lng": 139.6620263
+   },
    "station": "氷川台",
    "commute": 36,
    "transfers": 1,
@@ -30441,7 +31989,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 147,
+    "walk": 2,
+    "lat": 35.7110961,
+    "lng": 139.7826043
+   },
    "station": "稲荷町",
    "commute": 37,
    "transfers": 1,
@@ -30543,7 +32097,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 荏田西店",
+    "m": 678,
+    "walk": 11,
+    "lat": 35.542659,
+    "lng": 139.5517879
+   },
    "station": "市が尾",
    "commute": 38,
    "transfers": 1,
@@ -30650,7 +32210,13 @@
     "shop_hours": "",
     "updated": "2026/12/15"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 環状2号線師岡店",
+    "m": 1086,
+    "walk": 17,
+    "lat": 35.5252711,
+    "lng": 139.6427436
+   },
    "station": "大倉山",
    "commute": 37,
    "transfers": 1,
@@ -30757,7 +32323,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 246梶ヶ谷店",
+    "m": 208,
+    "walk": 3,
+    "lat": 35.5965327,
+    "lng": 139.6030807
+   },
    "station": "梶が谷",
    "commute": 28,
    "transfers": 1,
@@ -30864,7 +32436,13 @@
     "shop_hours": "",
     "updated": "2026/12/12"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 578,
+    "walk": 9,
+    "lat": 35.7456363,
+    "lng": 139.7205432
+   },
    "station": "板橋",
    "commute": 24,
    "transfers": 1,
@@ -30990,7 +32568,13 @@
     "shop_hours": "",
     "updated": "2026/12/18"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 617,
+    "walk": 10,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
    "station": "和泉多摩川",
    "commute": 21,
    "transfers": 1,
@@ -31116,7 +32700,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 589,
+    "walk": 9,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -31242,7 +32832,13 @@
     "shop_hours": "",
     "updated": "2026/12/13"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド 国領マルエツ店",
+    "m": 571,
+    "walk": 9,
+    "lat": 35.6493699,
+    "lng": 139.5584624
+   },
    "station": "布田",
    "commute": 22,
    "transfers": 1,
@@ -31368,7 +32964,13 @@
     "shop_hours": "",
     "updated": "2026/12/16"
    },
-   "mcd": null,
+   "mcd": {
+    "name": "マクドナルド セブンイレブン",
+    "m": 377,
+    "walk": 6,
+    "lat": 35.7306098,
+    "lng": 139.7077166
+   },
    "station": "池袋",
    "commute": 21,
    "transfers": 1,
