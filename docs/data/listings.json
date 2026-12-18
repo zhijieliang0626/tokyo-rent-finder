@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:53+09:00",
+ "updated": "2026-12-18T09:46+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 284,
+ "count": 280,
  "mcd_ready": false,
  "listings": [
   {
@@ -2021,8 +2021,8 @@
    "first_seen": "2026-12-16T22:43+09:00"
   },
   {
-   "id": "C010089700000012142518360001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142518360001/",
+   "id": "C010088850000010871724250001",
+   "url": "https://www.chintai.net/detail/bk/C010088850000010871724250001/",
    "name": "パンシオン・ガゾン",
    "address": "神奈川県川崎市麻生区岡上２丁目",
    "rent": 93500,
@@ -2042,14 +2042,14 @@
     "ペット相談可",
     "防犯カメラ"
    ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142518360001.jpg",
+   "img": "https://thumbnail.chintai.net/C010088850000010871724250001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1214/32/29623727/869102622.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_1087/32/37887760/1125416839.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
+   "shop": "株式会社タウンハウジング東京 聖蹟桜ヶ丘店",
    "building_rooms": null,
    "via": [
     {
@@ -2078,9 +2078,9 @@
     "built": "2024年07月",
     "move_in": "空予定(2026年12月中旬)",
     "foreigner": "?",
-    "conditions": "ペット相談可 / 二人入居可 / ルームシェア可 / 保証人不要",
+    "conditions": "ペット相談可 / 二人入居可 / 保証人不要",
     "position": "",
-    "renewal": "",
+    "renewal": "1ヶ月",
     "lat": 35.581969,
     "lng": 139.485454,
     "stations": [
@@ -2093,14 +2093,19 @@
       "line": "小田急小田原線",
       "station": "柿生",
       "walk": 22
+     },
+     {
+      "line": "小田急多摩線",
+      "station": "五月台",
+      "walk": 37
      }
     ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
+    "shop_name": "株式会社タウンハウジング東京 聖蹟桜ヶ丘店",
+    "shop_tel": "042-339-0700",
+    "shop_address": "東京都多摩市一ノ宮２丁目11-22",
     "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/13"
+    "updated": "2026/12/18"
    },
    "mcd": null,
    "station": "鶴川",
@@ -2120,7 +2125,7 @@
     }
    ],
    "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
+   "first_seen": "2026-12-18T09:46+09:00"
   },
   {
    "id": "C010088850000010871724930001",
@@ -4280,113 +4285,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089700000012142703760001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142703760001/",
-   "name": "ファーストクラス荏田",
-   "address": "神奈川県横浜市青葉区荏田町",
-   "rent": 100000,
-   "fee": 7000,
-   "total": 107000,
-   "deposit": "2ヶ月",
-   "key_money": "なし",
-   "layout": "1LDK",
-   "area": 35.28,
-   "age": 20.0,
-   "floors": 6,
-   "floor": "4階",
-   "first_station": "東急田園都市線/江田駅",
-   "first_walk": 6.0,
-   "tags": [
-    "楽器相談可",
-    "分譲賃貸",
-    "エレベーター"
-   ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142703760001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_1214/32/37937172/1127034523.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "江田",
-     "minutes": 36,
-     "transfers": 1,
-     "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "江田",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "鉄筋コンクリート造",
-    "built": "2006年08月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 楽器相談可 / 保証人不要",
-    "position": "角部屋 / 角住戸",
-    "renewal": "1ヶ月",
-    "lat": 35.559775,
-    "lng": 139.556875,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "江田",
-      "walk": 6
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "あざみ野",
-      "walk": 18
-     },
-     {
-      "line": "横浜市営地下鉄ブルーライン",
-      "station": "中川",
-      "walk": 20
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/15"
-   },
-   "mcd": null,
-   "station": "江田",
-   "commute": 36,
-   "transfers": 1,
-   "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "江田",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010088860000010920726750001",
    "url": "https://www.chintai.net/detail/bk/C010088860000010920726750001/",
    "name": "ＥｌｍＹ国領",
@@ -4408,7 +4306,7 @@
     "追い焚き",
     "浴室乾燥機"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1092/32/24069631/698767021.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088860000010920726750001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1092/32/24069631/698767021.jpg",
@@ -9457,7 +9355,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1080/32/37847837/1124144177.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801233690001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1080/32/37847837/1124144177.jpg",
@@ -9714,7 +9612,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1092/32/37110911/1099673372.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088860000010921169590001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1092/32/37110911/1099673372.jpg",
@@ -10768,7 +10666,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1097/32/38057476/1130824853.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010089050000010971312870001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1097/32/38057476/1130824853.jpg",
@@ -10875,7 +10773,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1093/32/38058872/1130871698.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088870000010931015520001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1093/32/38058872/1130871698.jpg",
@@ -10982,7 +10880,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1086/32/38064805/1131046066.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088820000010861522630001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1086/32/38064805/1131046066.jpg",
@@ -12450,118 +12348,6 @@
     }
    ],
    "walk": 3,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010089700000012142704130001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142704130001/",
-   "name": "エリタージュ生田",
-   "address": "神奈川県川崎市多摩区生田８丁目",
-   "rent": 115000,
-   "fee": 4500,
-   "total": 119500,
-   "deposit": "なし",
-   "key_money": "2ヶ月",
-   "layout": "1LDK",
-   "area": 36.23,
-   "age": 2.0,
-   "floors": 3,
-   "floor": "3階",
-   "first_station": "小田急小田原線/生田駅",
-   "first_walk": 8.0,
-   "tags": [
-    "ペット相談可",
-    "防犯カメラ",
-    "追い焚き"
-   ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142704130001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_1214/32/37958475/1127703628.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "生田",
-     "minutes": 24,
-     "transfers": 1,
-     "route": "小田急小田原線（生田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "生田",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 8
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "木造",
-    "built": "2024年02月",
-    "move_in": "空予定(2026年12月下旬)",
-    "foreigner": "?",
-    "conditions": "ペット相談可 / 二人入居可 / 保証人不要",
-    "position": "角部屋 / 最上階 / 南向き",
-    "renewal": "",
-    "lat": 35.616168,
-    "lng": 139.547509,
-    "stations": [
-     {
-      "line": "小田急小田原線",
-      "station": "生田",
-      "walk": 8
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "向ヶ丘遊園",
-      "walk": 21
-     },
-     {
-      "line": "南武線",
-      "station": "中野島",
-      "walk": 27
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "読売ランド前",
-      "walk": 23
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/15"
-   },
-   "mcd": null,
-   "station": "生田",
-   "commute": 24,
-   "transfers": 1,
-   "route": "小田急小田原線（生田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "生田",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 8,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -17298,7 +17084,7 @@
     "防犯カメラ",
     "宅配ボックス"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1080/32/38063934/1131016350.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801236870001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1080/32/38063934/1131016350.jpg",
@@ -18599,7 +18385,7 @@
     "追い焚き",
     "オートロック"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1086/32/38063824/1131012530.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088820000010861522610001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1086/32/38063824/1131012530.jpg",
@@ -18706,7 +18492,7 @@
     "追い焚き",
     "オートロック"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1101/32/37865403/1124754797.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010089090000011011411630001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1101/32/37865403/1124754797.jpg",
@@ -19037,7 +18823,7 @@
     "防犯キー",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1080/32/38063038/1130989498.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801236810001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1080/32/38063038/1130989498.jpg",
@@ -24166,113 +23952,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089700000012142703510001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142703510001/",
-   "name": "Ｓｏｌａｎａ鷺沼Ａ",
-   "address": "神奈川県川崎市宮前区土橋３丁目",
-   "rent": 128000,
-   "fee": 4500,
-   "total": 132500,
-   "deposit": "1ヶ月",
-   "key_money": "2ヶ月",
-   "layout": "1LDK",
-   "area": 42.52,
-   "age": 4.0,
-   "floors": 2,
-   "floor": "2階",
-   "first_station": "東急田園都市線/鷺沼駅",
-   "first_walk": 6.0,
-   "tags": [
-    "カウンターキッチン",
-    "追い焚き",
-    "宅配ボックス"
-   ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142703510001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_1214/32/37902990/1125971477.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "鷺沼",
-     "minutes": 30,
-     "transfers": 1,
-     "route": "東急田園都市線（鷺沼→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "鷺沼",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "軽量鉄骨造",
-    "built": "2022年01月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要",
-    "position": "角部屋 / 最上階 / 南向き / 角住戸 / 南面2室",
-    "renewal": "1ヶ月",
-    "lat": 35.58293,
-    "lng": 139.572919,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "鷺沼",
-      "walk": 6
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "宮前平",
-      "walk": 13
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "たまプラーザ",
-      "walk": 24
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/15"
-   },
-   "mcd": null,
-   "station": "鷺沼",
-   "commute": 30,
-   "transfers": 1,
-   "route": "東急田園都市線（鷺沼→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "鷺沼",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010090870000004532111410001",
    "url": "https://www.chintai.net/detail/bk/C010090870000004532111410001/",
    "name": "ＲＫＭ　ＨＯＵＳＥ",
@@ -25139,6 +24818,118 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010089130000011051203550001",
+   "url": "https://www.chintai.net/detail/bk/C010089130000011051203550001/",
+   "name": "ベルジュノー是政",
+   "address": "東京都府中市是政１丁目",
+   "rent": 128000,
+   "fee": 6500,
+   "total": 134500,
+   "deposit": "なし",
+   "key_money": "0.5ヶ月",
+   "layout": "2LDK",
+   "area": 53.75,
+   "age": 20.0,
+   "floors": 3,
+   "floor": "2階",
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 10.0,
+   "tags": [
+    "カウンターキッチン",
+    "防犯キー",
+    "追い焚き"
+   ],
+   "img": "https://thumbnail.chintai.net/C010089130000011051203550001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1105/32/38006422/1129340060.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 三鷹店",
+   "building_rooms": 8,
+   "via": [
+    {
+     "station": "東府中",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "東府中",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "鉄骨造",
+    "built": "2006年07月",
+    "move_in": "応相談 ※詳細はお問い合わせください",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "角部屋 / 1フロア2住居 / 南向き / 角住戸 / 南面2室 / 2面採光 / 南面リビング",
+    "renewal": "1ヶ月",
+    "lat": 35.663961,
+    "lng": 139.495806,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "東府中",
+      "walk": 9
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 12
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "競艇場前",
+      "walk": 17
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "是政",
+      "walk": 18
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 三鷹店",
+    "shop_tel": "0422-53-9070",
+    "shop_address": "東京都武蔵野市西久保１－１－１井野ビル１階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/18"
+   },
+   "mcd": null,
+   "station": "東府中",
+   "commute": 27,
+   "transfers": 1,
+   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "東府中",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 9,
+   "first_seen": "2026-12-18T09:46+09:00"
+  },
+  {
    "id": "C010088740000010801236800001",
    "url": "https://www.chintai.net/detail/bk/C010088740000010801236800001/",
    "name": "ベルジュノー是政",
@@ -25160,117 +24951,10 @@
     "防犯キー",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1080/32/38063037/1130989459.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801236800001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1080/32/38063037/1130989459.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 稲田堤店",
-   "building_rooms": 8,
-   "via": [
-    {
-     "station": "東府中",
-     "minutes": 27,
-     "transfers": 1,
-     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "東府中",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 10
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "鉄骨造",
-    "built": "2006年07月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 独身可",
-    "position": "角部屋 / 1フロア2住居 / 南向き / 角住戸 / 南面2室 / 2面採光 / 南面リビング",
-    "renewal": "1ヶ月",
-    "lat": 35.663961,
-    "lng": 139.495806,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "東府中",
-      "walk": 10
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "多磨霊園",
-      "walk": 12
-     },
-     {
-      "line": "西武多摩川線",
-      "station": "競艇場前",
-      "walk": 16
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 稲田堤店",
-    "shop_tel": "044-949-5510",
-    "shop_address": "神奈川県川崎市多摩区菅２丁目4-23　小川ビル1階　102",
-    "shop_closed": "水曜日※1～3月末までは無休",
-    "shop_hours": "",
-    "updated": "2026/12/18"
-   },
-   "mcd": null,
-   "station": "東府中",
-   "commute": 27,
-   "transfers": 1,
-   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "東府中",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 10,
-   "first_seen": "2026-12-18T04:53+09:00"
-  },
-  {
-   "id": "C010088740000010801236770001",
-   "url": "https://www.chintai.net/detail/bk/C010088740000010801236770001/",
-   "name": "ベルジュノー是政",
-   "address": "東京都府中市是政１丁目",
-   "rent": 128000,
-   "fee": 6500,
-   "total": 134500,
-   "deposit": "なし",
-   "key_money": "0.5ヶ月",
-   "layout": "2LDK",
-   "area": 53.75,
-   "age": 20.0,
-   "floors": 3,
-   "floor": "2階",
-   "first_station": "京王線・京王新線/東府中駅",
-   "first_walk": 10.0,
-   "tags": [
-    "カウンターキッチン",
-    "防犯キー",
-    "追い焚き"
-   ],
-   "img": "https://img.chintai.net/evorg/org/116_1080/32/38063034/1130989349.jpg?fit=inside|480px:360px",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_1080/32/38063034/1130989349.jpg",
      "cap": "間取図(平面図)"
     }
    ],
@@ -25894,132 +25578,6 @@
     }
    ],
    "walk": 3,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000005370000000008044690001",
-   "url": "https://www.chintai.net/detail/bk/0000005370000000008044690001/",
-   "name": "ヘーベルフラット登戸",
-   "address": "神奈川県川崎市多摩区登戸",
-   "rent": 130000,
-   "fee": 5000,
-   "total": 135000,
-   "deposit": "13万",
-   "key_money": "13万",
-   "layout": "1LDK",
-   "area": 36.48,
-   "age": 7.0,
-   "floors": 3,
-   "floor": "2階",
-   "first_station": "南武線/登戸駅",
-   "first_walk": 3.0,
-   "tags": [
-    "防犯カメラ",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/44/69/000000000804469/011/0000000008044690001_20261214154456523.JPG?fit=inside|480px:360px",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/44/69/000000000804469/011/0000000008044690001_20261214154456523.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 登戸店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "登戸",
-     "minutes": 19,
-     "transfers": 1,
-     "route": "小田急小田原線（登戸→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "登戸",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 4
-    },
-    {
-     "station": "向ヶ丘遊園",
-     "minutes": 21,
-     "transfers": 1,
-     "route": "小田急小田原線（向ケ丘遊園→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "向ケ丘遊園",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 10
-    }
-   ],
-   "detail": {
-    "direction": "南西",
-    "structure": "鉄骨造",
-    "built": "2019年07月",
-    "move_in": "リフォーム中(2026年12月下旬)",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須",
-    "position": "角部屋",
-    "renewal": "1ヶ月",
-    "lat": 35.619246,
-    "lng": 139.571605,
-    "stations": [
-     {
-      "line": "小田急小田原線",
-      "station": "登戸",
-      "walk": 4
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "向ヶ丘遊園",
-      "walk": 10
-     },
-     {
-      "line": "南武線",
-      "station": "宿河原",
-      "walk": 13
-     }
-    ],
-    "shop_name": "株式会社エイブル 登戸店",
-    "shop_tel": "044-933-6483",
-    "shop_address": "神奈川県川崎市多摩区登戸3418 関山ビル1F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/14"
-   },
-   "mcd": null,
-   "station": "登戸",
-   "commute": 19,
-   "transfers": 1,
-   "route": "小田急小田原線（登戸→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "登戸",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 4,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -27053,8 +26611,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089700000012142693620001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142693620001/",
+   "id": "C010091330000010751103530001",
+   "url": "https://www.chintai.net/detail/bk/C010091330000010751103530001/",
    "name": "アーバンフラッツ町田",
    "address": "東京都町田市原町田２丁目",
    "rent": 125000,
@@ -27074,14 +26632,14 @@
     "ペット相談可",
     "エレベーター"
    ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142693620001.jpg",
+   "img": "https://thumbnail.chintai.net/C010091330000010751103530001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1214/32/37328081/1106596994.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_1075/32/29893537/878265128.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
+   "shop": "株式会社タウンハウジング東京 町田店",
    "building_rooms": null,
    "via": [
     {
@@ -27112,7 +26670,7 @@
     "foreigner": "ok",
     "conditions": "ペット相談可 / 二人入居可 / 保証人不要 / 外国人可 / 独身可",
     "position": "",
-    "renewal": "1ヶ月",
+    "renewal": "125,000円",
     "lat": 35.539794,
     "lng": 139.451142,
     "stations": [
@@ -27132,12 +26690,12 @@
       "walk": 29
      }
     ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
-    "shop_closed": "水曜日",
+    "shop_name": "株式会社タウンハウジング東京 町田店",
+    "shop_tel": "042-720-2600",
+    "shop_address": "東京都町田市原町田６丁目 17-8 クオーレ1階",
+    "shop_closed": "定休日",
     "shop_hours": "",
-    "updated": "2026/12/14"
+    "updated": "2026/12/17"
    },
    "mcd": null,
    "station": "町田",
@@ -27157,7 +26715,7 @@
     }
    ],
    "walk": 5,
-   "first_seen": "2026-12-18T04:53+09:00"
+   "first_seen": "2026-12-18T09:46+09:00"
   },
   {
    "id": "0000000610000000001421520006",
@@ -31348,7 +30906,7 @@
     "防犯キー",
     "インターネット月額利用料無料"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1080/32/38060282/1130915990.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801236440001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1080/32/38060282/1130915990.jpg",
