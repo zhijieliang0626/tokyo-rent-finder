@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:11+09:00",
+ "updated": "2026-12-19T14:25+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 286,
+ "count": 289,
  "mcd_ready": true,
  "listings": [
   {
@@ -1627,6 +1627,109 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "0000005370000000009170950005",
+   "url": "https://www.chintai.net/detail/bk/0000005370000000009170950005/",
+   "name": "FORZA 柿生",
+   "address": "神奈川県川崎市麻生区上麻生",
+   "rent": 92000,
+   "fee": 5000,
+   "total": 97000,
+   "deposit": "9.2万",
+   "key_money": "18.4万",
+   "layout": "1LDK",
+   "area": 44.0,
+   "age": 12.0,
+   "floors": 3,
+   "floor": "1階",
+   "first_station": "小田急小田原線/柿生駅",
+   "first_walk": 2.0,
+   "tags": [
+    "追い焚き",
+    "家賃保証会社利用必須",
+    "オートロック"
+   ],
+   "img": "https://thumbnail.chintai.net/0000005370000000009170950005.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/70/95/000000000917095/011/0000000009170950005_20261219131800110.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 登戸店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "柿生",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "柿生",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 2
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "鉄骨造",
+    "built": "2014年04月",
+    "move_in": "空予定(2027年01月上旬)",
+    "foreigner": "ok",
+    "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / シニア相談可 / 子供可 / 独身可",
+    "position": "南向き",
+    "renewal": "1ヶ月",
+    "lat": 35.590225,
+    "lng": 139.497017,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "柿生",
+      "walk": 2
+     }
+    ],
+    "shop_name": "株式会社エイブル 登戸店",
+    "shop_tel": "044-933-6483",
+    "shop_address": "神奈川県川崎市多摩区登戸3418 関山ビル1F",
+    "shop_closed": "年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1757,
+    "walk": 27,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
+   "station": "柿生",
+   "commute": 28,
+   "transfers": 1,
+   "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "柿生",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 2,
+   "first_seen": "2026-12-19T14:25+09:00"
+  },
+  {
    "id": "0000005370000000009170950003",
    "url": "https://www.chintai.net/detail/bk/0000005370000000009170950003/",
    "name": "FORZA 柿生",
@@ -1651,7 +1754,7 @@
    "img": "https://thumbnail.chintai.net/0000005370000000009170950003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/70/95/000000000917095/011/0000000009170950003_20261212113822482.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/70/95/000000000917095/011/0000000009170950003_20261219095706634.JPG",
      "cap": ""
     }
    ],
@@ -2612,7 +2715,7 @@
    "img": "https://thumbnail.chintai.net/0000000320000000007551740004.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/51/74/000000000755174/011/0000000007551740004_20261213103312331.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/51/74/000000000755174/011/0000000007551740004_20261219102829435.JPG",
      "cap": ""
     }
    ],
@@ -6675,6 +6778,119 @@
    ],
    "walk": 10,
    "first_seen": "2026-12-16T22:57+09:00"
+  },
+  {
+   "id": "0000000200000000001676690004",
+   "url": "https://www.chintai.net/detail/bk/0000000200000000001676690004/",
+   "name": "メノウ コート",
+   "address": "東京都府中市四谷１丁目",
+   "rent": 108000,
+   "fee": 4000,
+   "total": 112000,
+   "deposit": "10.8万",
+   "key_money": "10.8万",
+   "layout": "1LDK",
+   "area": 47.46,
+   "age": null,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "京王線・京王新線/中河原駅",
+   "first_walk": 6.0,
+   "tags": [
+    "ペット相談可",
+    "追い焚き",
+    "家賃保証会社利用必須"
+   ],
+   "img": "https://thumbnail.chintai.net/0000000200000000001676690004.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/76/69/000000000167669/011/0000000001676690004_20261219101322514.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 三鷹店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "中河原",
+     "minutes": 29,
+     "transfers": 1,
+     "route": "京王線（中河原→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "中河原",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 6
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "鉄骨造",
+    "built": "2026年02月",
+    "move_in": "空予定(2027年02月中旬)",
+    "foreigner": "?",
+    "conditions": "ペット相談可（飼育の場合：敷金1ヶ月増） / 家賃保証会社利用必須 / 独身可",
+    "position": "角部屋 / 最上階 / 南向き",
+    "renewal": "1ヶ月",
+    "lat": 35.659666,
+    "lng": 139.453854,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "中河原",
+      "walk": 6
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "聖蹟桜ヶ丘",
+      "walk": 25
+     },
+     {
+      "line": "南武線",
+      "station": "西府",
+      "walk": 23
+     }
+    ],
+    "shop_name": "株式会社エイブル 三鷹店",
+    "shop_tel": "0422-51-9850",
+    "shop_address": "東京都武蔵野市中町1-13-1 駅前田辺ビル4F",
+    "shop_closed": "年末年始(2026年12月26日～2027年1月3日)",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド 聖蹟桜ヶ丘店",
+    "m": 1173,
+    "walk": 18,
+    "lat": 35.6512297,
+    "lng": 139.4460601
+   },
+   "station": "中河原",
+   "commute": 29,
+   "transfers": 1,
+   "route": "京王線（中河原→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "中河原",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 6,
+   "first_seen": "2026-12-19T14:25+09:00"
   },
   {
    "id": "C010088420000010590835650001",
@@ -12679,7 +12895,7 @@
    "img": "https://thumbnail.chintai.net/0000005100000000006727510023.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/27/51/000000000672751/011/0000000006727510023_20261213124505637.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/27/51/000000000672751/011/0000000006727510023_20261219103503239.JPG",
      "cap": ""
     }
    ],
@@ -12879,6 +13095,119 @@
    ],
    "walk": 3,
    "first_seen": "2026-12-16T22:57+09:00"
+  },
+  {
+   "id": "0000005370000000002241430001",
+   "url": "https://www.chintai.net/detail/bk/0000005370000000002241430001/",
+   "name": "エリタージュ生田",
+   "address": "神奈川県川崎市多摩区生田８丁目",
+   "rent": 115000,
+   "fee": 4500,
+   "total": 119500,
+   "deposit": "なし",
+   "key_money": "23万",
+   "layout": "1LDK",
+   "area": 36.23,
+   "age": 2.0,
+   "floors": 3,
+   "floor": "3階",
+   "first_station": "小田急小田原線/生田駅",
+   "first_walk": 8.0,
+   "tags": [
+    "ペット相談可",
+    "防犯カメラ",
+    "追い焚き"
+   ],
+   "img": "https://thumbnail.chintai.net/0000005370000000002241430001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/41/43/000000000224143/011/0000000002241430001_20261219112216863.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 登戸店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "生田",
+     "minutes": 24,
+     "transfers": 1,
+     "route": "小田急小田原線（生田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "生田",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "木造",
+    "built": "2024年02月",
+    "move_in": "リフォーム中(2026年12月下旬)",
+    "foreigner": "?",
+    "conditions": "ペット相談可 / 家賃保証会社利用必須",
+    "position": "角部屋 / 最上階 / 南向き",
+    "renewal": "",
+    "lat": 35.616264,
+    "lng": 139.548208,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "生田",
+      "walk": 8
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "向ヶ丘遊園",
+      "walk": 23
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "読売ランド前",
+      "walk": 23
+     }
+    ],
+    "shop_name": "株式会社エイブル 登戸店",
+    "shop_tel": "044-933-6483",
+    "shop_address": "神奈川県川崎市多摩区登戸3418 関山ビル1F",
+    "shop_closed": "年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド 府中街道生田店",
+    "m": 680,
+    "walk": 11,
+    "lat": 35.6220692,
+    "lng": 139.5505647
+   },
+   "station": "生田",
+   "commute": 24,
+   "transfers": 1,
+   "route": "小田急小田原線（生田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "生田",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-19T14:25+09:00"
   },
   {
    "id": "C010088770000010841660240001",
@@ -13131,7 +13460,7 @@
    "img": "https://thumbnail.chintai.net/0000000660000000001452130015.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/52/13/000000000145213/011/0000000001452130015_20261213101157219.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/52/13/000000000145213/011/0000000001452130015_20261219095241965.JPG",
      "cap": ""
     }
    ],
@@ -13378,10 +13707,10 @@
     "エレベーター",
     "家賃保証会社利用必須"
    ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/94/34/000000000509434/011/0000000005094340004_20261213095124566.JPG?fit=inside|480px:360px",
+   "img": "https://img.chintai.net/awsorg/bk/1000/94/34/000000000509434/011/0000000005094340004_20261219123839922.JPG?fit=inside|480px:360px",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/94/34/000000000509434/011/0000000005094340004_20261213095124566.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/94/34/000000000509434/011/0000000005094340004_20261219123839922.JPG",
      "cap": ""
     }
    ],
@@ -14282,119 +14611,6 @@
     }
    ],
    "walk": 5,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000006600000000008174920009",
-   "url": "https://www.chintai.net/detail/bk/0000006600000000008174920009/",
-   "name": "Ｂｅｌｌｅ　Ｅｐｏｑｕｅ　町田",
-   "address": "東京都町田市原町田３丁目",
-   "rent": 117000,
-   "fee": 3000,
-   "total": 120000,
-   "deposit": "11.7万",
-   "key_money": "11.7万",
-   "layout": "2DK",
-   "area": 42.5,
-   "age": 29.0,
-   "floors": 4,
-   "floor": "4階",
-   "first_station": "横浜線/町田駅",
-   "first_walk": 6.0,
-   "tags": [
-    "追い焚き",
-    "家賃保証会社利用必須",
-    "インターネット月額利用料無料"
-   ],
-   "img": "https://thumbnail.chintai.net/0000006600000000008174920009.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/74/92/000000000817492/011/0000000008174920009_20261217112322989.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 町田駅前通店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "町田",
-     "minutes": 32,
-     "transfers": 1,
-     "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "町田",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "西",
-    "structure": "鉄筋コンクリート造",
-    "built": "1997年11月",
-    "move_in": "空予定(2027年01月下旬)",
-    "foreigner": "ok",
-    "conditions": "友人同士可 / ルームシェア可 / 家賃保証会社利用必須 / 外国人可 / 留学生可 / シニア相談可 / 子供可 / 独身可",
-    "position": "角部屋 / 最上階",
-    "renewal": "",
-    "lat": 35.541724,
-    "lng": 139.451659,
-    "stations": [
-     {
-      "line": "横浜線",
-      "station": "町田",
-      "walk": 6
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "相模大野",
-      "walk": 23
-     },
-     {
-      "line": "横浜線",
-      "station": "成瀬",
-      "walk": 32
-     }
-    ],
-    "shop_name": "株式会社エイブル 町田駅前通店",
-    "shop_tel": "042-727-8124",
-    "shop_address": "東京都町田市原町田4-1-9 永井ビル１F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/12"
-   },
-   "mcd": {
-    "name": "マクドナルド 町田駅前店",
-    "m": 588,
-    "walk": 9,
-    "lat": 35.5435017,
-    "lng": 139.4455383
-   },
-   "station": "町田",
-   "commute": 32,
-   "transfers": 1,
-   "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "町田",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -16376,7 +16592,7 @@
    "img": "https://thumbnail.chintai.net/0000000470000000003884270001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/84/27/000000000388427/011/0000000003884270001_20261209123359202.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/84/27/000000000388427/011/0000000003884270001_20261219100017022.JPG",
      "cap": ""
     }
    ],
@@ -20743,7 +20959,7 @@
    "img": "https://thumbnail.chintai.net/0000005100000000005082490011.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/82/49/000000000508249/011/0000000005082490011_20261205161035537.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/82/49/000000000508249/011/0000000005082490011_20261219104812079.JPG",
      "cap": ""
     }
    ],
@@ -22109,7 +22325,7 @@
    "img": "https://thumbnail.chintai.net/0000005340000000005720130006.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/20/13/000000000572013/011/0000000005720130006_20261212160752372.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/20/13/000000000572013/011/0000000005720130006_20261219100508384.JPG",
      "cap": ""
     }
    ],
@@ -25551,6 +25767,138 @@
    "first_seen": "2026-12-19T07:11+09:00"
   },
   {
+   "id": "0000005080000000008158740005",
+   "url": "https://www.chintai.net/detail/bk/0000005080000000008158740005/",
+   "name": "Peer荏田北",
+   "address": "神奈川県横浜市青葉区荏田北２丁目",
+   "rent": 128000,
+   "fee": 5000,
+   "total": 133000,
+   "deposit": "なし",
+   "key_money": "12.8万",
+   "layout": "2LDK",
+   "area": 45.95,
+   "age": 6.0,
+   "floors": 3,
+   "floor": "2階",
+   "first_station": "東急田園都市線/市が尾駅",
+   "first_walk": 9.0,
+   "tags": [
+    "追い焚き",
+    "家賃保証会社利用必須",
+    "宅配ボックス"
+   ],
+   "img": "https://thumbnail.chintai.net/0000005080000000008158740005.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/58/74/000000000815874/011/0000000008158740005_20261219134828827.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル あざみ野店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "江田",
+     "minutes": 36,
+     "transfers": 1,
+     "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "江田",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    },
+    {
+     "station": "市が尾",
+     "minutes": 38,
+     "transfers": 1,
+     "route": "東急田園都市線（市が尾→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "市が尾",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "東",
+    "structure": "鉄骨造",
+    "built": "2020年03月",
+    "move_in": "空予定(2027年02月中旬)",
+    "foreigner": "?",
+    "conditions": "ルームシェア可 / 保証人不要 / 家賃保証会社利用必須 / 子供可 / 独身可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.555212,
+    "lng": 139.545085,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "市が尾",
+      "walk": 9
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "江田",
+      "walk": 9
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "あざみ野",
+      "walk": 24
+     }
+    ],
+    "shop_name": "株式会社エイブル あざみ野店",
+    "shop_tel": "045-904-4831",
+    "shop_address": "神奈川県横浜市青葉区あざみ野2-2-7 長崎ビル2F",
+    "shop_closed": "年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 889,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
+   "station": "江田",
+   "commute": 36,
+   "transfers": 1,
+   "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "江田",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 9,
+   "first_seen": "2026-12-19T14:25+09:00"
+  },
+  {
    "id": "C010087020000005071833030001",
    "url": "https://www.chintai.net/detail/bk/C010087020000005071833030001/",
    "name": "マーレ十条",
@@ -27159,35 +27507,35 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089130000011051205160001",
-   "url": "https://www.chintai.net/detail/bk/C010089130000011051205160001/",
+   "id": "0000006550000000008078150006",
+   "url": "https://www.chintai.net/detail/bk/0000006550000000008078150006/",
    "name": "JULIARE",
    "address": "東京都調布市下石原１丁目",
    "rent": 130000,
    "fee": 5000,
    "total": 135000,
    "deposit": "なし",
-   "key_money": "1ヶ月",
+   "key_money": "13万",
    "layout": "1LDK",
    "area": 41.4,
    "age": 6.0,
    "floors": 2,
    "floor": "1階",
    "first_station": "京王線・京王新線/調布駅",
-   "first_walk": 8.0,
+   "first_walk": 9.0,
    "tags": [
     "防犯カメラ",
     "追い焚き",
-    "宅配ボックス"
+    "家賃保証会社利用必須"
    ],
-   "img": "https://thumbnail.chintai.net/C010089130000011051205160001.jpg",
+   "img": "https://thumbnail.chintai.net/0000006550000000008078150006.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/orgw/116_1105/32/38091969/1131875885.jpg",
-     "cap": "間取図(平面図)"
+     "src": "https://img.chintai.net/awsorg/bk/1000/78/15/000000000807815/011/0000000008078150006_20261219134136575.JPG",
+     "cap": ""
     }
    ],
-   "shop": "株式会社タウンハウジング東京 三鷹店",
+   "shop": "株式会社エイブル 調布北口店",
    "building_rooms": null,
    "via": [
     {
@@ -27207,47 +27555,47 @@
        "to": "駒場東大前"
       }
      ],
-     "walk": 8
+     "walk": 9
     }
    ],
    "detail": {
-    "direction": "西",
+    "direction": "北西",
     "structure": "木造",
     "built": "2020年01月",
     "move_in": "空予定(2027年02月上旬)",
     "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 独身可",
-    "position": "角部屋 / 上階無し",
-    "renewal": "130,000円",
-    "lat": 35.6553,
-    "lng": 139.538781,
+    "conditions": "家賃保証会社利用必須 / 独身可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.655243,
+    "lng": 139.538895,
     "stations": [
      {
       "line": "京王線・京王新線",
       "station": "調布",
-      "walk": 8
+      "walk": 9
      },
      {
       "line": "京王線・京王新線",
       "station": "西調布",
-      "walk": 13
+      "walk": 12
      },
      {
-      "line": "京王線・京王新線",
-      "station": "布田",
-      "walk": 18
+      "line": "京王相模原線",
+      "station": "京王多摩川",
+      "walk": 17
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 三鷹店",
-    "shop_tel": "0422-53-9070",
-    "shop_address": "東京都武蔵野市西久保１－１－１井野ビル１階",
-    "shop_closed": "水曜日",
+    "shop_name": "株式会社エイブル 調布北口店",
+    "shop_tel": "042-499-8126",
+    "shop_address": "東京都調布市小島町1-17-4 えの木ビル123　3F",
+    "shop_closed": "年末年始12/25～1/3",
     "shop_hours": "",
     "updated": "2026/12/19"
    },
    "mcd": {
     "name": "マクドナルド 20号調布店",
-    "m": 364,
+    "m": 355,
     "walk": 6,
     "lat": 35.6557808,
     "lng": 139.5427689
@@ -27268,8 +27616,8 @@
      "to": "駒場東大前"
     }
    ],
-   "walk": 8,
-   "first_seen": "2026-12-19T07:11+09:00"
+   "walk": 9,
+   "first_seen": "2026-12-19T14:25+09:00"
   },
   {
    "id": "C010088740000010801237420001",
@@ -27880,7 +28228,7 @@
    "img": "https://thumbnail.chintai.net/C010100021111650076956240001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01010002/56/24/111165007695624/011/1111650076956240001_20261215002124953.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01010002/56/24/111165007695624/011/1111650076956240001_20261219140810685.JPG",
      "cap": "間取り"
     }
    ],
@@ -27993,7 +28341,7 @@
    "img": "https://thumbnail.chintai.net/C010099971111630076956230001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01009997/56/23/111163007695623/011/1111630076956230001_20261215002121776.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01009997/56/23/111163007695623/011/1111630076956230001_20261219134856017.JPG",
      "cap": "間取り"
     }
    ],
@@ -32270,7 +32618,7 @@
    "img": "https://thumbnail.chintai.net/0000006550000000003463860036.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/63/86/000000000346386/011/0000000003463860036_20261206193226119.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/63/86/000000000346386/011/0000000003463860036_20261219133530184.JPG",
      "cap": ""
     }
    ],
@@ -32520,7 +32868,7 @@
    "img": "https://thumbnail.chintai.net/0000003350000000002200850004.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/00/85/000000000220085/011/0000000002200850004_20261212095146972.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/00/85/000000000220085/011/0000000002200850004_20261219093654370.JPG",
      "cap": ""
     }
    ],
