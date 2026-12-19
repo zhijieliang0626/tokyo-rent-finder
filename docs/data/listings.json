@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:25+09:00",
+ "updated": "2026-12-19T21:25+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 289,
+ "count": 291,
  "mcd_ready": true,
  "listings": [
   {
@@ -3896,6 +3896,119 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "0000005530000000005575430001",
+   "url": "https://www.chintai.net/detail/bk/0000005530000000005575430001/",
+   "name": "パークサイド市ヶ尾",
+   "address": "神奈川県横浜市青葉区荏田西１丁目",
+   "rent": 97000,
+   "fee": 6500,
+   "total": 103500,
+   "deposit": "なし",
+   "key_money": "9.7万",
+   "layout": "2DK",
+   "area": 47.28,
+   "age": 27.0,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "東急田園都市線/市が尾駅",
+   "first_walk": 7.0,
+   "tags": [
+    "追い焚き",
+    "家賃保証会社利用必須",
+    "独立洗面台"
+   ],
+   "img": "https://thumbnail.chintai.net/0000005530000000005575430001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/75/43/000000000557543/011/0000000005575430001_20261219173044750.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 横浜藤が丘店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "市が尾",
+     "minutes": 38,
+     "transfers": 1,
+     "route": "東急田園都市線（市が尾→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "市が尾",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 7
+    }
+   ],
+   "detail": {
+    "direction": "南西",
+    "structure": "軽量鉄骨造",
+    "built": "1999年03月",
+    "move_in": "空予定(2027年02月下旬)",
+    "foreigner": "?",
+    "conditions": "家賃保証会社利用必須 / 子供可 / 独身可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.554291,
+    "lng": 139.545523,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "市が尾",
+      "walk": 7
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "江田",
+      "walk": 11
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "あざみ野",
+      "walk": 24
+     }
+    ],
+    "shop_name": "株式会社エイブル 横浜藤が丘店",
+    "shop_tel": "045-978-0722",
+    "shop_address": "神奈川県横浜市青葉区藤が丘2-4-5 KSプラザ1F",
+    "shop_closed": "年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 866,
+    "walk": 14,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
+   "station": "市が尾",
+   "commute": 38,
+   "transfers": 1,
+   "route": "東急田園都市線（市が尾→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "市が尾",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 7,
+   "first_seen": "2026-12-19T21:25+09:00"
+  },
+  {
    "id": "C010088820000010861426700001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861426700001/",
    "name": "アイコート柴崎",
@@ -6578,7 +6691,7 @@
    "img": "https://thumbnail.chintai.net/0000004390000000001591180023.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/91/18/000000000159118/011/0000000001591180023_20261214112846128.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/91/18/000000000159118/011/0000000001591180023_20261219182406049.JPG",
      "cap": ""
     }
    ],
@@ -22212,7 +22325,7 @@
    "img": "https://thumbnail.chintai.net/0000000310000000000865860006.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/65/86/000000000086586/011/0000000000865860006_20261213155553629.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/65/86/000000000086586/011/0000000000865860006_20261219183716150.JPG",
      "cap": ""
     }
    ],
@@ -28948,7 +29061,7 @@
    "img": "https://thumbnail.chintai.net/0000000610000000001421520006.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/21/52/000000000142152/011/0000000001421520006_20261213163600327.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/21/52/000000000142152/011/0000000001421520006_20261219185911882.JPG",
      "cap": ""
     }
    ],
@@ -33652,6 +33765,138 @@
    ],
    "walk": 3,
    "first_seen": "2026-12-18T04:53+09:00"
+  },
+  {
+   "id": "0000000660000000008800720009",
+   "url": "https://www.chintai.net/detail/bk/0000000660000000008800720009/",
+   "name": "kanoa狛江",
+   "address": "東京都狛江市猪方３丁目",
+   "rent": 130000,
+   "fee": 12000,
+   "total": 142000,
+   "deposit": "なし",
+   "key_money": "なし",
+   "layout": "1LDK",
+   "area": 45.07,
+   "age": 4.0,
+   "floors": 3,
+   "floor": "3階",
+   "first_station": "小田急小田原線/和泉多摩川駅",
+   "first_walk": 3.0,
+   "tags": [
+    "バイク置き場あり",
+    "防犯カメラ",
+    "家賃保証会社利用必須"
+   ],
+   "img": "https://img.chintai.net/awsorg/bk/1000/00/72/000000000880072/011/0000000008800720009_20261219144743859.JPG?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/00/72/000000000880072/011/0000000008800720009_20261219144743859.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 狛江店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "和泉多摩川",
+     "minutes": 21,
+     "transfers": 1,
+     "route": "小田急小田原線（和泉多摩川→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "和泉多摩川",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 3
+    },
+    {
+     "station": "狛江",
+     "minutes": 19,
+     "transfers": 1,
+     "route": "小田急小田原線（狛江→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "狛江",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "木造",
+    "built": "2022年01月",
+    "move_in": "空予定(2027年03月中旬)",
+    "foreigner": "?",
+    "conditions": "保証人不要 / 家賃保証会社利用必須",
+    "position": "角部屋 / 最上階 / 南向き",
+    "renewal": "",
+    "lat": 35.627453,
+    "lng": 139.575807,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "和泉多摩川",
+      "walk": 3
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "狛江",
+      "walk": 8
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "登戸",
+      "walk": 19
+     }
+    ],
+    "shop_name": "株式会社エイブル 狛江店",
+    "shop_tel": "03-5497-2281",
+    "shop_address": "東京都狛江市東和泉1-15-7 ミヤコドウビル1F",
+    "shop_closed": "火曜日・年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/19"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 608,
+    "walk": 10,
+    "lat": 35.6326527,
+    "lng": 139.5778903
+   },
+   "station": "和泉多摩川",
+   "commute": 21,
+   "transfers": 1,
+   "route": "小田急小田原線（和泉多摩川→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "和泉多摩川",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 3,
+   "first_seen": "2026-12-19T21:25+09:00"
   },
   {
    "id": "C010088860000010921172800001",
