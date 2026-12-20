@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:15+09:00",
+ "updated": "2026-12-20T09:00+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -13099,7 +13099,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1080/32/37959003/1127724169.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088740000010801235520001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1080/32/37959003/1127724169.jpg",
@@ -15062,7 +15062,7 @@
     "宅配ボックス",
     "オートロック"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1073/32/38106895/1132307675.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088700000010731347020001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1073/32/38106895/1132307675.jpg",
@@ -15524,7 +15524,7 @@
     "バイク置き場あり",
     "防犯キー"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1086/32/38113216/1132538610.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088820000010861525000001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1086/32/38113216/1132538610.jpg",
@@ -15842,8 +15842,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010090810000004611851600001",
-   "url": "https://www.chintai.net/detail/bk/C010090810000004611851600001/",
+   "id": "C010089150000011071269770001",
+   "url": "https://www.chintai.net/detail/bk/C010089150000011071269770001/",
    "name": "パーシモンサウス",
    "address": "東京都杉並区和泉１丁目",
    "rent": 118000,
@@ -15863,14 +15863,14 @@
     "都市ガス",
     "温水洗浄便座"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_461/32/38060838/1130931185.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010089150000011071269770001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/orgw/116_461/32/38060838/1130931185.jpg",
+     "src": "https://img.chintai.net/evorg/orgw/116_1107/32/38102796/1132172368.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 新中野店",
+   "shop": "株式会社タウンハウジング東京 荻窪店",
    "building_rooms": null,
    "via": [
     {
@@ -15921,12 +15921,12 @@
       "walk": 16
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 新中野店",
-    "shop_tel": "03-5342-2401",
-    "shop_address": "東京都中野区本町４丁目 44-11 アルペジオ新中野1階",
-    "shop_closed": "毎週水曜日",
+    "shop_name": "株式会社タウンハウジング東京 荻窪店",
+    "shop_tel": "03-3220-7700",
+    "shop_address": "東京都杉並区荻窪５丁目14-13",
+    "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/18"
+    "updated": "2026/12/20"
    },
    "mcd": {
     "name": "マクドナルド 明大前店",
@@ -15952,7 +15952,7 @@
     }
    ],
    "walk": 9,
-   "first_seen": "2026-12-18T04:53+09:00"
+   "first_seen": "2026-12-20T09:00+09:00"
   },
   {
    "id": "C010088820000010861518430001",
@@ -19542,7 +19542,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1086/32/38113217/1132538645.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088820000010861525010001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1086/32/38113217/1132538645.jpg",
@@ -21182,7 +21182,7 @@
     "追い焚き",
     "都市ガス"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1079/32/38110704/1132467995.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010091250000010791476440001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1079/32/38110704/1132467995.jpg",
@@ -21381,8 +21381,8 @@
    "first_seen": "2026-12-20T04:15+09:00"
   },
   {
-   "id": "C010089130000011051205100001",
-   "url": "https://www.chintai.net/detail/bk/C010089130000011051205100001/",
+   "id": "C010089090000011011416510001",
+   "url": "https://www.chintai.net/detail/bk/C010089090000011011416510001/",
    "name": "サンベルーガ",
    "address": "東京都杉並区阿佐谷南１丁目",
    "rent": 125000,
@@ -21402,14 +21402,14 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://thumbnail.chintai.net/C010089130000011051205100001.jpg",
+   "img": "https://thumbnail.chintai.net/C010089090000011011416510001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1105/32/38091151/1131846691.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_1101/32/38091149/1131846641.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 三鷹店",
+   "shop": "株式会社タウンハウジング東京 武蔵境店",
    "building_rooms": null,
    "via": [
     {
@@ -21465,12 +21465,12 @@
       "walk": 10
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 三鷹店",
-    "shop_tel": "0422-53-9070",
-    "shop_address": "東京都武蔵野市西久保１－１－１井野ビル１階",
+    "shop_name": "株式会社タウンハウジング東京 武蔵境店",
+    "shop_tel": "0422-36-9700",
+    "shop_address": "東京都武蔵野市境2-2-20藤和シティーコープ1F",
     "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/19"
+    "updated": "2026/12/20"
    },
    "mcd": {
     "name": "マクドナルド 新高円寺店",
@@ -21496,7 +21496,7 @@
     }
    ],
    "walk": 9,
-   "first_seen": "2026-12-19T07:11+09:00"
+   "first_seen": "2026-12-20T09:00+09:00"
   },
   {
    "id": "0000005100000000005082490011",
@@ -21977,7 +21977,7 @@
     "追い焚き",
     "宅配ボックス"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1078/32/38108425/1132378489.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088720000010781235710001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1078/32/38108425/1132378489.jpg",
@@ -31267,7 +31267,7 @@
     "宅配ボックス",
     "オートロック"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1059/32/38099651/1132066775.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088420000010590848200001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1059/32/38099651/1132066775.jpg",
@@ -33172,9 +33172,9 @@
    "first_seen": "2026-12-20T04:15+09:00"
   },
   {
-   "id": "C010086830000004641214340001",
-   "url": "https://www.chintai.net/detail/bk/C010086830000004641214340001/",
-   "name": "Ｋａｋｕｒｅｇａ桜台",
+   "id": "C010086810000011390971260001",
+   "url": "https://www.chintai.net/detail/bk/C010086810000011390971260001/",
+   "name": "KaKurega桜台",
    "address": "東京都練馬区桜台２丁目",
    "rent": 128000,
    "fee": 10000,
@@ -33193,14 +33193,14 @@
     "宅配ボックス",
     "オートロック"
    ],
-   "img": "https://thumbnail.chintai.net/C010086830000004641214340001.jpg",
+   "img": "https://thumbnail.chintai.net/C010086810000011390971260001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/orgw/116_464/32/36828100/1090710143.jpg",
+     "src": "https://img.chintai.net/evorg/orgw/116_1139/32/36914369/1132351712.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 練馬店",
+   "shop": "株式会社タウンハウジング東京 成増店",
    "building_rooms": null,
    "via": [
     {
@@ -33224,13 +33224,13 @@
     }
    ],
    "detail": {
-    "direction": "--",
+    "direction": "北西",
     "structure": "木造",
     "built": "2026年11月",
-    "move_in": "空予定(2026年12月中旬)",
+    "move_in": "即入居",
     "foreigner": "?",
     "conditions": "",
-    "position": "角部屋",
+    "position": "",
     "renewal": "1ヶ月",
     "lat": 35.7443,
     "lng": 139.6641,
@@ -33246,22 +33246,17 @@
       "walk": 10
      },
      {
-      "line": "西武池袋線",
-      "station": "桜台",
+      "line": "有楽町線",
+      "station": "氷川台",
       "walk": 10
-     },
-     {
-      "line": "西武池袋線",
-      "station": "江古田",
-      "walk": 17
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 練馬店",
-    "shop_tel": "03-3994-8531",
-    "shop_address": "東京都練馬区豊玉北５丁目32-13　菱新ビル1階",
+    "shop_name": "株式会社タウンハウジング東京 成増店",
+    "shop_tel": "03-5997-3555",
+    "shop_address": "東京都板橋区成増２丁目17-36-101",
     "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/16"
+    "updated": "2026/12/20"
    },
    "mcd": {
     "name": "マクドナルド",
@@ -33287,12 +33282,12 @@
     }
    ],
    "walk": 10,
-   "first_seen": "2026-12-16T22:57+09:00"
+   "first_seen": "2026-12-20T09:00+09:00"
   },
   {
    "id": "0000003350000000002200850004",
    "url": "https://www.chintai.net/detail/bk/0000003350000000002200850004/",
-   "name": "Ｋａｋｕｒｅｇａ桜台",
+   "name": "KaKurega桜台",
    "address": "東京都練馬区桜台２丁目",
    "rent": 128000,
    "fee": 10000,
@@ -33424,7 +33419,7 @@
     "エレベーター",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_505/32/36286307/1073478223.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010041660000005051892550001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_505/32/36286307/1073478223.jpg",
