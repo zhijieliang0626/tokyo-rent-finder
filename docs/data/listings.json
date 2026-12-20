@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:00+09:00",
+ "updated": "2026-12-20T14:15+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 294,
+ "count": 291,
  "mcd_ready": true,
  "listings": [
   {
@@ -261,10 +261,10 @@
     "追い焚き",
     "家賃保証会社利用必須"
    ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/60/62/000000000606062/011/0000000006060620003_20261216162132589.JPG?fit=inside|480px:360px",
+   "img": "https://img.chintai.net/awsorg/bk/1000/60/62/000000000606062/011/0000000006060620003_20261220095409411.JPG?fit=inside|480px:360px",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/60/62/000000000606062/011/0000000006060620003_20261216162132589.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/60/62/000000000606062/011/0000000006060620003_20261220095409411.JPG",
      "cap": ""
     }
    ],
@@ -6309,119 +6309,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "0000000810000000004597330006",
-   "url": "https://www.chintai.net/detail/bk/0000000810000000004597330006/",
-   "name": "グレイスコート",
-   "address": "東京都小金井市東町３丁目",
-   "rent": 105000,
-   "fee": 5000,
-   "total": 110000,
-   "deposit": "なし",
-   "key_money": "10.5万",
-   "layout": "2K",
-   "area": 39.35,
-   "age": 13.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "中央線/東小金井駅",
-   "first_walk": 7.0,
-   "tags": [
-    "防犯カメラ",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/97/33/000000000459733/011/0000000004597330006_20261216103547174.JPG?fit=inside|480px:360px",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/97/33/000000000459733/011/0000000004597330006_20261216103547174.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 武蔵境店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "東小金井",
-     "minutes": 38,
-     "transfers": 1,
-     "route": "JR中央線快速（東小金井→吉祥寺） ⇒ 京王井の頭線（吉祥寺→駒場東大前）",
-     "legs": [
-      {
-       "line": "JR中央線快速",
-       "from": "東小金井",
-       "to": "吉祥寺"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "吉祥寺",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 7
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "軽量鉄骨造",
-    "built": "2013年03月",
-    "move_in": "空予定(2027年02月中旬)",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須 / 独身可",
-    "position": "南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.698816,
-    "lng": 139.529147,
-    "stations": [
-     {
-      "line": "中央線",
-      "station": "東小金井",
-      "walk": 7
-     },
-     {
-      "line": "西武多摩川線",
-      "station": "新小金井",
-      "walk": 7
-     },
-     {
-      "line": "中央線",
-      "station": "武蔵境",
-      "walk": 25
-     }
-    ],
-    "shop_name": "株式会社エイブル 武蔵境店",
-    "shop_tel": "0422-36-0721",
-    "shop_address": "東京都武蔵野市境2-2-25 すきっぷプラザビル3F",
-    "shop_closed": "年末年始・水・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/16"
-   },
-   "mcd": {
-    "name": "マクドナルド nonowa東小金井店",
-    "m": 584,
-    "walk": 9,
-    "lat": 35.7014886,
-    "lng": 139.5235838
-   },
-   "station": "東小金井",
-   "commute": 38,
-   "transfers": 1,
-   "route": "JR中央線快速（東小金井→吉祥寺） ⇒ 京王井の頭線（吉祥寺→駒場東大前）",
-   "legs": [
-    {
-     "line": "JR中央線快速",
-     "from": "東小金井",
-     "to": "吉祥寺"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "吉祥寺",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 7,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "0000004390000000001591180023",
    "url": "https://www.chintai.net/detail/bk/0000004390000000001591180023/",
    "name": "ブルームライフ戸田公園",
@@ -11925,7 +11812,7 @@
    "img": "https://thumbnail.chintai.net/0000005250000000008221880002.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/21/88/000000000822188/011/0000000008221880002_20261207121048767.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/21/88/000000000822188/011/0000000008221880002_20261220113959904.JPG",
      "cap": ""
     }
    ],
@@ -13215,7 +13102,7 @@
    "img": "https://thumbnail.chintai.net/0000005370000000002241430001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/41/43/000000000224143/011/0000000002241430001_20261219112216863.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/41/43/000000000224143/011/0000000002241430001_20261220102315331.JPG",
      "cap": ""
     }
    ],
@@ -16205,7 +16092,7 @@
    "img": "https://thumbnail.chintai.net/0000005250000000004760740001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/60/74/000000000476074/011/0000000004760740001_20261214113009287.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/60/74/000000000476074/011/0000000004760740001_20261220110303366.JPG",
      "cap": ""
     }
    ],
@@ -22516,119 +22403,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "0000000310000000002137870001",
-   "url": "https://www.chintai.net/detail/bk/0000000310000000002137870001/",
-   "name": "コンパセタ",
-   "address": "東京都府中市宮町２丁目",
-   "rent": 124000,
-   "fee": 6000,
-   "total": 130000,
-   "deposit": "なし",
-   "key_money": "24.8万",
-   "layout": "1LDK",
-   "area": 36.55,
-   "age": null,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "京王線・京王新線/府中駅",
-   "first_walk": 6.0,
-   "tags": [
-    "防犯キー",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://thumbnail.chintai.net/0000000310000000002137870001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/37/87/000000000213787/011/0000000002137870001_20261213162826641.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 府中店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "府中",
-     "minutes": 25,
-     "transfers": 1,
-     "route": "京王線（府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "府中",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "鉄骨造",
-    "built": "2026年12月",
-    "move_in": "即入居",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須",
-    "position": "角部屋 / 南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.669218,
-    "lng": 139.481881,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "府中",
-      "walk": 6
-     },
-     {
-      "line": "京王競馬場線",
-      "station": "府中競馬正門前",
-      "walk": 4
-     },
-     {
-      "line": "南武線",
-      "station": "府中本町",
-      "walk": 9
-     }
-    ],
-    "shop_name": "株式会社エイブル 府中店",
-    "shop_tel": "042-362-0721",
-    "shop_address": "東京都府中市寿町1-1-23 明徳ビル4F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/13"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 337,
-    "walk": 5,
-    "lat": 35.6714837,
-    "lng": 139.4793965
-   },
-   "station": "府中",
-   "commute": 25,
-   "transfers": 1,
-   "route": "京王線（府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "府中",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010088820000010861440300001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861440300001/",
    "name": "コンパセタ",
@@ -22644,7 +22418,7 @@
    "floors": 2,
    "floor": "1階",
    "first_station": "京王線・京王新線/府中駅",
-   "first_walk": 6.0,
+   "first_walk": 5.0,
    "tags": [
     "カウンターキッチン",
     "防犯キー",
@@ -27065,7 +26839,7 @@
     }
    ],
    "shop": "株式会社タウンハウジング東京 吉祥寺店",
-   "building_rooms": 8,
+   "building_rooms": 7,
    "via": [
     {
      "station": "東府中",
@@ -27183,7 +26957,7 @@
     }
    ],
    "shop": "株式会社タウンハウジング東京 三鷹店",
-   "building_rooms": 8,
+   "building_rooms": 7,
    "via": [
     {
      "station": "東府中",
@@ -27301,7 +27075,7 @@
     }
    ],
    "shop": "株式会社タウンハウジング神奈川 稲田堤店",
-   "building_rooms": 8,
+   "building_rooms": 7,
    "via": [
     {
      "station": "東府中",
@@ -27393,7 +27167,7 @@
    "fee": 6500,
    "total": 134500,
    "deposit": "なし",
-   "key_money": "12.8万",
+   "key_money": "6.4万",
    "layout": "2LDK",
    "area": 53.75,
    "age": 20.0,
@@ -27409,7 +27183,7 @@
    "img": "https://thumbnail.chintai.net/0000000310000000005392620005.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/92/62/000000000539262/011/0000000005392620005_20261214102211489.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/92/62/000000000539262/011/0000000005392620005_20261220102925863.JPG",
      "cap": ""
     }
    ],
@@ -27475,119 +27249,6 @@
     "name": "マクドナルド",
     "m": 802,
     "walk": 13,
-    "lat": 35.6704998,
-    "lng": 139.4992742
-   },
-   "station": "多磨霊園",
-   "commute": 28,
-   "transfers": 1,
-   "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "多磨霊園",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000000310000000005392620006",
-   "url": "https://www.chintai.net/detail/bk/0000000310000000005392620006/",
-   "name": "ベルジュノー是政",
-   "address": "東京都府中市是政１丁目",
-   "rent": 128000,
-   "fee": 6500,
-   "total": 134500,
-   "deposit": "なし",
-   "key_money": "12.8万",
-   "layout": "2LDK",
-   "area": 53.75,
-   "age": 20.0,
-   "floors": 3,
-   "floor": "2階",
-   "first_station": "京王線・京王新線/東府中駅",
-   "first_walk": 7.0,
-   "tags": [
-    "防犯キー",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://thumbnail.chintai.net/0000000310000000005392620006.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/92/62/000000000539262/011/0000000005392620006_20261214102230022.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 府中店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "多磨霊園",
-     "minutes": 28,
-     "transfers": 1,
-     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "多磨霊園",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "軽量鉄骨造",
-    "built": "2006年07月",
-    "move_in": "リフォーム中(2026年11月下旬)",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須 / 子供可",
-    "position": "角部屋 / 南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.663953,
-    "lng": 139.495613,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "東府中",
-      "walk": 7
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "多磨霊園",
-      "walk": 9
-     },
-     {
-      "line": "西武多摩川線",
-      "station": "競艇場前",
-      "walk": 12
-     }
-    ],
-    "shop_name": "株式会社エイブル 府中店",
-    "shop_tel": "042-362-0721",
-    "shop_address": "東京都府中市寿町1-1-23 明徳ビル4F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/14"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 800,
-    "walk": 12,
     "lat": 35.6704998,
     "lng": 139.4992742
    },
@@ -33893,7 +33554,7 @@
    "img": "https://thumbnail.chintai.net/0000000140000000002063360001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/63/36/000000000206336/011/0000000002063360001_20261212094523663.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/63/36/000000000206336/011/0000000002063360001_20261220132529510.JPG",
      "cap": ""
     }
    ],
