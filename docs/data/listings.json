@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:29+09:00",
+ "updated": "2026-12-21T09:32+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 293,
+ "count": 291,
  "mcd_ready": true,
  "listings": [
   {
@@ -5571,7 +5571,7 @@
     "防犯カメラ",
     "追い焚き"
    ],
-   "img": "https://img.chintai.net/evorg/org/116_1078/32/38118226/1132692691.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010088720000010781236610001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/org/116_1078/32/38118226/1132692691.jpg",
@@ -6422,114 +6422,6 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010089700000012142705230001",
-   "url": "https://www.chintai.net/detail/bk/C010089700000012142705230001/",
-   "name": "フェリーチェ",
-   "address": "東京都町田市原町田６丁目",
-   "rent": 107000,
-   "fee": 3000,
-   "total": 110000,
-   "deposit": "1ヶ月",
-   "key_money": "1ヶ月",
-   "layout": "1LDK",
-   "area": 40.36,
-   "age": 10.0,
-   "floors": 4,
-   "floor": "1階",
-   "first_station": "小田急小田原線/町田駅",
-   "first_walk": 6.0,
-   "tags": [
-    "カウンターキッチン",
-    "追い焚き",
-    "オートロック"
-   ],
-   "img": "https://thumbnail.chintai.net/C010089700000012142705230001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_1214/32/38020594/1129787370.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "町田",
-     "minutes": 32,
-     "transfers": 1,
-     "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "町田",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "鉄骨ALC造",
-    "built": "2016年09月",
-    "move_in": "空予定(2027年01月上旬)",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 独身可",
-    "position": "角部屋",
-    "renewal": "1ヶ月",
-    "lat": 35.543961,
-    "lng": 139.449256,
-    "stations": [
-     {
-      "line": "小田急小田原線",
-      "station": "町田",
-      "walk": 6
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "相模大野",
-      "walk": 28
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 新百合ヶ丘店",
-    "shop_tel": "044-959-2911",
-    "shop_address": "神奈川県川崎市麻生区万福寺１-２-３農住ビルアーシス３階　303号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/16"
-   },
-   "mcd": {
-    "name": "マクドナルド 町田駅前店",
-    "m": 340,
-    "walk": 5,
-    "lat": 35.5435017,
-    "lng": 139.4455383
-   },
-   "station": "町田",
-   "commute": 32,
-   "transfers": 1,
-   "route": "小田急小田原線（町田→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "町田",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-21T04:29+09:00"
-  },
-  {
    "id": "0000004390000000001591180023",
    "url": "https://www.chintai.net/detail/bk/0000004390000000001591180023/",
    "name": "ブルームライフ戸田公園",
@@ -6545,7 +6437,7 @@
    "floors": 5,
    "floor": "3階",
    "first_station": "埼京線・川越線/戸田公園駅",
-   "first_walk": 7.0,
+   "first_walk": 10.0,
    "tags": [
     "エレベーター",
     "追い焚き",
@@ -6658,13 +6550,13 @@
    "floors": 5,
    "floor": "3階",
    "first_station": "埼京線・川越線/戸田公園駅",
-   "first_walk": 7.0,
+   "first_walk": 10.0,
    "tags": [
     "エレベーター",
     "追い焚き",
     "オートロック"
    ],
-   "img": "https://img.chintai.net/evorg/orgw/116_1687/32/26348825/767376448.jpg?fit=inside|480px:360px",
+   "img": "https://thumbnail.chintai.net/C010102160000016870482520001.jpg",
    "photos": [
     {
      "src": "https://img.chintai.net/evorg/orgw/116_1687/32/26348825/767376448.jpg",
@@ -10068,7 +9960,7 @@
    "img": "https://thumbnail.chintai.net/0000003350000000004238540016.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/38/54/000000000423854/011/0000000004238540016_20261214102953572.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/38/54/000000000423854/011/0000000004238540016_20261221090129696.JPG",
      "cap": ""
     }
    ],
@@ -10810,119 +10702,6 @@
     }
    ],
    "walk": 1,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010099860000016120812210001",
-   "url": "https://www.chintai.net/detail/bk/C010099860000016120812210001/",
-   "name": "シャトルOOKURAYAMA",
-   "address": "神奈川県横浜市港北区大倉山５丁目",
-   "rent": 110000,
-   "fee": 6000,
-   "total": 116000,
-   "deposit": "1ヶ月",
-   "key_money": "1ヶ月",
-   "layout": "1DK",
-   "area": 38.55,
-   "age": 17.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "東急東横線/大倉山駅",
-   "first_walk": 9.0,
-   "tags": [
-    "防犯キー",
-    "追い焚き",
-    "オートロック"
-   ],
-   "img": "https://thumbnail.chintai.net/C010099860000016120812210001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_1612/32/36865478/1091815431.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 元住吉店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "大倉山",
-     "minutes": 37,
-     "transfers": 1,
-     "route": "東急東横線（大倉山→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急東横線",
-       "from": "大倉山",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "東",
-    "structure": "木造",
-    "built": "2009年12月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 独身可",
-    "position": "2面採光",
-    "renewal": "1ヶ月",
-    "lat": 35.524756,
-    "lng": 139.622658,
-    "stations": [
-     {
-      "line": "東急東横線",
-      "station": "大倉山",
-      "walk": 9
-     },
-     {
-      "line": "横浜市営地下鉄ブルーライン",
-      "station": "新羽",
-      "walk": 18
-     },
-     {
-      "line": "横浜市営地下鉄ブルーライン",
-      "station": "北新横浜",
-      "walk": 29
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 元住吉店",
-    "shop_tel": "044-411-2007",
-    "shop_address": "神奈川県川崎市中原区木月１丁目28-10 中島ビル１０１号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/10"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 1092,
-    "walk": 17,
-    "lat": 35.5282815,
-    "lng": 139.6113949
-   },
-   "station": "大倉山",
-   "commute": 37,
-   "transfers": 1,
-   "route": "東急東横線（大倉山→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急東横線",
-     "from": "大倉山",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
@@ -20503,6 +20282,138 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010089130000011051206210001",
+   "url": "https://www.chintai.net/detail/bk/C010089130000011051206210001/",
+   "name": "LUMIUS",
+   "address": "東京都府中市若松町１丁目",
+   "rent": 120000,
+   "fee": 6500,
+   "total": 126500,
+   "deposit": "なし",
+   "key_money": "0.5ヶ月",
+   "layout": "1LDK",
+   "area": 42.23,
+   "age": 9.0,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 10.0,
+   "tags": [
+    "カウンターキッチン",
+    "防犯キー",
+    "追い焚き"
+   ],
+   "img": "https://thumbnail.chintai.net/C010089130000011051206210001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1105/32/38121964/1132819492.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 三鷹店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 4
+    },
+    {
+     "station": "東府中",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "東府中",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    }
+   ],
+   "detail": {
+    "direction": "東",
+    "structure": "軽量鉄骨造",
+    "built": "2017年06月",
+    "move_in": "空予定(2027年01月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "角部屋 / 2面採光",
+    "renewal": "1ヶ月",
+    "lat": 35.668242,
+    "lng": 139.503989,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 4
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "東府中",
+      "walk": 10
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "白糸台",
+      "walk": 8
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 三鷹店",
+    "shop_tel": "0422-53-9070",
+    "shop_address": "東京都武蔵野市西久保１－１－１井野ビル１階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/21"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 494,
+    "walk": 8,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
+   "station": "多磨霊園",
+   "commute": 28,
+   "transfers": 1,
+   "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "多磨霊園",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 4,
+   "first_seen": "2026-12-21T09:32+09:00"
+  },
+  {
    "id": "0000000310000000007413180003",
    "url": "https://www.chintai.net/detail/bk/0000000310000000007413180003/",
    "name": "LUMIUS",
@@ -23561,119 +23472,6 @@
    ],
    "walk": 9,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010099860000016120837460001",
-   "url": "https://www.chintai.net/detail/bk/C010099860000016120837460001/",
-   "name": "Brillio",
-   "address": "神奈川県横浜市港北区綱島西３丁目",
-   "rent": 126000,
-   "fee": 4000,
-   "total": 130000,
-   "deposit": "1ヶ月",
-   "key_money": "1.5ヶ月",
-   "layout": "1LDK",
-   "area": 42.22,
-   "age": 11.0,
-   "floors": 3,
-   "floor": "1階",
-   "first_station": "東急東横線/綱島駅",
-   "first_walk": 10.0,
-   "tags": [
-    "追い焚き",
-    "浴室乾燥機",
-    "都市ガス"
-   ],
-   "img": "https://thumbnail.chintai.net/C010099860000016120837460001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_1612/32/38010724/1129489035.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 元住吉店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "綱島",
-     "minutes": 35,
-     "transfers": 1,
-     "route": "東急東横線（綱島→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急東横線",
-       "from": "綱島",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 10
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "鉄骨ALC造",
-    "built": "2015年04月",
-    "move_in": "即入居",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 子供可 / 独身可",
-    "position": "角部屋",
-    "renewal": "1ヶ月",
-    "lat": 35.539072,
-    "lng": 139.627311,
-    "stations": [
-     {
-      "line": "東急東横線",
-      "station": "綱島",
-      "walk": 10
-     },
-     {
-      "line": "横浜市営地下鉄グリーンライン",
-      "station": "日吉本町",
-      "walk": 19
-     },
-     {
-      "line": "横浜市営地下鉄グリーンライン",
-      "station": "高田",
-      "walk": 19
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 元住吉店",
-    "shop_tel": "044-411-2007",
-    "shop_address": "神奈川県川崎市中原区木月１丁目28-10 中島ビル１０１号室",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/15"
-   },
-   "mcd": {
-    "name": "マクドナルド 綱島駅前店",
-    "m": 682,
-    "walk": 11,
-    "lat": 35.5366919,
-    "lng": 139.6342524
-   },
-   "station": "綱島",
-   "commute": 35,
-   "transfers": 1,
-   "route": "東急東横線（綱島→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急東横線",
-     "from": "綱島",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 10,
-   "first_seen": "2026-12-21T04:29+09:00"
   },
   {
    "id": "C010089700000012142700470001",
