@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:13+09:00",
+ "updated": "2026-12-22T11:49+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 287,
+ "count": 286,
  "mcd_ready": true,
  "listings": [
   {
@@ -7976,7 +7976,7 @@
    "img": "https://thumbnail.chintai.net/0000000310000000007800040003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/00/04/000000000780004/011/0000000007800040003_20261221122253859.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/00/04/000000000780004/011/0000000007800040003_20261222094022488.JPG",
      "cap": ""
     }
    ],
@@ -8659,7 +8659,7 @@
    "img": "https://thumbnail.chintai.net/0000006750000000002908950003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/08/95/000000000290895/011/0000000002908950003_20261216123058802.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/08/95/000000000290895/011/0000000002908950003_20261222101926972.JPG",
      "cap": ""
     }
    ],
@@ -9375,7 +9375,7 @@
    "img": "https://thumbnail.chintai.net/0000000320000000007859920003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/59/92/000000000785992/011/0000000007859920003_20261216140936293.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/59/92/000000000785992/011/0000000007859920003_20261222102111251.JPG",
      "cap": ""
     }
    ],
@@ -17136,7 +17136,7 @@
    "img": "https://thumbnail.chintai.net/0000005250000000006036420004.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/36/42/000000000603642/011/0000000006036420004_20261216130038431.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/36/42/000000000603642/011/0000000006036420004_20261222112736485.JPG",
      "cap": ""
     }
    ],
@@ -20165,7 +20165,7 @@
    "img": "https://thumbnail.chintai.net/0000006790000000006339480001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/39/48/000000000633948/011/0000000006339480001_20261216120859087.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/39/48/000000000633948/011/0000000006339480001_20261222103143334.JPG",
      "cap": ""
     }
    ],
@@ -22316,7 +22316,7 @@
    "img": "https://thumbnail.chintai.net/0000005340000000005720130006.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/20/13/000000000572013/011/0000000005720130006_20261219100508384.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/20/13/000000000572013/011/0000000005720130006_20261222111327651.JPG",
      "cap": ""
     }
    ],
@@ -30321,138 +30321,6 @@
    ],
    "walk": 5,
    "first_seen": "2026-12-19T07:11+09:00"
-  },
-  {
-   "id": "0000000310000000006112200002",
-   "url": "https://www.chintai.net/detail/bk/0000000310000000006112200002/",
-   "name": "メゾン・ド・エクセランスⅠ棟",
-   "address": "東京都府中市白糸台４丁目",
-   "rent": 130000,
-   "fee": 6000,
-   "total": 136000,
-   "deposit": "なし",
-   "key_money": "13万",
-   "layout": "2LDK",
-   "area": 66.05,
-   "age": 15.0,
-   "floors": 2,
-   "floor": "2階",
-   "first_station": "京王線・京王新線/武蔵野台駅",
-   "first_walk": 7.0,
-   "tags": [
-    "防犯キー",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/12/20/000000000611220/011/0000000006112200002_20261216145709887.JPG?fit=inside|480px:360px",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/12/20/000000000611220/011/0000000006112200002_20261216145709887.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 府中店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "武蔵野台",
-     "minutes": 26,
-     "transfers": 1,
-     "route": "京王線（武蔵野台→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "武蔵野台",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 7
-    },
-    {
-     "station": "多磨霊園",
-     "minutes": 28,
-     "transfers": 1,
-     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "多磨霊園",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 8
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "軽量鉄骨造",
-    "built": "2011年12月",
-    "move_in": "空予定(2027年02月下旬)",
-    "foreigner": "?",
-    "conditions": "家賃保証会社利用必須 / 子供可",
-    "position": "角部屋 / 最上階 / 南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.663837,
-    "lng": 139.508912,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "武蔵野台",
-      "walk": 7
-     },
-     {
-      "line": "西武多摩川線",
-      "station": "白糸台",
-      "walk": 6
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "多磨霊園",
-      "walk": 8
-     }
-    ],
-    "shop_name": "株式会社エイブル 府中店",
-    "shop_tel": "042-362-0721",
-    "shop_address": "東京都府中市寿町1-1-23 明徳ビル4F",
-    "shop_closed": "年末年始・10/1（12時から通常営業）",
-    "shop_hours": "",
-    "updated": "2026/12/16"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 1143,
-    "walk": 18,
-    "lat": 35.6704998,
-    "lng": 139.4992742
-   },
-   "station": "武蔵野台",
-   "commute": 26,
-   "transfers": 1,
-   "route": "京王線（武蔵野台→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "武蔵野台",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 7,
-   "first_seen": "2026-12-16T22:57+09:00"
   },
   {
    "id": "C010087020000005072099230001",
