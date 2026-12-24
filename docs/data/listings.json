@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:36+09:00",
+ "updated": "2026-12-25T03:56+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 286,
+ "count": 294,
  "mcd_ready": true,
  "listings": [
   {
@@ -940,6 +940,119 @@
    ],
    "walk": 4,
    "first_seen": "2026-12-22T06:13+09:00"
+  },
+  {
+   "id": "C010090970000004591378760001",
+   "url": "https://www.chintai.net/detail/bk/C010090970000004591378760001/",
+   "name": "メゾン・ハイドランカ",
+   "address": "東京都世田谷区祖師谷４丁目",
+   "rent": 90000,
+   "fee": 0,
+   "total": 90000,
+   "deposit": "1ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "2DK",
+   "area": 43.85,
+   "age": 28.0,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "小田急小田原線/祖師ヶ谷大蔵駅",
+   "first_walk": 9.0,
+   "tags": [
+    "防犯キー",
+    "都市ガス",
+    "温水洗浄便座"
+   ],
+   "img": "https://thumbnail.chintai.net/C010090970000004591378760001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_459/32/38177611/1134516115.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 明大前店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "祖師ヶ谷大蔵",
+     "minutes": 16,
+     "transfers": 1,
+     "route": "小田急小田原線（祖師ケ谷大蔵→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "祖師ケ谷大蔵",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "南西",
+    "structure": "木造",
+    "built": "1998年07月",
+    "move_in": "即入居",
+    "foreigner": "?",
+    "conditions": "子供可",
+    "position": "最上階",
+    "renewal": "1ヶ月",
+    "lat": 35.64746,
+    "lng": 139.606152,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "祖師ヶ谷大蔵",
+      "walk": 9
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "成城学園前",
+      "walk": 17
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "千歳船橋",
+      "walk": 25
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 明大前店",
+    "shop_tel": "03-3322-8331",
+    "shop_address": "東京都世田谷区松原２丁目 45-2 レインボー591 1F",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド 成育医療センター前店",
+    "m": 1479,
+    "walk": 23,
+    "lat": 35.6348306,
+    "lng": 139.6113021
+   },
+   "station": "祖師ヶ谷大蔵",
+   "commute": 16,
+   "transfers": 1,
+   "route": "小田急小田原線（祖師ケ谷大蔵→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "祖師ケ谷大蔵",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 9,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "0000005180000000001869670004",
@@ -8409,6 +8522,119 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "0000005250000000006365960009",
+   "url": "https://www.chintai.net/detail/bk/0000005250000000006365960009/",
+   "name": "スタ－ダスト麻生Ⅱ",
+   "address": "神奈川県川崎市麻生区上麻生５丁目",
+   "rent": 110000,
+   "fee": 4000,
+   "total": 114000,
+   "deposit": "11万",
+   "key_money": "11万",
+   "layout": "2LDK",
+   "area": 49.63,
+   "age": 14.0,
+   "floors": 4,
+   "floor": "2階",
+   "first_station": "小田急小田原線/柿生駅",
+   "first_walk": 8.0,
+   "tags": [
+    "楽器相談可",
+    "ロフト付き",
+    "家賃保証会社利用必須"
+   ],
+   "img": "https://thumbnail.chintai.net/0000005250000000006365960009.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/1000/65/96/000000000636596/011/0000000006365960009_20261224193053471.JPG",
+     "cap": ""
+    }
+   ],
+   "shop": "株式会社エイブル 新百合ヶ丘店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "柿生",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "柿生",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南西",
+    "structure": "鉄筋コンクリート造",
+    "built": "2012年07月",
+    "move_in": "空予定(2027年01月中旬)",
+    "foreigner": "?",
+    "conditions": "楽器相談可 / 保証人不要 / 家賃保証会社利用必須",
+    "position": "角部屋 / 最上階",
+    "renewal": "1ヶ月",
+    "lat": 35.588542,
+    "lng": 139.501849,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "柿生",
+      "walk": 8
+     },
+     {
+      "line": "小田急多摩線",
+      "station": "五月台",
+      "walk": 24
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "新百合ヶ丘",
+      "walk": 28
+     }
+    ],
+    "shop_name": "株式会社エイブル 新百合ヶ丘店",
+    "shop_tel": "044-952-1621",
+    "shop_address": "神奈川県川崎市麻生区上麻生1-17-1 WTC新百合ケ丘ビル2F",
+    "shop_closed": "年末年始12/25～1/3",
+    "shop_hours": "",
+    "updated": "2026/12/24"
+   },
+   "mcd": {
+    "name": "マクドナルド 下麻生店",
+    "m": 1554,
+    "walk": 24,
+    "lat": 35.5759121,
+    "lng": 139.5092184
+   },
+   "station": "柿生",
+   "commute": 28,
+   "transfers": 1,
+   "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "柿生",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
    "id": "C010088740000010801234400001",
    "url": "https://www.chintai.net/detail/bk/C010088740000010801234400001/",
    "name": "楪",
@@ -10120,7 +10346,7 @@
    "img": "https://thumbnail.chintai.net/0000000590000000002812100001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/12/10/000000000281210/011/0000000002812100001_20261218153050160.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/12/10/000000000281210/011/0000000002812100001_20261224215515041.JPG",
      "cap": ""
     }
    ],
@@ -10959,6 +11185,119 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010086970000005090158380001",
+   "url": "https://www.chintai.net/detail/bk/C010086970000005090158380001/",
+   "name": "メゾン　リシュ　エスパス",
+   "address": "東京都台東区根岸２丁目",
+   "rent": 112500,
+   "fee": 4600,
+   "total": 117100,
+   "deposit": "なし",
+   "key_money": "1ヶ月",
+   "layout": "1DK",
+   "area": 35.76,
+   "age": 17.0,
+   "floors": 4,
+   "floor": "2階",
+   "first_station": "山手線/日暮里駅",
+   "first_walk": 9.0,
+   "tags": [
+    "追い焚き",
+    "オートロック",
+    "浴室乾燥機"
+   ],
+   "img": "https://thumbnail.chintai.net/C010086970000005090158380001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_509/32/3120569/88748741.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 日暮里店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "日暮里",
+     "minutes": 37,
+     "transfers": 1,
+     "route": "JR山手線（日暮里→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "JR山手線",
+       "from": "日暮里",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "鉄筋コンクリート造",
+    "built": "2009年03月",
+    "move_in": "空予定(2027年01月中旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "角部屋 / 南向き / 全室南向き",
+    "renewal": "",
+    "lat": 35.725378,
+    "lng": 139.774792,
+    "stations": [
+     {
+      "line": "山手線",
+      "station": "日暮里",
+      "walk": 9
+     },
+     {
+      "line": "山手線",
+      "station": "鶯谷",
+      "walk": 7
+     },
+     {
+      "line": "日比谷線",
+      "station": "入谷",
+      "walk": 14
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 日暮里店",
+    "shop_tel": "03-5615-1300",
+    "shop_address": "東京都荒川区東日暮里5-50-11ザオービル1Ｆ",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/24"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 409,
+    "walk": 6,
+    "lat": 35.7227282,
+    "lng": 139.7779383
+   },
+   "station": "日暮里",
+   "commute": 37,
+   "transfers": 1,
+   "route": "JR山手線（日暮里→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "JR山手線",
+     "from": "日暮里",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 9,
+   "first_seen": "2026-12-24T04:10+09:00"
+  },
+  {
    "id": "C010088820000010861517010001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861517010001/",
    "name": "カーサアウラ",
@@ -11596,7 +11935,7 @@
    "img": "https://thumbnail.chintai.net/C010094240661720005528780001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01009424/28/78/066172000552878/011/0661720005528780001_20261129001504090.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01009424/28/78/066172000552878/011/0661720005528780001_20261225002029964.JPG",
      "cap": "間取り"
     }
    ],
@@ -16316,8 +16655,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010086970000005090158380001",
-   "url": "https://www.chintai.net/detail/bk/C010086970000005090158380001/",
+   "id": "C010086980000005035822040001",
+   "url": "https://www.chintai.net/detail/bk/C010086980000005035822040001/",
    "name": "メゾン　リシュ　エスパス",
    "address": "東京都台東区根岸２丁目",
    "rent": 118500,
@@ -16337,14 +16676,14 @@
     "オートロック",
     "浴室乾燥機"
    ],
-   "img": "https://thumbnail.chintai.net/C010086970000005090158380001.jpg",
+   "img": "https://thumbnail.chintai.net/C010086980000005035822040001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_509/32/3120569/88748741.jpg",
+     "src": "https://img.chintai.net/evorg/org/116_503/32/38167377/1134219682.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 日暮里店",
+   "shop": "株式会社タウンハウジング東京 秋葉原店",
    "building_rooms": null,
    "via": [
     {
@@ -16395,9 +16734,9 @@
       "walk": 14
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 日暮里店",
-    "shop_tel": "03-5615-1300",
-    "shop_address": "東京都荒川区東日暮里5-50-11ザオービル1Ｆ",
+    "shop_name": "株式会社タウンハウジング東京 秋葉原店",
+    "shop_tel": "03-3258-7171",
+    "shop_address": "東京都千代田区神田岩本町1番地Biz Feel AKIHABARA1階",
     "shop_closed": "水曜日",
     "shop_hours": "",
     "updated": "2026/12/24"
@@ -16426,7 +16765,114 @@
     }
    ],
    "walk": 9,
-   "first_seen": "2026-12-24T04:10+09:00"
+   "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
+   "id": "C010094240661720005582450001",
+   "url": "https://www.chintai.net/detail/bk/C010094240661720005582450001/",
+   "name": "山手線 鶯谷 4階建 築17年",
+   "address": "東京都台東区根岸２丁目",
+   "rent": 118500,
+   "fee": 4600,
+   "total": 123100,
+   "deposit": "なし",
+   "key_money": "2ヶ月",
+   "layout": "1DK",
+   "area": 35.76,
+   "age": 17.0,
+   "floors": 4,
+   "floor": "2階",
+   "first_station": "山手線/鶯谷駅",
+   "first_walk": 7.0,
+   "tags": [
+    "防犯キー",
+    "追い焚き",
+    "家賃保証会社利用必須"
+   ],
+   "img": "https://thumbnail.chintai.net/C010094240661720005582450001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01009424/82/45/066172000558245/011/0661720005582450001_20261225002356375.JPG",
+     "cap": "間取り"
+    }
+   ],
+   "shop": "株式会社ＶＥＲＵＳ 上野店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "日暮里",
+     "minutes": 37,
+     "transfers": 1,
+     "route": "JR山手線（日暮里→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "JR山手線",
+       "from": "日暮里",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 7
+    }
+   ],
+   "detail": {
+    "direction": "--",
+    "structure": "鉄筋コンクリート造",
+    "built": "2009年03月",
+    "move_in": "空予定(2027年01月中旬)",
+    "foreigner": "?",
+    "conditions": "家賃保証会社利用必須",
+    "position": "",
+    "renewal": "",
+    "lat": null,
+    "lng": null,
+    "stations": [
+     {
+      "line": "山手線",
+      "station": "鶯谷",
+      "walk": 7
+     },
+     {
+      "line": "京浜東北線・根岸線",
+      "station": "日暮里",
+      "walk": 7
+     },
+     {
+      "line": "都営日暮里・舎人ライナー",
+      "station": "日暮里",
+      "walk": 7
+     }
+    ],
+    "shop_name": "株式会社ＶＥＲＵＳ 上野店",
+    "shop_tel": "03-5826-8048",
+    "shop_address": "東京都台東区上野２－１３－２　パークサイドビル７階",
+    "shop_closed": "毎週水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": null,
+   "station": "日暮里",
+   "commute": 37,
+   "transfers": 1,
+   "route": "JR山手線（日暮里→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "JR山手線",
+     "from": "日暮里",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 7,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "C010089700000012142694330001",
@@ -18448,6 +18894,124 @@
    ],
    "walk": 8,
    "first_seen": "2026-12-23T19:19+09:00"
+  },
+  {
+   "id": "C010087020000005072100660001",
+   "url": "https://www.chintai.net/detail/bk/C010087020000005072100660001/",
+   "name": "ベルソレイユ",
+   "address": "東京都北区浮間３丁目",
+   "rent": 121000,
+   "fee": 4000,
+   "total": 125000,
+   "deposit": "1ヶ月",
+   "key_money": "2ヶ月",
+   "layout": "1LDK",
+   "area": 38.07,
+   "age": 8.0,
+   "floors": 3,
+   "floor": "1階",
+   "first_station": "埼京線・川越線/北赤羽駅",
+   "first_walk": 4.0,
+   "tags": [
+    "追い焚き",
+    "オートロック",
+    "インターネット月額利用料無料"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_507/32/38188418/1134861786.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_507/32/38188418/1134861786.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 赤羽店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "北赤羽",
+     "minutes": 33,
+     "transfers": 1,
+     "route": "JR埼京線（北赤羽→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "JR埼京線",
+       "from": "北赤羽",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 4
+    }
+   ],
+   "detail": {
+    "direction": "東",
+    "structure": "鉄骨造",
+    "built": "2018年06月",
+    "move_in": "応相談 ※詳細はお問い合わせください",
+    "foreigner": "?",
+    "conditions": "保証人不要",
+    "position": "角部屋",
+    "renewal": "1ヶ月",
+    "lat": 35.788673,
+    "lng": 139.701473,
+    "stations": [
+     {
+      "line": "埼京線・川越線",
+      "station": "北赤羽",
+      "walk": 4
+     },
+     {
+      "line": "埼京線・川越線",
+      "station": "浮間舟渡",
+      "walk": 13
+     },
+     {
+      "line": "都営三田線",
+      "station": "志村坂上",
+      "walk": 25
+     },
+     {
+      "line": "都営三田線",
+      "station": "志村三丁目",
+      "walk": 30
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 赤羽店",
+    "shop_tel": "03-3903-4433",
+    "shop_address": "東京都北区赤羽2-1-19青柳エンパイヤビル1Ｆ",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 644,
+    "walk": 10,
+    "lat": 35.7861657,
+    "lng": 139.7079045
+   },
+   "station": "北赤羽",
+   "commute": 33,
+   "transfers": 1,
+   "route": "JR埼京線（北赤羽→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "JR埼京線",
+     "from": "北赤羽",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 4,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "C010096740000014671085630001",
@@ -24379,6 +24943,132 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010103350703870005838760001",
+   "url": "https://www.chintai.net/detail/bk/C010103350703870005838760001/",
+   "name": "プラザ・ディア",
+   "address": "神奈川県川崎市宮前区馬絹１丁目",
+   "rent": 124000,
+   "fee": 7000,
+   "total": 131000,
+   "deposit": "2ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "3LDK",
+   "area": 57.5,
+   "age": 26.0,
+   "floors": 5,
+   "floor": "2階",
+   "first_station": "東急田園都市線/宮前平駅",
+   "first_walk": 9.0,
+   "tags": [
+    "エレベーター",
+    "追い焚き",
+    "オートロック"
+   ],
+   "img": "https://thumbnail.chintai.net/C010103350703870005838760001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01010335/38/76/070387000583876/011/0703870005838760001_20261225000508154.JPG",
+     "cap": "間取り"
+    }
+   ],
+   "shop": "武蔵小杉駅前不動産株式会社 溝の口店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "宮崎台",
+     "minutes": 30,
+     "transfers": 1,
+     "route": "東急田園都市線（宮崎台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "宮崎台",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    },
+    {
+     "station": "宮前平",
+     "minutes": 32,
+     "transfers": 1,
+     "route": "東急田園都市線（宮前平→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "宮前平",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "--",
+    "structure": "鉄骨造",
+    "built": "2000年03月",
+    "move_in": "即入居",
+    "foreigner": "?",
+    "conditions": "保証人不要",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": null,
+    "lng": null,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "宮前平",
+      "walk": 9
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "宮崎台",
+      "walk": 10
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "鷺沼",
+      "walk": 20
+     }
+    ],
+    "shop_name": "武蔵小杉駅前不動産株式会社 溝の口店",
+    "shop_tel": "044-282-3342",
+    "shop_address": "神奈川県川崎市高津区溝口２丁目９－１２　マルヒロビル６－３階",
+    "shop_closed": "無（GW、お盆、年末年始）",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": null,
+   "station": "宮崎台",
+   "commute": 30,
+   "transfers": 1,
+   "route": "東急田園都市線（宮崎台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "宮崎台",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 10,
+   "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
    "id": "C010088700000010731344770001",
    "url": "https://www.chintai.net/detail/bk/C010088700000010731344770001/",
    "name": "プラザ・ディア",
@@ -26415,6 +27105,119 @@
    "first_seen": "2026-12-19T14:25+09:00"
   },
   {
+   "id": "C010088420000010590849560001",
+   "url": "https://www.chintai.net/detail/bk/C010088420000010590849560001/",
+   "name": "luana二子",
+   "address": "神奈川県川崎市高津区二子１丁目",
+   "rent": 130000,
+   "fee": 4000,
+   "total": 134000,
+   "deposit": "1ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "1LDK",
+   "area": 38.17,
+   "age": 5.0,
+   "floors": 3,
+   "floor": "3階",
+   "first_station": "東急田園都市線/二子新地駅",
+   "first_walk": 8.0,
+   "tags": [
+    "カウンターキッチン",
+    "追い焚き",
+    "オートロック"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_1059/32/38181845/1134657318.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1059/32/38181845/1134657318.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 綱島店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "二子新地",
+     "minutes": 25,
+     "transfers": 1,
+     "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "二子新地",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "軽量鉄骨造",
+    "built": "2021年08月",
+    "move_in": "応相談 ※詳細はお問い合わせください",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要",
+    "position": "最上階 / 南向き",
+    "renewal": "1ヶ月",
+    "lat": 35.609135,
+    "lng": 139.618655,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "二子新地",
+      "walk": 8
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "高津",
+      "walk": 12
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "二子玉川",
+      "walk": 14
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 綱島店",
+    "shop_tel": "045-540-6377",
+    "shop_address": "神奈川県横浜市港北区綱島西１丁目1番地32号 シックスセンス3F",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド 高津駅前店",
+    "m": 693,
+    "walk": 11,
+    "lat": 35.6031764,
+    "lng": 139.6164015
+   },
+   "station": "二子新地",
+   "commute": 25,
+   "transfers": 1,
+   "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "二子新地",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
    "id": "C010087020000005071833030001",
    "url": "https://www.chintai.net/detail/bk/C010087020000005071833030001/",
    "name": "マーレ十条",
@@ -27540,119 +28343,6 @@
    "first_seen": "2026-12-19T07:11+09:00"
   },
   {
-   "id": "C010090870000004532102920001",
-   "url": "https://www.chintai.net/detail/bk/C010090870000004532102920001/",
-   "name": "ＱＵＡＲＴＩＥＲ　ＬＡＴＩＮ　ＳＡＮＧＥＮＣＨＡＹＡ",
-   "address": "東京都世田谷区若林１丁目",
-   "rent": 129000,
-   "fee": 6000,
-   "total": 135000,
-   "deposit": "1ヶ月",
-   "key_money": "1ヶ月",
-   "layout": "1LDK",
-   "area": 35.0,
-   "age": 16.0,
-   "floors": 3,
-   "floor": "--",
-   "first_station": "東急田園都市線/三軒茶屋駅",
-   "first_walk": 6.0,
-   "tags": [
-    "ロフト付き",
-    "防犯キー",
-    "追い焚き"
-   ],
-   "img": "https://thumbnail.chintai.net/C010090870000004532102920001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_453/32/37619528/1116373917.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング東京 渋谷道玄坂店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "三軒茶屋",
-     "minutes": 17,
-     "transfers": 1,
-     "route": "東急田園都市線（三軒茶屋→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "三軒茶屋",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 6
-    }
-   ],
-   "detail": {
-    "direction": "北",
-    "structure": "木造",
-    "built": "2010年12月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / ルームシェア可",
-    "position": "角部屋 / 2面採光",
-    "renewal": "1ヶ月",
-    "lat": 35.644036,
-    "lng": 139.665079,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "三軒茶屋",
-      "walk": 6
-     },
-     {
-      "line": "東急世田谷線",
-      "station": "三軒茶屋",
-      "walk": 6
-     },
-     {
-      "line": "東急世田谷線",
-      "station": "西太子堂",
-      "walk": 3
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング東京 渋谷道玄坂店",
-    "shop_tel": "03-5456-9988",
-    "shop_address": "東京都渋谷区道玄坂２丁目 6-14 ホマレヤビル8階",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/11"
-   },
-   "mcd": {
-    "name": "マクドナルド 三軒茶屋店",
-    "m": 497,
-    "walk": 8,
-    "lat": 35.6437657,
-    "lng": 139.670564
-   },
-   "station": "三軒茶屋",
-   "commute": 17,
-   "transfers": 1,
-   "route": "東急田園都市線（三軒茶屋→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "三軒茶屋",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 6,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "0000006550000000008078150006",
    "url": "https://www.chintai.net/detail/bk/0000006550000000008078150006/",
    "name": "JULIARE",
@@ -28702,148 +29392,6 @@
    "first_seen": "2026-12-16T22:43+09:00"
   },
   {
-   "id": "C010086990000005115500480001",
-   "url": "https://www.chintai.net/detail/bk/C010086990000005115500480001/",
-   "name": "メゾン・ド・ヴィレ日本橋中洲",
-   "address": "東京都中央区日本橋中洲",
-   "rent": 125000,
-   "fee": 10000,
-   "total": 135000,
-   "deposit": "1ヶ月",
-   "key_money": "1ヶ月",
-   "layout": "1K",
-   "area": 40.48,
-   "age": 24.0,
-   "floors": 12,
-   "floor": "2階",
-   "first_station": "半蔵門線/水天宮前駅",
-   "first_walk": 5.0,
-   "tags": [
-    "24時間ゴミ出し可能",
-    "エレベーター",
-    "防犯カメラ"
-   ],
-   "img": "https://thumbnail.chintai.net/C010086990000005115500480001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_511/32/38021313/1129810241.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング東京 芝公園店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "水天宮前",
-     "minutes": 32,
-     "transfers": 1,
-     "route": "半蔵門線（水天宮前→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "半蔵門線",
-       "from": "水天宮前",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 5
-    },
-    {
-     "station": "浜町",
-     "minutes": 34,
-     "transfers": 1,
-     "route": "都営新宿線（浜町→新宿） ⇒ 京王線（新宿→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "都営新宿線",
-       "from": "浜町",
-       "to": "新宿"
-      },
-      {
-       "line": "京王線",
-       "from": "新宿",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "北西",
-    "structure": "鉄骨鉄筋コンクリート造",
-    "built": "2002年02月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 独身可",
-    "position": "角部屋",
-    "renewal": "1ヶ月",
-    "lat": 35.682892,
-    "lng": 139.789811,
-    "stations": [
-     {
-      "line": "半蔵門線",
-      "station": "水天宮前",
-      "walk": 5
-     },
-     {
-      "line": "都営新宿線",
-      "station": "浜町",
-      "walk": 9
-     },
-     {
-      "line": "日比谷線",
-      "station": "人形町",
-      "walk": 12
-     },
-     {
-      "line": "都営浅草線",
-      "station": "人形町",
-      "walk": 13
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング東京 芝公園店",
-    "shop_tel": "03-5765-2177",
-    "shop_address": "東京都港区芝３－５－７カレッタ芝１階",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/16"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 222,
-    "walk": 3,
-    "lat": 35.6819618,
-    "lng": 139.7876314
-   },
-   "station": "水天宮前",
-   "commute": 32,
-   "transfers": 1,
-   "route": "半蔵門線（水天宮前→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "半蔵門線",
-     "from": "水天宮前",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 5,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010078460000000001026960008",
    "url": "https://www.chintai.net/detail/bk/C010078460000000001026960008/",
    "name": "半蔵門線 水天宮前 12階建 築24年",
@@ -28973,6 +29521,143 @@
    ],
    "walk": 5,
    "first_seen": "2026-12-23T19:19+09:00"
+  },
+  {
+   "id": "C010086980000005035822820001",
+   "url": "https://www.chintai.net/detail/bk/C010086980000005035822820001/",
+   "name": "メゾン・ド・ヴィレ日本橋中洲",
+   "address": "東京都中央区日本橋中洲",
+   "rent": 125000,
+   "fee": 10000,
+   "total": 135000,
+   "deposit": "1ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "1K",
+   "area": 40.48,
+   "age": 24.0,
+   "floors": 12,
+   "floor": "2階",
+   "first_station": "半蔵門線/水天宮前駅",
+   "first_walk": 5.0,
+   "tags": [
+    "24時間ゴミ出し可能",
+    "エレベーター",
+    "防犯カメラ"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_503/32/38187791/1134841679.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_503/32/38187791/1134841679.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 秋葉原店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "水天宮前",
+     "minutes": 32,
+     "transfers": 1,
+     "route": "半蔵門線（水天宮前→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "半蔵門線",
+       "from": "水天宮前",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 5
+    },
+    {
+     "station": "浜町",
+     "minutes": 34,
+     "transfers": 1,
+     "route": "都営新宿線（浜町→新宿） ⇒ 京王線（新宿→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "都営新宿線",
+       "from": "浜町",
+       "to": "新宿"
+      },
+      {
+       "line": "京王線",
+       "from": "新宿",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    }
+   ],
+   "detail": {
+    "direction": "北西",
+    "structure": "鉄骨鉄筋コンクリート造",
+    "built": "2002年03月",
+    "move_in": "即入居",
+    "foreigner": "?",
+    "conditions": "保証人不要 / 独身可",
+    "position": "角部屋",
+    "renewal": "1.1ヶ月",
+    "lat": 35.682849,
+    "lng": 139.789766,
+    "stations": [
+     {
+      "line": "半蔵門線",
+      "station": "水天宮前",
+      "walk": 5
+     },
+     {
+      "line": "都営新宿線",
+      "station": "浜町",
+      "walk": 10
+     },
+     {
+      "line": "都営浅草線",
+      "station": "人形町",
+      "walk": 11
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 秋葉原店",
+    "shop_tel": "03-3258-7171",
+    "shop_address": "東京都千代田区神田岩本町1番地Biz Feel AKIHABARA1階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 217,
+    "walk": 3,
+    "lat": 35.6819618,
+    "lng": 139.7876314
+   },
+   "station": "水天宮前",
+   "commute": 32,
+   "transfers": 1,
+   "route": "半蔵門線（水天宮前→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "半蔵門線",
+     "from": "水天宮前",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 5,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "C010091330000010751103530001",
@@ -30722,6 +31407,138 @@
    ],
    "walk": 5,
    "first_seen": "2026-12-19T07:11+09:00"
+  },
+  {
+   "id": "C010088420000010590849500001",
+   "url": "https://www.chintai.net/detail/bk/C010088420000010590849500001/",
+   "name": "溝口レジデンス",
+   "address": "神奈川県川崎市高津区溝口１丁目",
+   "rent": 129000,
+   "fee": 7000,
+   "total": 136000,
+   "deposit": "なし",
+   "key_money": "3ヶ月",
+   "layout": "1K",
+   "area": 39.65,
+   "age": 12.0,
+   "floors": 12,
+   "floor": "10階",
+   "first_station": "東急田園都市線/溝の口駅",
+   "first_walk": 4.0,
+   "tags": [
+    "エレベーター",
+    "防犯カメラ",
+    "宅配ボックス"
+   ],
+   "img": "https://img.chintai.net/evorg/org/116_1059/32/38178818/1134556780.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1059/32/38178818/1134556780.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 綱島店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "溝の口",
+     "minutes": 26,
+     "transfers": 1,
+     "route": "東急田園都市線（溝の口→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "溝の口",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 4
+    },
+    {
+     "station": "高津",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "東急田園都市線（高津→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "高津",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 7
+    }
+   ],
+   "detail": {
+    "direction": "北",
+    "structure": "鉄筋コンクリート造",
+    "built": "2014年03月",
+    "move_in": "空予定(2027年01月下旬)",
+    "foreigner": "ok",
+    "conditions": "保証人不要 / 外国人可 / 独身可",
+    "position": "高層階",
+    "renewal": "1ヶ月",
+    "lat": 35.599478,
+    "lng": 139.614261,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "溝の口",
+      "walk": 4
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "高津",
+      "walk": 7
+     },
+     {
+      "line": "南武線",
+      "station": "武蔵溝ノ口",
+      "walk": 4
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 綱島店",
+    "shop_tel": "045-540-6377",
+    "shop_address": "神奈川県横浜市港北区綱島西１丁目1番地32号 シックスセンス3F",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド 溝の口イトーヨーカドー店",
+    "m": 117,
+    "walk": 2,
+    "lat": 35.5992121,
+    "lng": 139.6155084
+   },
+   "station": "溝の口",
+   "commute": 26,
+   "transfers": 1,
+   "route": "東急田園都市線（溝の口→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "溝の口",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 4,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "C010087020000005072099230001",
@@ -33018,8 +33835,8 @@
    "first_seen": "2026-12-21T04:29+09:00"
   },
   {
-   "id": "C010086480000002521015330001",
-   "url": "https://www.chintai.net/detail/bk/C010086480000002521015330001/",
+   "id": "C010088770000010841715850001",
+   "url": "https://www.chintai.net/detail/bk/C010088770000010841715850001/",
    "name": "アルカンシエル2",
    "address": "神奈川県川崎市高津区下作延３丁目",
    "rent": 130000,
@@ -33039,14 +33856,14 @@
     "防犯キー",
     "ペット相談可"
    ],
-   "img": "https://thumbnail.chintai.net/C010086480000002521015330001.jpg",
+   "img": "https://thumbnail.chintai.net/C010088770000010841715850001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/orgw/116_252/32/37966109/1127997439.jpg",
+     "src": "https://img.chintai.net/evorg/orgw/116_1084/32/37974310/1128237434.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング神奈川 大倉山店",
+   "shop": "株式会社タウンハウジング神奈川 登戸店",
    "building_rooms": null,
    "via": [
     {
@@ -33097,12 +33914,12 @@
       "walk": 19
      }
     ],
-    "shop_name": "株式会社タウンハウジング神奈川 大倉山店",
-    "shop_tel": "045-533-1720",
-    "shop_address": "神奈川県横浜市港北区大倉山１丁目１３－１６ 第一ビル 1-Ｂ",
-    "shop_closed": "",
+    "shop_name": "株式会社タウンハウジング神奈川 登戸店",
+    "shop_tel": "044-911-3158",
+    "shop_address": "神奈川県川崎市多摩区登戸3414-10",
+    "shop_closed": "水曜日",
     "shop_hours": "",
-    "updated": "2026/12/12"
+    "updated": "2026/12/23"
    },
    "mcd": {
     "name": "マクドナルド 246梶ヶ谷店",
@@ -33128,7 +33945,144 @@
     }
    ],
    "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
+   "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
+   "id": "C010090970000004591293380001",
+   "url": "https://www.chintai.net/detail/bk/C010090970000004591293380001/",
+   "name": "グランド・ガーラ笹塚",
+   "address": "東京都渋谷区笹塚２丁目",
+   "rent": 127000,
+   "fee": 13000,
+   "total": 140000,
+   "deposit": "1ヶ月",
+   "key_money": "2ヶ月",
+   "layout": "2K",
+   "area": 40.7,
+   "age": 27.0,
+   "floors": 15,
+   "floor": "6階",
+   "first_station": "京王線・京王新線/笹塚駅",
+   "first_walk": 6.0,
+   "tags": [
+    "耐震構造",
+    "分譲賃貸",
+    "エレベーター"
+   ],
+   "img": "https://thumbnail.chintai.net/C010090970000004591293380001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_459/32/34304478/1018295516.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 明大前店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "笹塚",
+     "minutes": 14,
+     "transfers": 1,
+     "route": "京王線（笹塚→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "笹塚",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 6
+    },
+    {
+     "station": "代田橋",
+     "minutes": 13,
+     "transfers": 1,
+     "route": "京王線（代田橋→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "代田橋",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "南東",
+    "structure": "鉄骨鉄筋コンクリート造",
+    "built": "1999年03月",
+    "move_in": "空予定(2027年01月下旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / ルームシェア可 / 保証人不要",
+    "position": "角部屋",
+    "renewal": "1ヶ月",
+    "lat": 35.673476,
+    "lng": 139.663031,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "笹塚",
+      "walk": 6
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "代田橋",
+      "walk": 9
+     },
+     {
+      "line": "丸ノ内線",
+      "station": "方南町",
+      "walk": 20
+     },
+     {
+      "line": "京王井の頭線",
+      "station": "新代田",
+      "walk": 18
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 明大前店",
+    "shop_tel": "03-3322-8331",
+    "shop_address": "東京都世田谷区松原２丁目 45-2 レインボー591 1F",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/25"
+   },
+   "mcd": {
+    "name": "マクドナルド 方南町店",
+    "m": 1217,
+    "walk": 19,
+    "lat": 35.6837713,
+    "lng": 139.6584579
+   },
+   "station": "笹塚",
+   "commute": 14,
+   "transfers": 1,
+   "route": "京王線（笹塚→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "笹塚",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 6,
+   "first_seen": "2026-12-25T03:56+09:00"
   },
   {
    "id": "0000000140000000002063360001",
