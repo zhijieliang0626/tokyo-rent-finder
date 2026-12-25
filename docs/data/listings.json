@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:30+09:00",
+ "updated": "2026-12-25T19:46+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 289,
+ "count": 287,
  "mcd_ready": true,
  "listings": [
   {
@@ -1951,109 +1951,6 @@
    ],
    "walk": 10,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000005370000000009170950005",
-   "url": "https://www.chintai.net/detail/bk/0000005370000000009170950005/",
-   "name": "FORZA 柿生",
-   "address": "神奈川県川崎市麻生区上麻生",
-   "rent": 92000,
-   "fee": 5000,
-   "total": 97000,
-   "deposit": "9.2万",
-   "key_money": "18.4万",
-   "layout": "1LDK",
-   "area": 44.0,
-   "age": 12.0,
-   "floors": 3,
-   "floor": "1階",
-   "first_station": "小田急小田原線/柿生駅",
-   "first_walk": 2.0,
-   "tags": [
-    "追い焚き",
-    "家賃保証会社利用必須",
-    "オートロック"
-   ],
-   "img": "https://thumbnail.chintai.net/0000005370000000009170950005.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/70/95/000000000917095/011/0000000009170950005_20261224095356989.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 登戸店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "柿生",
-     "minutes": 28,
-     "transfers": 1,
-     "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "柿生",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 2
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "鉄骨造",
-    "built": "2014年04月",
-    "move_in": "空予定(2027年01月上旬)",
-    "foreigner": "ok",
-    "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / シニア相談可 / 子供可 / 独身可",
-    "position": "南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.590225,
-    "lng": 139.497017,
-    "stations": [
-     {
-      "line": "小田急小田原線",
-      "station": "柿生",
-      "walk": 2
-     }
-    ],
-    "shop_name": "株式会社エイブル 登戸店",
-    "shop_tel": "044-933-6483",
-    "shop_address": "神奈川県川崎市多摩区登戸3418 関山ビル1F",
-    "shop_closed": "年末年始12/25～1/3",
-    "shop_hours": "",
-    "updated": "2026/12/19"
-   },
-   "mcd": {
-    "name": "マクドナルド 小田急新百合ヶ丘店",
-    "m": 1757,
-    "walk": 27,
-    "lat": 35.6034384,
-    "lng": 139.5076829
-   },
-   "station": "柿生",
-   "commute": 28,
-   "transfers": 1,
-   "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "柿生",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 2,
-   "first_seen": "2026-12-19T14:25+09:00"
   },
   {
    "id": "0000005370000000009170950003",
@@ -5158,7 +5055,7 @@
    "img": "https://thumbnail.chintai.net/0000000840000000008836970001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/awsorg/bk/1000/36/97/000000000883697/011/0000000008836970001_20261224122610463.JPG",
+     "src": "https://img.chintai.net/awsorg/bk/1000/36/97/000000000883697/011/0000000008836970001_20261225162556861.JPG",
      "cap": ""
     }
    ],
@@ -21948,114 +21845,6 @@
    ],
    "walk": 9,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "0000000900000000009157380001",
-   "url": "https://www.chintai.net/detail/bk/0000000900000000009157380001/",
-   "name": "ティーズハウス",
-   "address": "東京都世田谷区船橋３丁目",
-   "rent": 130000,
-   "fee": 0,
-   "total": 130000,
-   "deposit": "6.5万",
-   "key_money": "19.5万",
-   "layout": "1LDK",
-   "area": 35.25,
-   "age": 16.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "小田急小田原線/千歳船橋駅",
-   "first_walk": 9.0,
-   "tags": [
-    "床暖房",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://img.chintai.net/awsorg/bk/1000/57/38/000000000915738/011/0000000009157380001_20261225100811432.JPG?fit=inside|480px:360px",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/1000/57/38/000000000915738/011/0000000009157380001_20261225100811432.JPG",
-     "cap": ""
-    }
-   ],
-   "shop": "株式会社エイブル 経堂店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "千歳船橋",
-     "minutes": 14,
-     "transfers": 1,
-     "route": "小田急小田原線（千歳船橋→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-     "legs": [
-      {
-       "line": "小田急小田原線",
-       "from": "千歳船橋",
-       "to": "下北沢"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "下北沢",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "木造",
-    "built": "2010年07月",
-    "move_in": "空予定(2027年01月中旬)",
-    "foreigner": "ok",
-    "conditions": "保証人不要 / 家賃保証会社利用必須 / 外国人可 / シニア相談可 / 子供可 / 独身可",
-    "position": "角部屋 / 南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.652485,
-    "lng": 139.622702,
-    "stations": [
-     {
-      "line": "小田急小田原線",
-      "station": "千歳船橋",
-      "walk": 9
-     },
-     {
-      "line": "小田急小田原線",
-      "station": "経堂",
-      "walk": 25
-     }
-    ],
-    "shop_name": "株式会社エイブル 経堂店",
-    "shop_tel": "03-5450-1651",
-    "shop_address": "東京都世田谷区経堂1-11-9 マークビル1F",
-    "shop_closed": "年末年始12/25～1/3",
-    "shop_hours": "",
-    "updated": "2026/12/25"
-   },
-   "mcd": {
-    "name": "マクドナルド 千歳船橋駅前店",
-    "m": 554,
-    "walk": 9,
-    "lat": 35.6475312,
-    "lng": 139.6233384
-   },
-   "station": "千歳船橋",
-   "commute": 14,
-   "transfers": 1,
-   "route": "小田急小田原線（千歳船橋→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
-   "legs": [
-    {
-     "line": "小田急小田原線",
-     "from": "千歳船橋",
-     "to": "下北沢"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "下北沢",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-25T10:30+09:00"
   },
   {
    "id": "C010089100000011021627770001",
