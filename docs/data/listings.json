@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:49+09:00",
+ "updated": "2026-12-27T07:02+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 286,
+ "count": 289,
  "mcd_ready": true,
  "listings": [
   {
@@ -1507,6 +1507,119 @@
    "first_seen": "2026-12-26T10:22+09:00"
   },
   {
+   "id": "C010088770000010841153120001",
+   "url": "https://www.chintai.net/detail/bk/C010088770000010841153120001/",
+   "name": "リブリ・ＭｏｎＴａｎａII",
+   "address": "神奈川県川崎市麻生区片平３丁目",
+   "rent": 91000,
+   "fee": 4000,
+   "total": 95000,
+   "deposit": "なし",
+   "key_money": "1ヶ月",
+   "layout": "1LDK",
+   "area": 40.99,
+   "age": 12.0,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "小田急小田原線/柿生駅",
+   "first_walk": 8.0,
+   "tags": [
+    "カウンターキッチン",
+    "追い焚き",
+    "宅配ボックス"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088770000010841153120001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1084/32/19986522/581464768.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 登戸店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "柿生",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "柿生",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "木造",
+    "built": "2014年02月",
+    "move_in": "空予定(2027年02月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "上階無し / 南向き / 南面リビング",
+    "renewal": "",
+    "lat": 35.591433,
+    "lng": 139.492614,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "柿生",
+      "walk": 8
+     },
+     {
+      "line": "小田急多摩線",
+      "station": "五月台",
+      "walk": 15
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "新百合ヶ丘",
+      "walk": 30
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 登戸店",
+    "shop_tel": "044-911-3158",
+    "shop_address": "神奈川県川崎市多摩区登戸3414-10",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド 小田急新百合ヶ丘店",
+    "m": 1907,
+    "walk": 30,
+    "lat": 35.6034384,
+    "lng": 139.5076829
+   },
+   "station": "柿生",
+   "commute": 28,
+   "transfers": 1,
+   "route": "小田急小田原線（柿生→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "柿生",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-27T07:02+09:00"
+  },
+  {
    "id": "C010094240661720005485410001",
    "url": "https://www.chintai.net/detail/bk/C010094240661720005485410001/",
    "name": "有楽町線 要町 2階建 築20年",
@@ -2669,6 +2782,119 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010088760000010830818300001",
+   "url": "https://www.chintai.net/detail/bk/C010088760000010830818300001/",
+   "name": "エレガンツァ青葉台",
+   "address": "神奈川県横浜市青葉区つつじが丘",
+   "rent": 95000,
+   "fee": 4100,
+   "total": 99100,
+   "deposit": "なし",
+   "key_money": "2ヶ月",
+   "layout": "1LDK",
+   "area": 36.95,
+   "age": 14.0,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "東急田園都市線/青葉台駅",
+   "first_walk": 8.0,
+   "tags": [
+    "バイク置き場あり",
+    "追い焚き",
+    "浴室乾燥機"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088760000010830818300001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1083/32/35841754/1060570144.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 青葉台店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "青葉台",
+     "minutes": 38,
+     "transfers": 1,
+     "route": "東急田園都市線（青葉台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "青葉台",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南東",
+    "structure": "木造",
+    "built": "2012年11月",
+    "move_in": "空予定(2027年02月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要",
+    "position": "角部屋",
+    "renewal": "",
+    "lat": 35.539594,
+    "lng": 139.519853,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "青葉台",
+      "walk": 8
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "藤が丘",
+      "walk": 15
+     },
+     {
+      "line": "横浜線",
+      "station": "十日市場",
+      "walk": 23
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 青葉台店",
+    "shop_tel": "045-983-2260",
+    "shop_address": "神奈川県横浜市青葉区青葉台２丁目6-13青葉台Ｔ・Ｋビル２階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 499,
+    "walk": 8,
+    "lat": 35.5429247,
+    "lng": 139.5161576
+   },
+   "station": "青葉台",
+   "commute": 38,
+   "transfers": 1,
+   "route": "東急田園都市線（青葉台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "青葉台",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-27T07:02+09:00"
+  },
+  {
    "id": "C010088820000010861185130001",
    "url": "https://www.chintai.net/detail/bk/C010088820000010861185130001/",
    "name": "サングリーンA",
@@ -2785,143 +3011,6 @@
    ],
    "walk": 10,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010104040000017630864420001",
-   "url": "https://www.chintai.net/detail/bk/C010104040000017630864420001/",
-   "name": "フェリーチェ",
-   "address": "東京都杉並区下高井戸１丁目",
-   "rent": 97000,
-   "fee": 3500,
-   "total": 100500,
-   "deposit": "なし",
-   "key_money": "2ヶ月",
-   "layout": "1R",
-   "area": 35.62,
-   "age": 12.0,
-   "floors": 2,
-   "floor": "2階",
-   "first_station": "京王線・京王新線/桜上水駅",
-   "first_walk": 4.0,
-   "tags": [
-    "追い焚き",
-    "インターネット月額利用料無料",
-    "浴室乾燥機"
-   ],
-   "img": "https://thumbnail.chintai.net/C010104040000017630864420001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_1763/32/37765536/1121420145.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング東京 下北沢店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "桜上水",
-     "minutes": 14,
-     "transfers": 1,
-     "route": "京王線（桜上水→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "桜上水",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 4
-    },
-    {
-     "station": "下高井戸",
-     "minutes": 13,
-     "transfers": 1,
-     "route": "京王線（下高井戸→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-     "legs": [
-      {
-       "line": "京王線",
-       "from": "下高井戸",
-       "to": "明大前"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "明大前",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "木造",
-    "built": "2014年01月",
-    "move_in": "空予定(2026年12月中旬)",
-    "foreigner": "?",
-    "conditions": "保証人不要",
-    "position": "最上階",
-    "renewal": "",
-    "lat": 35.66809,
-    "lng": 139.634333,
-    "stations": [
-     {
-      "line": "京王線・京王新線",
-      "station": "桜上水",
-      "walk": 4
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "下高井戸",
-      "walk": 9
-     },
-     {
-      "line": "京王線・京王新線",
-      "station": "上北沢",
-      "walk": 14
-     },
-     {
-      "line": "東急世田谷線",
-      "station": "松原",
-      "walk": 18
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング東京 下北沢店",
-    "shop_tel": "03-3421-6106",
-    "shop_address": "東京都世田谷区代沢２丁目29-6  Gran Duo下北沢１F",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/15"
-   },
-   "mcd": {
-    "name": "マクドナルド 20号桜上水店",
-    "m": 117,
-    "walk": 2,
-    "lat": 35.6687849,
-    "lng": 139.6353011
-   },
-   "station": "桜上水",
-   "commute": 14,
-   "transfers": 1,
-   "route": "京王線（桜上水→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
-   "legs": [
-    {
-     "line": "京王線",
-     "from": "桜上水",
-     "to": "明大前"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "明大前",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 4,
-   "first_seen": "2026-12-16T22:43+09:00"
   },
   {
    "id": "C010086460000002501161210001",
@@ -11565,6 +11654,119 @@
    "first_seen": "2026-12-20T04:15+09:00"
   },
   {
+   "id": "C010088770000010841721180001",
+   "url": "https://www.chintai.net/detail/bk/C010088770000010841721180001/",
+   "name": "アスピリアオトワ",
+   "address": "東京都狛江市岩戸南２丁目",
+   "rent": 117000,
+   "fee": 3000,
+   "total": 120000,
+   "deposit": "なし",
+   "key_money": "1ヶ月",
+   "layout": "1LDK",
+   "area": 42.68,
+   "age": 14.0,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "小田急小田原線/喜多見駅",
+   "first_walk": 9.0,
+   "tags": [
+    "追い焚き",
+    "宅配ボックス",
+    "浴室乾燥機"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088770000010841721180001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1084/32/38242245/1136383189.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 登戸店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "喜多見",
+     "minutes": 17,
+     "transfers": 1,
+     "route": "小田急小田原線（喜多見→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "喜多見",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 9
+    }
+   ],
+   "detail": {
+    "direction": "西",
+    "structure": "木造",
+    "built": "2012年08月",
+    "move_in": "空予定(2027年03月中旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要",
+    "position": "角部屋 / 最上階 / 上階無し / 2面採光",
+    "renewal": "146,300円",
+    "lat": 35.632583,
+    "lng": 139.588875,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "喜多見",
+      "walk": 9
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "狛江",
+      "walk": 15
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "成城学園前",
+      "walk": 17
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 登戸店",
+    "shop_tel": "044-911-3158",
+    "shop_address": "神奈川県川崎市多摩区登戸3414-10",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド 喜多見マルシェ店",
+    "m": 476,
+    "walk": 7,
+    "lat": 35.6367788,
+    "lng": 139.5878418
+   },
+   "station": "喜多見",
+   "commute": 17,
+   "transfers": 1,
+   "route": "小田急小田原線（喜多見→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "喜多見",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 9,
+   "first_seen": "2026-12-27T07:02+09:00"
+  },
+  {
    "id": "C010088770000010841660240001",
    "url": "https://www.chintai.net/detail/bk/C010088770000010841660240001/",
    "name": "ハウス・エプタ",
@@ -16420,6 +16622,119 @@
    ],
    "walk": 9,
    "first_seen": "2026-12-16T22:57+09:00"
+  },
+  {
+   "id": "C010088770000010841375640001",
+   "url": "https://www.chintai.net/detail/bk/C010088770000010841375640001/",
+   "name": "CLARUS　1st",
+   "address": "東京都世田谷区喜多見９丁目",
+   "rent": 120000,
+   "fee": 4000,
+   "total": 124000,
+   "deposit": "1ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "1LDK",
+   "area": 40.04,
+   "age": 1.0,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "小田急小田原線/喜多見駅",
+   "first_walk": 2.0,
+   "tags": [
+    "メゾネット",
+    "カウンターキッチン",
+    "追い焚き"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088770000010841375640001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/org/116_1084/32/26860156/782793564.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 登戸店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "喜多見",
+     "minutes": 17,
+     "transfers": 1,
+     "route": "小田急小田原線（喜多見→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+     "legs": [
+      {
+       "line": "小田急小田原線",
+       "from": "喜多見",
+       "to": "下北沢"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "下北沢",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 2
+    }
+   ],
+   "detail": {
+    "direction": "南西",
+    "structure": "木造",
+    "built": "2025年01月",
+    "move_in": "空予定(2027年02月下旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.63822,
+    "lng": 139.588466,
+    "stations": [
+     {
+      "line": "小田急小田原線",
+      "station": "喜多見",
+      "walk": 2
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "成城学園前",
+      "walk": 18
+     },
+     {
+      "line": "小田急小田原線",
+      "station": "狛江",
+      "walk": 18
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 登戸店",
+    "shop_tel": "044-911-3158",
+    "shop_address": "神奈川県川崎市多摩区登戸3414-10",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド 喜多見マルシェ店",
+    "m": 170,
+    "walk": 3,
+    "lat": 35.6367788,
+    "lng": 139.5878418
+   },
+   "station": "喜多見",
+   "commute": 17,
+   "transfers": 1,
+   "route": "小田急小田原線（喜多見→下北沢） ⇒ 京王井の頭線（下北沢→駒場東大前）",
+   "legs": [
+    {
+     "line": "小田急小田原線",
+     "from": "喜多見",
+     "to": "下北沢"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "下北沢",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 2,
+   "first_seen": "2026-12-27T07:02+09:00"
   },
   {
    "id": "C010088770000010841691680001",
