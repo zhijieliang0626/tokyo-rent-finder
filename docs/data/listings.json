@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:22+09:00",
+ "updated": "2026-12-26T19:14+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 286,
+ "count": 285,
  "mcd_ready": true,
  "listings": [
   {
@@ -18943,129 +18943,6 @@
    "first_seen": "2026-12-23T19:19+09:00"
   },
   {
-   "id": "C010078470000000001047940011",
-   "url": "https://www.chintai.net/detail/bk/C010078470000000001047940011/",
-   "name": "ミラベル諏訪",
-   "address": "神奈川県川崎市高津区諏訪３丁目",
-   "rent": 122000,
-   "fee": 4000,
-   "total": 126000,
-   "deposit": "1ヶ月",
-   "key_money": "2ヶ月",
-   "layout": "1LDK",
-   "area": 42.14,
-   "age": 16.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "東急田園都市線/二子新地駅",
-   "first_walk": 9.0,
-   "tags": [
-    "カウンターキッチン",
-    "追い焚き",
-    "家賃保証会社利用必須"
-   ],
-   "img": "https://thumbnail.chintai.net/C010078470000000001047940011.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/awsorg/bk/ot/C01007847/47/94/000000000104794/011/0000000001047940011_20261205170540880.JPG",
-     "cap": "間取図"
-    }
-   ],
-   "shop": "株式会社アットスタイル アットスタイル渋谷店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "二子新地",
-     "minutes": 25,
-     "transfers": 1,
-     "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "二子新地",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "東",
-    "structure": "軽量鉄骨造",
-    "built": "2010年06月",
-    "move_in": "即入居",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 家賃保証会社利用必須",
-    "position": "角部屋 / 角住戸 / 2面採光",
-    "renewal": "",
-    "lat": 35.602156,
-    "lng": 139.624509,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "二子新地",
-      "walk": 9
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "二子玉川",
-      "walk": 20
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "高津",
-      "walk": 11
-     },
-     {
-      "line": "南武線",
-      "station": "武蔵溝ノ口",
-      "walk": 16
-     },
-     {
-      "line": "東急大井町線",
-      "station": "溝の口",
-      "walk": 16
-     }
-    ],
-    "shop_name": "株式会社アットスタイル アットスタイル渋谷店",
-    "shop_tel": "03-5728-8066",
-    "shop_address": "東京都渋谷区桜丘町25－1 ｱﾗｷﾋﾞﾙ7F",
-    "shop_closed": "無休（年末年始を除く）",
-    "shop_hours": "",
-    "updated": "2026/12/16"
-   },
-   "mcd": {
-    "name": "マクドナルド 高津駅前店",
-    "m": 742,
-    "walk": 12,
-    "lat": 35.6031764,
-    "lng": 139.6164015
-   },
-   "station": "二子新地",
-   "commute": 25,
-   "transfers": 1,
-   "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "二子新地",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
    "id": "C010087020000005072064740001",
    "url": "https://www.chintai.net/detail/bk/C010087020000005072064740001/",
    "name": "パークヒルズ",
@@ -21354,8 +21231,8 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
-   "id": "C010088880000010941010520001",
-   "url": "https://www.chintai.net/detail/bk/C010088880000010941010520001/",
+   "id": "C010078470000000001050540003",
+   "url": "https://www.chintai.net/detail/bk/C010078470000000001050540003/",
    "name": "セント・ティアラ",
    "address": "東京都世田谷区駒沢４丁目",
    "rent": 120000,
@@ -21363,7 +21240,7 @@
    "total": 130000,
    "deposit": "なし",
    "key_money": "1ヶ月",
-   "layout": "2K",
+   "layout": "2DK",
    "area": 38.57,
    "age": 25.0,
    "floors": 9,
@@ -21371,18 +21248,18 @@
    "first_station": "東急田園都市線/駒沢大学駅",
    "first_walk": 10.0,
    "tags": [
+    "24時間ゴミ出し可能",
     "エレベーター",
-    "オートロック",
-    "都市ガス"
+    "防犯カメラ"
    ],
-   "img": "https://thumbnail.chintai.net/C010088880000010941010520001.jpg",
+   "img": "https://thumbnail.chintai.net/C010078470000000001050540003.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/org/116_1094/32/38193419/1134992662.jpg",
-     "cap": "間取図(平面図)"
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01007847/50/54/000000000105054/011/0000000001050540003_20261226170540018.JPG",
+     "cap": "間取図"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 経堂店",
+   "shop": "株式会社アットスタイル アットスタイル渋谷店",
    "building_rooms": null,
    "via": [
     {
@@ -21409,12 +21286,12 @@
     "direction": "南",
     "structure": "鉄骨造",
     "built": "2001年02月",
-    "move_in": "応相談 ※詳細はお問い合わせください",
+    "move_in": "応相談 ※相談",
     "foreigner": "?",
-    "conditions": "保証人不要",
-    "position": "南向き",
-    "renewal": "1ヶ月",
-    "lat": 35.630392,
+    "conditions": "二人入居可 / 家賃保証会社利用必須",
+    "position": "南向き / 全室南向き",
+    "renewal": "",
+    "lat": 35.630393,
     "lng": 139.654847,
     "stations": [
      {
@@ -21431,18 +21308,28 @@
       "line": "東急世田谷線",
       "station": "松陰神社前",
       "walk": 26
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "用賀",
+      "walk": 26
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "三軒茶屋",
+      "walk": 26
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 経堂店",
-    "shop_tel": "03-3425-4888",
-    "shop_address": "東京都世田谷区経堂1-24-16",
-    "shop_closed": "",
+    "shop_name": "株式会社アットスタイル アットスタイル渋谷店",
+    "shop_tel": "03-5728-8066",
+    "shop_address": "東京都渋谷区桜丘町25－1 ｱﾗｷﾋﾞﾙ7F",
+    "shop_closed": "無休（年末年始を除く）",
     "shop_hours": "",
     "updated": "2026/12/26"
    },
    "mcd": {
     "name": "マクドナルド 駒沢大学店",
-    "m": 628,
+    "m": 627,
     "walk": 10,
     "lat": 35.6327962,
     "lng": 139.6611288
@@ -21464,7 +21351,7 @@
     }
    ],
    "walk": 10,
-   "first_seen": "2026-12-26T10:22+09:00"
+   "first_seen": "2026-12-26T19:14+09:00"
   },
   {
    "id": "C010086820000004581819030001",
