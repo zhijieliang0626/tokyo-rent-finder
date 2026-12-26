@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:14+09:00",
+ "updated": "2026-12-27T02:49+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 285,
+ "count": 286,
  "mcd_ready": true,
  "listings": [
   {
@@ -21003,6 +21003,119 @@
    ],
    "walk": 7,
    "first_seen": "2026-12-24T10:37+09:00"
+  },
+  {
+   "id": "C010100021111650077354950001",
+   "url": "https://www.chintai.net/detail/bk/C010100021111650077354950001/",
+   "name": "COZY氷川台",
+   "address": "東京都練馬区氷川台４丁目",
+   "rent": 126000,
+   "fee": 3000,
+   "total": 129000,
+   "deposit": "なし",
+   "key_money": "なし",
+   "layout": "1LDK",
+   "area": 41.0,
+   "age": 3.0,
+   "floors": 3,
+   "floor": "2階",
+   "first_station": "有楽町線/氷川台駅",
+   "first_walk": 7.0,
+   "tags": [
+    "メゾネット",
+    "耐震構造",
+    "24時間ゴミ出し可能"
+   ],
+   "img": "https://thumbnail.chintai.net/C010100021111650077354950001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01010002/54/95/111165007735495/011/1111650077354950001_20261227001325356.JPG",
+     "cap": "間取り"
+    }
+   ],
+   "shop": "株式会社リブマックス リブマックス池袋店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "氷川台",
+     "minutes": 36,
+     "transfers": 1,
+     "route": "副都心線（氷川台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "副都心線",
+       "from": "氷川台",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 7
+    }
+   ],
+   "detail": {
+    "direction": "北西",
+    "structure": "木造",
+    "built": "2023年06月",
+    "move_in": "空予定(2027年03月上旬)",
+    "foreigner": "ok",
+    "conditions": "二人入居可 / 保証人不要 / 外国人可",
+    "position": "角部屋 / 最上階",
+    "renewal": "1ヶ月",
+    "lat": 35.752826,
+    "lng": 139.667133,
+    "stations": [
+     {
+      "line": "有楽町線",
+      "station": "氷川台",
+      "walk": 7
+     },
+     {
+      "line": "西武有楽町線",
+      "station": "新桜台",
+      "walk": 20
+     },
+     {
+      "line": "東武東上線",
+      "station": "上板橋",
+      "walk": 21
+     }
+    ],
+    "shop_name": "株式会社リブマックス リブマックス池袋店",
+    "shop_tel": "03-5954-7373",
+    "shop_address": "東京都豊島区東池袋１丁目１５－３ アークランドビル５F",
+    "shop_closed": "無休",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 368,
+    "walk": 6,
+    "lat": 35.7497475,
+    "lng": 139.6656443
+   },
+   "station": "氷川台",
+   "commute": 36,
+   "transfers": 1,
+   "route": "副都心線（氷川台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "副都心線",
+     "from": "氷川台",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 7,
+   "first_seen": "2026-12-27T02:49+09:00"
   },
   {
    "id": "C010088820000010861144290001",
