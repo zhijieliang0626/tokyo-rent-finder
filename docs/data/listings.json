@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:59+09:00",
+ "updated": "2026-12-27T22:32+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 291,
+ "count": 292,
  "mcd_ready": true,
  "listings": [
   {
@@ -26886,6 +26886,129 @@
    ],
    "walk": 8,
    "first_seen": "2026-12-25T03:56+09:00"
+  },
+  {
+   "id": "C010078470000000001047200008",
+   "url": "https://www.chintai.net/detail/bk/C010078470000000001047200008/",
+   "name": "ｌｕａｎａ二子",
+   "address": "神奈川県川崎市高津区二子１丁目",
+   "rent": 130000,
+   "fee": 4000,
+   "total": 134000,
+   "deposit": "1ヶ月",
+   "key_money": "1ヶ月",
+   "layout": "1LDK",
+   "area": 38.17,
+   "age": 5.0,
+   "floors": 3,
+   "floor": "3階",
+   "first_station": "東急田園都市線/二子新地駅",
+   "first_walk": 7.0,
+   "tags": [
+    "カウンターキッチン",
+    "追い焚き",
+    "家賃保証会社利用必須"
+   ],
+   "img": "https://thumbnail.chintai.net/C010078470000000001047200008.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/awsorg/bk/ot/C01007847/47/20/000000000104720/011/0000000001047200008_20261227170535042.JPG",
+     "cap": "間取図"
+    }
+   ],
+   "shop": "株式会社アットスタイル アットスタイル渋谷店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "二子新地",
+     "minutes": 25,
+     "transfers": 1,
+     "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "二子新地",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 8
+    }
+   ],
+   "detail": {
+    "direction": "南",
+    "structure": "軽量鉄骨造",
+    "built": "2021年08月",
+    "move_in": "空予定(2027年02月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 家賃保証会社利用必須",
+    "position": "角部屋 / 最上階 / 上階無し / 南向き / 南西角住戸 / 2面採光",
+    "renewal": "",
+    "lat": 35.609408,
+    "lng": 139.618126,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "二子新地",
+      "walk": 8
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "高津",
+      "walk": 12
+     },
+     {
+      "line": "東急大井町線",
+      "station": "二子玉川",
+      "walk": 12
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "溝の口",
+      "walk": 18
+     },
+     {
+      "line": "南武線",
+      "station": "武蔵溝ノ口",
+      "walk": 18
+     }
+    ],
+    "shop_name": "株式会社アットスタイル アットスタイル渋谷店",
+    "shop_tel": "03-5728-8066",
+    "shop_address": "東京都渋谷区桜丘町25－1 ｱﾗｷﾋﾞﾙ7F",
+    "shop_closed": "無休（年末年始を除く）",
+    "shop_hours": "",
+    "updated": "2026/12/27"
+   },
+   "mcd": {
+    "name": "マクドナルド 高津駅前店",
+    "m": 710,
+    "walk": 11,
+    "lat": 35.6031764,
+    "lng": 139.6164015
+   },
+   "station": "二子新地",
+   "commute": 25,
+   "transfers": 1,
+   "route": "東急田園都市線（二子新地→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "二子新地",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 8,
+   "first_seen": "2026-12-27T22:32+09:00"
   },
   {
    "id": "C010088770000010841720300001",
