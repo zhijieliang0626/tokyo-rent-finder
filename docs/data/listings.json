@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:26+09:00",
+ "updated": "2026-12-30T08:50+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 294,
+ "count": 295,
  "mcd_ready": true,
  "listings": [
   {
@@ -5335,6 +5335,119 @@
    ],
    "walk": 10,
    "first_seen": "2026-12-26T03:52+09:00"
+  },
+  {
+   "id": "C010088760000010830826210001",
+   "url": "https://www.chintai.net/detail/bk/C010088760000010830826210001/",
+   "name": "メイプルコート江田",
+   "address": "神奈川県横浜市青葉区荏田北１丁目",
+   "rent": 105000,
+   "fee": 2000,
+   "total": 107000,
+   "deposit": "10.5万円",
+   "key_money": "なし",
+   "layout": "2LDK",
+   "area": 56.03,
+   "age": 28.0,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "東急田園都市線/江田駅",
+   "first_walk": 6.0,
+   "tags": [
+    "追い焚き",
+    "宅配ボックス",
+    "都市ガス"
+   ],
+   "img": "https://thumbnail.chintai.net/C010088760000010830826210001.jpg",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1083/32/36477330/1079325326.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング神奈川 青葉台店",
+   "building_rooms": null,
+   "via": [
+    {
+     "station": "江田",
+     "minutes": 36,
+     "transfers": 1,
+     "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+     "legs": [
+      {
+       "line": "東急田園都市線",
+       "from": "江田",
+       "to": "渋谷"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "渋谷",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 6
+    }
+   ],
+   "detail": {
+    "direction": "南東",
+    "structure": "木造",
+    "built": "1998年02月",
+    "move_in": "空予定(2027年02月下旬)",
+    "foreigner": "?",
+    "conditions": "保証人不要",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.556879,
+    "lng": 139.548259,
+    "stations": [
+     {
+      "line": "東急田園都市線",
+      "station": "江田",
+      "walk": 6
+     },
+     {
+      "line": "東急田園都市線",
+      "station": "市が尾",
+      "walk": 14
+     },
+     {
+      "line": "横浜市営地下鉄ブルーライン",
+      "station": "あざみ野",
+      "walk": 21
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング神奈川 青葉台店",
+    "shop_tel": "045-983-2260",
+    "shop_address": "神奈川県横浜市青葉区青葉台２丁目6-13青葉台Ｔ・Ｋビル２階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/30"
+   },
+   "mcd": {
+    "name": "マクドナルド 荏田町店",
+    "m": 605,
+    "walk": 9,
+    "lat": 35.5559861,
+    "lng": 139.5548612
+   },
+   "station": "江田",
+   "commute": 36,
+   "transfers": 1,
+   "route": "東急田園都市線（江田→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
+   "legs": [
+    {
+     "line": "東急田園都市線",
+     "from": "江田",
+     "to": "渋谷"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "渋谷",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 6,
+   "first_seen": "2026-12-30T08:50+09:00"
   },
   {
    "id": "C010088820000010861515940001",
@@ -14657,8 +14770,8 @@
    "first_seen": "2026-12-25T10:30+09:00"
   },
   {
-   "id": "C010088880000010941010280001",
-   "url": "https://www.chintai.net/detail/bk/C010088880000010941010280001/",
+   "id": "C010088980000010881647580001",
+   "url": "https://www.chintai.net/detail/bk/C010088980000010881647580001/",
    "name": "ドミール　アルページュ",
    "address": "東京都世田谷区経堂３丁目",
    "rent": 120000,
@@ -14678,14 +14791,14 @@
     "防犯キー",
     "追い焚き"
    ],
-   "img": "https://thumbnail.chintai.net/C010088880000010941010280001.jpg",
+   "img": "https://thumbnail.chintai.net/C010088980000010881647580001.jpg",
    "photos": [
     {
-     "src": "https://img.chintai.net/evorg/orgw/116_1094/32/38189557/1134894449.jpg",
+     "src": "https://img.chintai.net/evorg/orgw/116_1088/32/38212144/1135529838.jpg",
      "cap": "間取図(平面図)"
     }
    ],
-   "shop": "株式会社タウンハウジング東京 経堂店",
+   "shop": "株式会社タウンハウジング東京 千歳烏山店",
    "building_rooms": null,
    "via": [
     {
@@ -14741,10 +14854,10 @@
       "walk": 22
      }
     ],
-    "shop_name": "株式会社タウンハウジング東京 経堂店",
-    "shop_tel": "03-3425-4888",
-    "shop_address": "東京都世田谷区経堂1-24-16",
-    "shop_closed": "",
+    "shop_name": "株式会社タウンハウジング東京 千歳烏山店",
+    "shop_tel": "03-3305-3411",
+    "shop_address": "東京都世田谷区南烏山6-5-15中央駅前ビル1Ｆ",
+    "shop_closed": "水曜日",
     "shop_hours": "",
     "updated": "2026/12/26"
    },
@@ -14772,7 +14885,7 @@
     }
    ],
    "walk": 7,
-   "first_seen": "2026-12-26T10:22+09:00"
+   "first_seen": "2026-12-30T08:50+09:00"
   },
   {
    "id": "C010090810000004611851600001",
