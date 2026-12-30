@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:10+09:00",
+ "updated": "2026-12-31T08:46+09:00",
  "source": "CHINTAI (chintai.net)",
  "conditions": {
   "max_rent_yen": 130000,
@@ -10,7 +10,7 @@
   "max_commute_min": 40,
   "max_transfers": 1
  },
- "count": 295,
+ "count": 296,
  "mcd_ready": true,
  "listings": [
   {
@@ -3011,119 +3011,6 @@
    ],
    "walk": 6,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010088760000010830818300001",
-   "url": "https://www.chintai.net/detail/bk/C010088760000010830818300001/",
-   "name": "エレガンツァ青葉台",
-   "address": "神奈川県横浜市青葉区つつじが丘",
-   "rent": 95000,
-   "fee": 4100,
-   "total": 99100,
-   "deposit": "なし",
-   "key_money": "2ヶ月",
-   "layout": "1LDK",
-   "area": 36.95,
-   "age": 14.0,
-   "floors": 2,
-   "floor": "1階",
-   "first_station": "東急田園都市線/青葉台駅",
-   "first_walk": 8.0,
-   "tags": [
-    "バイク置き場あり",
-    "追い焚き",
-    "浴室乾燥機"
-   ],
-   "img": "https://thumbnail.chintai.net/C010088760000010830818300001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/orgw/116_1083/32/35841754/1060570144.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング神奈川 青葉台店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "青葉台",
-     "minutes": 38,
-     "transfers": 1,
-     "route": "東急田園都市線（青葉台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "東急田園都市線",
-       "from": "青葉台",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 8
-    }
-   ],
-   "detail": {
-    "direction": "南東",
-    "structure": "木造",
-    "built": "2012年11月",
-    "move_in": "空予定(2027年02月上旬)",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要",
-    "position": "角部屋",
-    "renewal": "",
-    "lat": 35.539594,
-    "lng": 139.519853,
-    "stations": [
-     {
-      "line": "東急田園都市線",
-      "station": "青葉台",
-      "walk": 8
-     },
-     {
-      "line": "東急田園都市線",
-      "station": "藤が丘",
-      "walk": 15
-     },
-     {
-      "line": "横浜線",
-      "station": "十日市場",
-      "walk": 23
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング神奈川 青葉台店",
-    "shop_tel": "045-983-2260",
-    "shop_address": "神奈川県横浜市青葉区青葉台２丁目6-13青葉台Ｔ・Ｋビル２階",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/27"
-   },
-   "mcd": {
-    "name": "マクドナルド",
-    "m": 499,
-    "walk": 8,
-    "lat": 35.5429247,
-    "lng": 139.5161576
-   },
-   "station": "青葉台",
-   "commute": 38,
-   "transfers": 1,
-   "route": "東急田園都市線（青葉台→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "東急田園都市線",
-     "from": "青葉台",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 8,
-   "first_seen": "2026-12-27T07:02+09:00"
   },
   {
    "id": "C010088820000010861185130001",
@@ -10114,6 +10001,270 @@
    "first_seen": "2026-12-16T22:57+09:00"
   },
   {
+   "id": "C010089010000010901386580001",
+   "url": "https://www.chintai.net/detail/bk/C010089010000010901386580001/",
+   "name": "（仮称）府中市若松町1丁目計画",
+   "address": "東京都府中市若松町１丁目",
+   "rent": 114000,
+   "fee": 3000,
+   "total": 117000,
+   "deposit": "なし",
+   "key_money": "なし",
+   "layout": "1LDK",
+   "area": 35.19,
+   "age": null,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 5.0,
+   "tags": [
+    "追い焚き",
+    "温水洗浄便座",
+    "自転車置き場あり"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_1090/32/38247034/1136537341.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1090/32/38247034/1136537341.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 府中店",
+   "building_rooms": 8,
+   "via": [
+    {
+     "station": "東府中",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "東府中",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 5
+    },
+    {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    }
+   ],
+   "detail": {
+    "direction": "--",
+    "structure": "木造",
+    "built": "2027年03月",
+    "move_in": "空予定(2027年04月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.668774,
+    "lng": 139.497812,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "東府中",
+      "walk": 5
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 10
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "白糸台",
+      "walk": 15
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 府中店",
+    "shop_tel": "042-354-3400",
+    "shop_address": "東京都府中市宮町1-35-151階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/31"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 233,
+    "walk": 4,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
+   "station": "東府中",
+   "commute": 27,
+   "transfers": 1,
+   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "東府中",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 5,
+   "first_seen": "2026-12-31T08:46+09:00"
+  },
+  {
+   "id": "C010089010000010901386590001",
+   "url": "https://www.chintai.net/detail/bk/C010089010000010901386590001/",
+   "name": "（仮称）府中市若松町1丁目計画",
+   "address": "東京都府中市若松町１丁目",
+   "rent": 114000,
+   "fee": 3000,
+   "total": 117000,
+   "deposit": "なし",
+   "key_money": "なし",
+   "layout": "1LDK",
+   "area": 35.19,
+   "age": null,
+   "floors": 2,
+   "floor": "1階",
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 5.0,
+   "tags": [
+    "追い焚き",
+    "温水洗浄便座",
+    "自転車置き場あり"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_1090/32/38247035/1136537349.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1090/32/38247035/1136537349.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 府中店",
+   "building_rooms": 8,
+   "via": [
+    {
+     "station": "東府中",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "東府中",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 5
+    },
+    {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    }
+   ],
+   "detail": {
+    "direction": "--",
+    "structure": "木造",
+    "built": "2027年03月",
+    "move_in": "空予定(2027年04月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "",
+    "renewal": "1ヶ月",
+    "lat": 35.668774,
+    "lng": 139.497812,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "東府中",
+      "walk": 5
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 10
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "白糸台",
+      "walk": 15
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 府中店",
+    "shop_tel": "042-354-3400",
+    "shop_address": "東京都府中市宮町1-35-151階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/31"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 233,
+    "walk": 4,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
+   "station": "東府中",
+   "commute": 27,
+   "transfers": 1,
+   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "東府中",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 5,
+   "first_seen": "2026-12-31T08:46+09:00"
+  },
+  {
    "id": "C010088870000010931015520001",
    "url": "https://www.chintai.net/detail/bk/C010088870000010931015520001/",
    "name": "ベルグ桜ヶ丘",
@@ -11319,119 +11470,6 @@
    ],
    "walk": 10,
    "first_seen": "2026-12-16T22:57+09:00"
-  },
-  {
-   "id": "C010087020000005070000750001",
-   "url": "https://www.chintai.net/detail/bk/C010087020000005070000750001/",
-   "name": "プリムロ－ズ",
-   "address": "東京都北区浮間３丁目",
-   "rent": 115000,
-   "fee": 3500,
-   "total": 118500,
-   "deposit": "なし",
-   "key_money": "17.25万円",
-   "layout": "1LDK",
-   "area": 40.15,
-   "age": 13.0,
-   "floors": 2,
-   "floor": "2階",
-   "first_station": "埼京線・川越線/北赤羽駅",
-   "first_walk": 9.0,
-   "tags": [
-    "カウンターキッチン",
-    "バイク置き場あり",
-    "防犯カメラ"
-   ],
-   "img": "https://thumbnail.chintai.net/C010087020000005070000750001.jpg",
-   "photos": [
-    {
-     "src": "https://img.chintai.net/evorg/org/116_507/32/2982617/86189472.jpg",
-     "cap": "間取図(平面図)"
-    }
-   ],
-   "shop": "株式会社タウンハウジング東京 赤羽店",
-   "building_rooms": null,
-   "via": [
-    {
-     "station": "北赤羽",
-     "minutes": 33,
-     "transfers": 1,
-     "route": "JR埼京線（北赤羽→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-     "legs": [
-      {
-       "line": "JR埼京線",
-       "from": "北赤羽",
-       "to": "渋谷"
-      },
-      {
-       "line": "京王井の頭線",
-       "from": "渋谷",
-       "to": "駒場東大前"
-      }
-     ],
-     "walk": 9
-    }
-   ],
-   "detail": {
-    "direction": "南",
-    "structure": "木造",
-    "built": "2013年07月",
-    "move_in": "空予定(2027年01月中旬)",
-    "foreigner": "?",
-    "conditions": "二人入居可 / 保証人不要 / 独身可",
-    "position": "最上階 / 上階無し / 南向き",
-    "renewal": "",
-    "lat": 35.787953,
-    "lng": 139.69915,
-    "stations": [
-     {
-      "line": "埼京線・川越線",
-      "station": "北赤羽",
-      "walk": 9
-     },
-     {
-      "line": "埼京線・川越線",
-      "station": "浮間舟渡",
-      "walk": 13
-     },
-     {
-      "line": "都営三田線",
-      "station": "志村坂上",
-      "walk": 23
-     }
-    ],
-    "shop_name": "株式会社タウンハウジング東京 赤羽店",
-    "shop_tel": "03-3903-4433",
-    "shop_address": "東京都北区赤羽2-1-19青柳エンパイヤビル1Ｆ",
-    "shop_closed": "水曜日",
-    "shop_hours": "",
-    "updated": "2026/12/26"
-   },
-   "mcd": {
-    "name": "マクドナルド 浮間舟渡駅前店",
-    "m": 795,
-    "walk": 12,
-    "lat": 35.7916272,
-    "lng": 139.6915925
-   },
-   "station": "北赤羽",
-   "commute": 33,
-   "transfers": 1,
-   "route": "JR埼京線（北赤羽→渋谷） ⇒ 京王井の頭線（渋谷→駒場東大前）",
-   "legs": [
-    {
-     "line": "JR埼京線",
-     "from": "北赤羽",
-     "to": "渋谷"
-    },
-    {
-     "line": "京王井の頭線",
-     "from": "渋谷",
-     "to": "駒場東大前"
-    }
-   ],
-   "walk": 9,
-   "first_seen": "2026-12-26T03:52+09:00"
   },
   {
    "id": "C010088980000010881636770001",
@@ -21092,6 +21130,138 @@
    ],
    "walk": 7,
    "first_seen": "2026-12-22T19:27+09:00"
+  },
+  {
+   "id": "C010089010000010901386640001",
+   "url": "https://www.chintai.net/detail/bk/C010089010000010901386640001/",
+   "name": "（仮称）府中市若松町1丁目計画",
+   "address": "東京都府中市若松町１丁目",
+   "rent": 124000,
+   "fee": 3000,
+   "total": 127000,
+   "deposit": "なし",
+   "key_money": "なし",
+   "layout": "1LDK",
+   "area": 38.01,
+   "age": null,
+   "floors": 2,
+   "floor": "2階",
+   "first_station": "京王線・京王新線/東府中駅",
+   "first_walk": 5.0,
+   "tags": [
+    "追い焚き",
+    "温水洗浄便座",
+    "自転車置き場あり"
+   ],
+   "img": "https://img.chintai.net/evorg/orgw/116_1090/32/38247040/1136537389.jpg?fit=inside|480px:360px",
+   "photos": [
+    {
+     "src": "https://img.chintai.net/evorg/orgw/116_1090/32/38247040/1136537389.jpg",
+     "cap": "間取図(平面図)"
+    }
+   ],
+   "shop": "株式会社タウンハウジング東京 府中店",
+   "building_rooms": 8,
+   "via": [
+    {
+     "station": "東府中",
+     "minutes": 27,
+     "transfers": 1,
+     "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "東府中",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 5
+    },
+    {
+     "station": "多磨霊園",
+     "minutes": 28,
+     "transfers": 1,
+     "route": "京王線（多磨霊園→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+     "legs": [
+      {
+       "line": "京王線",
+       "from": "多磨霊園",
+       "to": "明大前"
+      },
+      {
+       "line": "京王井の頭線",
+       "from": "明大前",
+       "to": "駒場東大前"
+      }
+     ],
+     "walk": 10
+    }
+   ],
+   "detail": {
+    "direction": "--",
+    "structure": "木造",
+    "built": "2027年03月",
+    "move_in": "空予定(2027年04月上旬)",
+    "foreigner": "?",
+    "conditions": "二人入居可 / 保証人不要 / 独身可",
+    "position": "最上階",
+    "renewal": "1ヶ月",
+    "lat": 35.668774,
+    "lng": 139.497812,
+    "stations": [
+     {
+      "line": "京王線・京王新線",
+      "station": "東府中",
+      "walk": 5
+     },
+     {
+      "line": "京王線・京王新線",
+      "station": "多磨霊園",
+      "walk": 10
+     },
+     {
+      "line": "西武多摩川線",
+      "station": "白糸台",
+      "walk": 15
+     }
+    ],
+    "shop_name": "株式会社タウンハウジング東京 府中店",
+    "shop_tel": "042-354-3400",
+    "shop_address": "東京都府中市宮町1-35-151階",
+    "shop_closed": "水曜日",
+    "shop_hours": "",
+    "updated": "2026/12/31"
+   },
+   "mcd": {
+    "name": "マクドナルド",
+    "m": 233,
+    "walk": 4,
+    "lat": 35.6704998,
+    "lng": 139.4992742
+   },
+   "station": "東府中",
+   "commute": 27,
+   "transfers": 1,
+   "route": "京王線（東府中→明大前） ⇒ 京王井の頭線（明大前→駒場東大前）",
+   "legs": [
+    {
+     "line": "京王線",
+     "from": "東府中",
+     "to": "明大前"
+    },
+    {
+     "line": "京王井の頭線",
+     "from": "明大前",
+     "to": "駒場東大前"
+    }
+   ],
+   "walk": 5,
+   "first_seen": "2026-12-31T08:46+09:00"
   },
   {
    "id": "C010088820000010861528730001",
